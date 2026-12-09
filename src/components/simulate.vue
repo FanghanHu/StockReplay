@@ -5,7 +5,7 @@
 </template>
 
 <script setup>
-    /**
+    /*
         ## The simulate screen contains 3 sections:
         * 1. The stock list, which is a scrollable list of all the stocks that we have data for
            - Stocks that the user holds are hightlight and placed at the top of the list.
