@@ -1,6 +1,7 @@
 import { buildTimeline, cursorAt, priceAt } from './market'
 import type { MarketTimeline } from './market'
-import { RandomTrader } from './trader'
+import { JustHoldTrader, RandomTrader } from './trader'
+import type { Trader } from './trader'
 import type { StockEvent, StockSeries, SimulationOptions, SimulationStatus, Trade, TradeSide } from './types'
 import { STARTING_CASH } from './types'
 
@@ -54,7 +55,7 @@ export class Engine {
     private eventTimes: number[] = []
     private eventPtr = 0
     private justHold = new Map<string, JustHoldState>()
-    private traders: RandomTrader[] = []
+    private traders: Trader[] = []
     private nextOrderId = 1
     private tickListeners: TickListener[] = []
     private tradeListeners: TradeListener[] = []
@@ -334,5 +335,19 @@ export class Engine {
         const trader = new RandomTrader(seed)
         this.traders.push(trader)
         return trader
+    }
+
+    /**
+     * Creates one "just hold" fake player per ticker: it buys its stock with
+     * all cash the first time the stock trades, then holds forever. The
+     * returned traders are stepped by the engine on every tick.
+     */
+    createJustHoldTraders(): JustHoldTrader[] {
+        const traders = this.tickers.map((ticker) => {
+            const trader = new JustHoldTrader(ticker)
+            this.traders.push(trader)
+            return trader
+        })
+        return traders
     }
 }

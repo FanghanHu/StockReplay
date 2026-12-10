@@ -6,8 +6,22 @@
                 You: <b>{{ money(netWorth) }}</b>
             </span>
             <span v-for="hold in holdRows" :key="hold.ticker" class="worth hold"
-                :title="`Just hold ${hold.ticker}: bought with all cash at the first available price`">
+                @mouseenter="openedHold = hold.ticker" @mouseleave="openedHold = null">
                 Hold {{ hold.ticker }}: <b :class="hold.delta >= 0 ? 'up' : 'down'">{{ money(hold.worth) }}</b>
+                <span v-if="openedHold === hold.ticker" class="holdings-popup">
+                    <span class="holdings-title">Just hold {{ hold.ticker }}</span>
+                    <span class="holdings-desc">
+                        A fake player that buys {{ hold.ticker }} with all of its cash the first
+                        time the stock trades, then never sells.
+                    </span>
+                    <span class="holdings-row"><span>Cash</span><b>{{ money(hold.cash) }}</b></span>
+                    <span class="holdings-row"><span>{{ hold.ticker }} × {{ hold.shares }}</span>
+                        <b :class="hold.price !== null && hold.price >= hold.avgCost ? 'up' : 'down'">
+                            {{ hold.price !== null ? money(hold.shares * hold.price) : '—' }}
+                        </b>
+                    </span>
+                    <span class="holdings-foot">bought at avg ${{ hold.avgCost.toFixed(2) }} · {{ hold.tradeCount }} trade{{ hold.tradeCount === 1 ? '' : 's' }} made</span>
+                </span>
             </span>
             <span v-if="randomTrader !== null" class="worth random"
                 title="Fake player making one random trade every 1-100 ticks"
@@ -44,7 +58,7 @@
 
 <script setup lang="ts">
     import { computed, ref } from 'vue'
-    import { sim, type RandomTraderHoldings } from './store'
+    import { sim, type JustHoldTraderHoldings, type RandomTraderHoldings } from './store'
     import { formatDateTime, formatMoney as money } from '../../lib/format'
 
     const props = defineProps<{
@@ -52,6 +66,7 @@
         paused: boolean
         randomTrader: number | null
         randomHoldings: RandomTraderHoldings | null
+        justHoldHoldings: JustHoldTraderHoldings[]
     }>()
 
     defineEmits<{
@@ -61,6 +76,7 @@
     }>()
 
     const holdingsOpen = ref(false)
+    const openedHold = ref<string | null>(null)
 
     // version dependency keeps the bar reactive to engine ticks.
     const dateTimeLabel = computed(() => {
@@ -76,10 +92,21 @@
     const holdRows = computed(() => {
         void sim.version
         if (!sim.engine) return []
-        return sim.stocks
-            .map((s) => ({ ticker: s.ticker, worth: sim.engine!.justHoldNetWorth(s.ticker) }))
-            .filter((r): r is { ticker: string; worth: number } => r.worth !== null)
-            .map((r) => ({ ...r, delta: r.worth - 10000 }))
+        return props.justHoldHoldings
+            .filter((h) => h.ticker === sim.selectedTicker && h.shares > 0)
+            .map((h) => {
+                const worth = h.cash + (h.price !== null ? h.shares * h.price : 0)
+                return {
+                    ticker: h.ticker,
+                    worth,
+                    delta: worth - 10000,
+                    cash: h.cash,
+                    shares: h.shares,
+                    avgCost: h.avgCost,
+                    price: h.price,
+                    tradeCount: h.tradeCount,
+                }
+            })
             .sort((a, b) => b.worth - a.worth)
     })
 </script>
@@ -112,6 +139,8 @@
     .worth.hold {
         opacity: 0.85;
         font-size: 0.9rem;
+        position: relative;
+        cursor: help;
     }
 
     .worth.random {

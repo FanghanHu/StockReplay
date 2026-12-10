@@ -1,7 +1,7 @@
 <template>
     <div class="simulate" v-if="sim.engine">
         <StatusBar :speed="speed" :paused="paused" :random-trader="randomTraderWorth"
-            :random-holdings="randomTraderHoldings"
+            :random-holdings="randomTraderHoldings" :just-hold-holdings="justHoldHoldings"
             @restart="$emit('restart')" @toggle-pause="togglePause" @update:speed="speed = $event" />
 
         <div class="layout">
@@ -30,14 +30,14 @@
 
 <script setup lang="ts">
     import { computed, onBeforeUnmount, onMounted, ref, watch } from 'vue'
-    import { sim, selectedStock, type ChartRange, type RandomTraderHoldings } from './store'
+    import { sim, selectedStock, type ChartRange, type JustHoldTraderHoldings, type RandomTraderHoldings } from './store'
     import StatusBar from './StatusBar.vue'
     import StockList from './StockList.vue'
     import StockChart from './StockChart.vue'
     import StockInfo from './StockInfo.vue'
     import EventFeed from './EventFeed.vue'
     import TradePanel from './TradePanel.vue'
-    import { RandomTrader } from '../../lib/trader'
+    import { JustHoldTrader, RandomTrader } from '../../lib/trader'
     import { formatMoney } from '../../lib/format'
 
     defineEmits<{ (e: 'restart'): void }>()
@@ -46,9 +46,12 @@
     const paused = ref(false)
     let timer: number | null = null
     let randomTrader: RandomTrader | null = null
+    let justHoldTraders: JustHoldTrader[] = []
     const randomTraderWorth = ref<number | null>(null)
     /** Snapshot of the random trader's holdings for the status bar hover tooltip. */
     const randomTraderHoldings = ref<RandomTraderHoldings | null>(null)
+    /** Snapshots of the per-stock just-hold fake players for their hover tooltips. */
+    const justHoldHoldings = ref<JustHoldTraderHoldings[]>([])
     const finalWorth = ref(0)
     const chartRange = ref<ChartRange>('month')
 
@@ -108,6 +111,10 @@
             randomTraderWorth.value = randomTrader.netWorth(prices)
             randomTraderHoldings.value = snapshotHoldings(randomTrader, prices)
         }
+        if (justHoldTraders.length > 0) {
+            const prices = currentPrices()
+            justHoldHoldings.value = justHoldTraders.map((t) => snapshotJustHold(t, prices))
+        }
         const status: string = engine.status
         if (!advanced || status === 'finished') {
             finalWorth.value = engine.netWorth()
@@ -138,6 +145,19 @@
             }))
             .sort((a, b) => b.shares * b.price - a.shares * a.price)
         return { cash: trader.cash, positions, tradeCount: trader.trades.length }
+    }
+
+    /** Copies a just-hold trader's single position into a plain snapshot. */
+    function snapshotJustHold(trader: JustHoldTrader, prices: Map<string, number>): JustHoldTraderHoldings {
+        const pos = trader.positions.get(trader.ticker)
+        return {
+            ticker: trader.ticker,
+            cash: trader.cash,
+            shares: pos?.shares ?? 0,
+            avgCost: pos?.avgCost ?? 0,
+            price: prices.get(trader.ticker) ?? null,
+            tradeCount: trader.trades.length,
+        }
     }
 
     function startLoop(): void {
@@ -172,6 +192,9 @@
         // The random trader is a fake player: one random trade every 1-100 ticks.
         randomTrader = engine.createRandomTrader(20261209)
         randomTraderWorth.value = 10000
+        // One just-hold fake player per stock: all cash in on the first bar, then hold.
+        justHoldTraders = engine.createJustHoldTraders()
+        justHoldHoldings.value = justHoldTraders.map((t) => snapshotJustHold(t, currentPrices()))
         startLoop()
     })
 

@@ -1,6 +1,6 @@
 import { describe, it, expect } from '@jest/globals'
 import { nextActionInTicks, mulberry32 } from '../rng'
-import { RandomTrader } from '../trader'
+import { JustHoldTrader, RandomTrader } from '../trader'
 
 describe('mulberry32', () => {
     it('produces deterministic values in [0, 1) for the same seed', () => {
@@ -96,6 +96,53 @@ describe('RandomTrader', () => {
         const trader = new RandomTrader(5)
         const prices = pricesFor(['AAA', 10])
         for (let tick = 1; tick <= 500; tick++) trader.act(tick, 0, prices)
+        trader.reset()
+        expect(trader.trades).toHaveLength(0)
+        expect(trader.positions.size).toBe(0)
+        expect(trader.cash).toBe(10000)
+    })
+})
+describe('JustHoldTrader', () => {
+    function pricesFor(...entries: Array<[string, number]>): Map<string, number> {
+        return new Map(entries)
+    }
+
+    it('buys its ticker with all cash on the first tradable tick and never trades again', () => {
+        const trader = new JustHoldTrader('AAA')
+        const prices = pricesFor(['AAA', 100])
+        trader.act(0, 0, prices)
+        expect(trader.trades).toHaveLength(1)
+        expect(trader.trades[0]).toMatchObject({ ticker: 'AAA', side: 'buy', shares: 100, price: 100 })
+        expect(trader.cash).toBe(0)
+        // Later ticks change nothing.
+        trader.act(1, 1, pricesFor(['AAA', 50]))
+        trader.act(2, 2, pricesFor(['AAA', 500]))
+        expect(trader.trades).toHaveLength(1)
+        expect(trader.positions.get('AAA')!.shares).toBe(100)
+    })
+
+    it('does nothing until its ticker has a price', () => {
+        const trader = new JustHoldTrader('AAA')
+        trader.act(0, 0, pricesFor(['BBB', 50]))
+        expect(trader.trades).toHaveLength(0)
+        expect(trader.cash).toBe(10000)
+        trader.act(1, 1, pricesFor(['AAA', 97.3]))
+        expect(trader.trades).toHaveLength(1)
+        expect(trader.trades[0].shares).toBe(102)
+        expect(trader.cash).toBeCloseTo(10000 - 102 * 97.3)
+    })
+
+    it('marks trades synthetic and computes net worth from current prices', () => {
+        const trader = new JustHoldTrader('AAA')
+        trader.act(0, 0, pricesFor(['AAA', 100]))
+        expect(trader.trades[0].synthetic).toBe(true)
+        expect(trader.netWorth(pricesFor(['AAA', 150]))).toBe(100 * 150)
+        expect(trader.netWorth(pricesFor(['AAA', 50]))).toBe(100 * 50)
+    })
+
+    it('resets to a fresh state', () => {
+        const trader = new JustHoldTrader('AAA')
+        trader.act(0, 0, pricesFor(['AAA', 100]))
         trader.reset()
         expect(trader.trades).toHaveLength(0)
         expect(trader.positions.size).toBe(0)

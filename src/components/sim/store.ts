@@ -27,6 +27,16 @@ export interface RandomTraderHoldings {
     tradeCount: number
 }
 
+/** A snapshot of one "just hold" fake player's portfolio, per stock. */
+export interface JustHoldTraderHoldings {
+    ticker: string
+    cash: number
+    shares: number
+    avgCost: number
+    price: number | null
+    tradeCount: number
+}
+
 export interface SimState {
     stocks: LoadedStock[]
     engine: Engine | null

@@ -113,3 +113,66 @@ export class RandomTrader implements Trader {
         return worth
     }
 }
+
+interface JustHoldTraderOptions {
+    name?: string
+    cash?: number
+}
+
+/**
+ * A fake player that buys one stock with all of its cash the first time that
+ * stock becomes tradable, then never trades again. One instance is created per
+ * stock by the engine, so each gets its own all-in position and net worth.
+ */
+export class JustHoldTrader implements Trader {
+    readonly name: string
+    readonly synthetic = true
+    readonly ticker: string
+    cash: number
+    positions = new Map<string, Position>()
+    trades: Trade[] = []
+    private entered = false
+
+    constructor(ticker: string, options: JustHoldTraderOptions = {}) {
+        this.ticker = ticker
+        this.name = options.name ?? `Just Hold ${ticker}`
+        this.cash = options.cash ?? 10000
+    }
+
+    reset(): void {
+        this.cash = 10000
+        this.positions.clear()
+        this.trades = []
+        this.entered = false
+    }
+
+    act(tick: number, time: number, prices: Map<string, number>): void {
+        if (this.entered) return
+        const price = prices.get(this.ticker)
+        if (price === undefined || price <= 0) return
+        const shares = Math.floor(this.cash / price)
+        if (shares <= 0) return
+        this.execute(this.ticker, 'buy', shares, price, tick, time)
+        this.entered = true
+    }
+
+    private execute(ticker: string, side: TradeSide, shares: number, price: number, tick: number, time: number): void {
+        const trade: Trade = { ticker, side, shares, price, tick, time, synthetic: true }
+        const cost = shares * price
+        this.cash -= cost
+        const pos = this.positions.get(ticker) ?? { shares: 0, avgCost: 0, realized: 0 }
+        pos.avgCost = (pos.avgCost * pos.shares + cost) / (pos.shares + shares)
+        pos.shares += shares
+        this.positions.set(ticker, pos)
+        this.trades.push(trade)
+    }
+
+    netWorth(prices: Map<string, number>): number {
+        let worth = this.cash
+        for (const [ticker, pos] of this.positions) {
+            const price = prices.get(ticker)
+            if (price !== undefined) worth += pos.shares * price
+        }
+        return worth
+    }
+}
