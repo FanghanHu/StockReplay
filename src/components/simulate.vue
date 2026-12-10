@@ -21,6 +21,9 @@
             A status bar displays at the top of the screen. 
             On the left, we have the simulation's date and time, the player's total net worth. then the "just hold" strategy's net worth, the "Just hold" strategy's net worth is calculated by assuming the player bought the current stock with all their cash at the start of the simulation, and just held it until now. Each stock will have a different "just hold" strategy's net worth.
             On the right we have a restart button, controls for pausing and resuming the simulation, and a speed control for the simulation. The speed control is a slider that allows the player to adjust the speed of the simulation from 0.1x to 10x. The default speed is 1x. Which means 1 tick per second.
+
+         ## Random Trade player:
+            Random trade will be a fake player who makes 1 random trade every 1 to 100 tick (a tick is when time passes and a new row of price data is rendered for the current stock), the random action can be buy or sell of random amounts, buying require the fake player to have enough fund.
      */
 </script>
 
