@@ -76,9 +76,11 @@
 
 <style scoped>
     .info-panel {
-        border: 1px solid #ddd;
+        border: 1px solid #2c4a6e;
         border-radius: 6px;
         padding: 0.6rem 0.8rem;
+        background: #10233c;
+        color: #e0e6f0;
     }
 
     .title {
@@ -105,7 +107,7 @@
     }
 
     dt {
-        color: #666;
+        color: #9fb3c8;
     }
 
     dd {
@@ -114,10 +116,10 @@
     }
 
     .up {
-        color: #2e7d32;
+        color: #4dd0a5;
     }
 
     .down {
-        color: #c62828;
+        color: #ff8a80;
     }
 </style>

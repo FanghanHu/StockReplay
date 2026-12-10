@@ -28,18 +28,20 @@
     .event-feed {
         display: flex;
         flex-direction: column;
-        border: 1px solid #ddd;
+        border: 1px solid #2c4a6e;
         border-radius: 6px;
         overflow: hidden;
         min-height: 0;
         flex: 1;
+        background: #10233c;
     }
 
     .feed-header {
         padding: 0.4rem 0.6rem;
-        background: #f5f5f5;
+        background: #16304f;
         font-weight: 600;
-        border-bottom: 1px solid #ddd;
+        border-bottom: 1px solid #2c4a6e;
+        color: #e0e6f0;
     }
 
     .feed-body {
@@ -51,10 +53,11 @@
     }
 
     .event-card {
-        border: 1px solid #eee;
+        border: 1px solid #1d3a5c;
         border-radius: 6px;
         padding: 0.5rem 0.7rem;
         text-align: left;
+        background: #0d1f35;
     }
 
     .event-card header {
@@ -62,7 +65,7 @@
         gap: 0.5rem;
         align-items: center;
         font-size: 0.8rem;
-        color: #666;
+        color: #9fb3c8;
     }
 
     .importance {
@@ -74,44 +77,50 @@
     }
 
     .importance.low {
-        background: #e0e0e0;
+        background: #37474f;
+        color: #cfd8dc;
     }
 
     .importance.medium {
-        background: #fff3cd;
+        background: #5d4a1f;
+        color: #ffe082;
     }
 
     .importance.high {
-        background: #ffe0b2;
+        background: #6e3c1f;
+        color: #ffcc80;
     }
 
     .importance.critical {
-        background: #ffcdd2;
+        background: #6e1f1f;
+        color: #ef9a9a;
     }
 
     .ticker-tag {
         font-weight: 700;
-        color: #1565c0;
+        color: #64b5f6;
     }
 
     .event-card h3 {
         font-size: 0.95rem;
         margin: 0.25rem 0;
+        color: #e0e6f0;
     }
 
     .event-card p {
         font-size: 0.85rem;
-        color: #444;
+        color: #b0bec9;
         margin: 0 0 0.25rem;
     }
 
     .event-card footer a {
         font-size: 0.8rem;
         margin-right: 0.6rem;
+        color: #64b5f6;
     }
 
     .empty {
-        color: #888;
+        color: #7a8ca3;
         text-align: center;
         padding: 1rem;
     }

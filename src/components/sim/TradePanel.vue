@@ -180,9 +180,11 @@
         display: flex;
         flex-direction: column;
         gap: 0.6rem;
-        border: 1px solid #ddd;
+        border: 1px solid #2c4a6e;
         border-radius: 6px;
         padding: 0.6rem;
+        background: #10233c;
+        color: #e0e6f0;
     }
 
     .buttons {
@@ -194,28 +196,33 @@
     .buttons button {
         padding: 0.45rem 0.3rem;
         border-radius: 4px;
-        border: 1px solid #bbb;
-        background: #fafafa;
+        border: 1px solid #3d5a80;
+        background: #1b263b;
+        color: #e0e6f0;
         cursor: pointer;
         font-size: 0.85rem;
+    }
+
+    .buttons button:hover {
+        border-color: #f0af44;
     }
 
     .buttons .buy {
         background: #2e7d32;
         border-color: #2e7d32;
-        color: white;
+        color: #eafff3;
         font-weight: 700;
     }
 
     .buttons .sell {
         background: #c62828;
         border-color: #c62828;
-        color: white;
+        color: #ffebee;
         font-weight: 700;
     }
 
     .orders {
-        border-top: 1px solid #eee;
+        border-top: 1px solid #1d3a5c;
         padding-top: 0.4rem;
     }
 
@@ -238,9 +245,10 @@
         align-items: center;
         gap: 0.4rem;
         font-size: 0.8rem;
-        border: 1px solid #eee;
+        border: 1px solid #1d3a5c;
         border-radius: 4px;
         padding: 0.25rem 0.4rem;
+        background: #0d1f35;
     }
 
     .order-kind {
@@ -248,28 +256,30 @@
         font-weight: 700;
         padding: 0 0.3rem;
         border-radius: 6px;
-        background: #e3f2fd;
+        background: #1e3a5f;
+        color: #90caf9;
     }
 
     .order-kind.stop-loss {
-        background: #ffebee;
+        background: #4a1f1f;
+        color: #ef9a9a;
     }
 
     .order-price {
         margin-left: auto;
-        color: #555;
+        color: #9fb3c8;
     }
 
     .cancel {
         border: none;
         background: none;
-        color: #c62828;
+        color: #ff8a80;
         cursor: pointer;
         font-size: 0.9rem;
     }
 
     .empty {
-        color: #888;
+        color: #7a8ca3;
         font-size: 0.85rem;
         text-align: center;
     }
@@ -277,7 +287,7 @@
     .modal-backdrop {
         position: fixed;
         inset: 0;
-        background: rgba(0, 0, 0, 0.4);
+        background: rgba(0, 0, 0, 0.6);
         display: flex;
         align-items: center;
         justify-content: center;
@@ -285,7 +295,8 @@
     }
 
     .modal {
-        background: white;
+        background: #16304f;
+        border: 1px solid #2c4a6e;
         border-radius: 8px;
         padding: 1.2rem;
         width: 320px;
@@ -293,6 +304,7 @@
         flex-direction: column;
         gap: 0.7rem;
         text-align: left;
+        color: #e0e6f0;
     }
 
     .modal h3 {
@@ -300,7 +312,7 @@
     }
 
     .modal-stock {
-        color: #555;
+        color: #9fb3c8;
         font-size: 0.9rem;
         margin: 0;
     }
@@ -315,10 +327,14 @@
 
     .modal input {
         padding: 0.35rem 0.5rem;
+        border-radius: 4px;
+        border: 1px solid #3d5a80;
+        background: #1b263b;
+        color: #e0e6f0;
     }
 
     .error {
-        color: #b00020;
+        color: #ff8a80;
         font-size: 0.85rem;
         margin: 0;
     }
@@ -332,13 +348,15 @@
     .modal-actions button {
         padding: 0.4rem 1rem;
         border-radius: 4px;
-        border: 1px solid #bbb;
+        border: 1px solid #3d5a80;
+        background: #1b263b;
+        color: #e0e6f0;
         cursor: pointer;
     }
 
     .modal-actions .confirm {
         background: #1565c0;
         border-color: #1565c0;
-        color: white;
+        color: #e3f2fd;
     }
 </style>

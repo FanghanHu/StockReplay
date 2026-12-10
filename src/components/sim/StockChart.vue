@@ -101,14 +101,19 @@
 
         return {
             animation: false,
+            backgroundColor: 'transparent',
+            textStyle: { color: '#c9d6e4' },
             grid: [
                 { left: 56, right: 16, top: 12, height: '62%' },
                 { left: 56, right: 16, top: '78%', height: '16%' },
             ],
             tooltip: {
                 trigger: 'axis',
-                axisPointer: { type: 'cross' },
+                axisPointer: { type: 'cross', label: { backgroundColor: '#243b53' } },
                 confine: true,
+                backgroundColor: '#16304f',
+                borderColor: '#2c4a6e',
+                textStyle: { color: '#e0e6f0' },
                 formatter: (params: unknown) => {
                     const list = params as Array<{
                         seriesName?: string
@@ -137,7 +142,7 @@
                     const prevClose = i > 0 ? closes[i - 1] : null
                     const change = prevClose !== null ? closes[i] - prevClose : 0
                     const changePct = prevClose ? (change / prevClose) * 100 : 0
-                    const changeColor = change >= 0 ? '#2e7d32' : '#c62828'
+                    const changeColor = change >= 0 ? '#4dd0a5' : '#ff8a80'
                     const changeLabel = prevClose !== null
                         ? ` <span style="color:${changeColor}">(${change >= 0 ? '+' : ''}${change.toFixed(2)}, ${change >= 0 ? '+' : ''}${changePct.toFixed(2)}%)</span>`
                         : ''
@@ -152,7 +157,7 @@
                     ]
                     const localTrades = trades.filter((tr) => tr.tick - start === i)
                     for (const tr of localTrades) {
-                        rows.push(`<span style="color:${tr.side === 'buy' ? '#2e7d32' : '#c62828'}"><b>${tr.side === 'buy' ? 'BUY' : 'SELL'} ${tr.shares}</b> @ ${fmtMoney(tr.price)}${tr.note ? ` — ${tr.note}` : ''}</span>`)
+                        rows.push(`<span style="color:${tr.side === 'buy' ? '#4dd0a5' : '#ff8a80'}"><b>${tr.side === 'buy' ? 'BUY' : 'SELL'} ${tr.shares}</b> @ ${fmtMoney(tr.price)}${tr.note ? ` — ${tr.note}` : ''}</span>`)
                     }
                     const localEvents = events.filter((e) => {
                         const et = Date.parse(e.time)
@@ -166,11 +171,23 @@
                 },
             },
             xAxis: [
-                { type: 'category', data: xLabels, gridIndex: 0, axisLabel: { show: false } },
-                { type: 'category', data: xLabels, gridIndex: 1 },
+                {
+                    type: 'category', data: xLabels, gridIndex: 0,
+                    axisLabel: { show: false },
+                    axisLine: { lineStyle: { color: '#2c4a6e' } },
+                },
+                {
+                    type: 'category', data: xLabels, gridIndex: 1,
+                    axisLine: { lineStyle: { color: '#2c4a6e' } },
+                    axisLabel: { color: '#9fb3c8' },
+                },
             ],
             yAxis: [
-                { type: 'value', scale: true, gridIndex: 0 },
+                {
+                    type: 'value', scale: true, gridIndex: 0,
+                    axisLabel: { color: '#9fb3c8' },
+                    splitLine: { lineStyle: { color: '#1d3a5c' } },
+                },
                 { type: 'value', gridIndex: 1, axisLabel: { show: false }, splitLine: { show: false } },
             ],
             series: [
@@ -188,7 +205,7 @@
                     showSymbol: false,
                     // Thin and desaturated so it reads as a background trend
                     // guide rather than competing with the candles.
-                    lineStyle: { width: 0.8, color: 'rgba(21, 101, 192, 0.35)' },
+                    lineStyle: { width: 0.8, color: 'rgba(100, 181, 246, 0.4)' },
                     silent: true,
                     xAxisIndex: 0,
                     yAxisIndex: 0,
@@ -269,6 +286,10 @@
         display: flex;
         flex-direction: column;
         gap: 0.3rem;
+        background: #10233c;
+        border: 1px solid #2c4a6e;
+        border-radius: 6px;
+        padding: 0.5rem;
     }
 
     .range-buttons {
@@ -280,16 +301,21 @@
     .range-buttons button {
         padding: 0.2rem 0.8rem;
         font-size: 0.8rem;
-        border: 1px solid #bbb;
+        border: 1px solid #3d5a80;
         border-radius: 4px;
-        background: #fafafa;
+        background: #1b263b;
+        color: #c9d6e4;
         cursor: pointer;
     }
 
+    .range-buttons button:hover {
+        border-color: #f0af44;
+    }
+
     .range-buttons button.active {
-        background: #1565c0;
-        border-color: #1565c0;
-        color: white;
+        background: #f0af44;
+        border-color: #f0af44;
+        color: #10233c;
         font-weight: 600;
     }
 

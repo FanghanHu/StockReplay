@@ -76,17 +76,19 @@
     .stock-list {
         display: flex;
         flex-direction: column;
-        border: 1px solid #ddd;
+        border: 1px solid #2c4a6e;
         border-radius: 6px;
         overflow: hidden;
         height: 100%;
+        background: #10233c;
     }
 
     .list-header {
         padding: 0.4rem 0.6rem;
-        background: #f5f5f5;
+        background: #16304f;
         font-weight: 600;
-        border-bottom: 1px solid #ddd;
+        border-bottom: 1px solid #2c4a6e;
+        color: #e0e6f0;
     }
 
     .list-body {
@@ -100,21 +102,26 @@
         text-align: left;
         padding: 0.4rem 0.6rem;
         border: none;
-        border-bottom: 1px solid #eee;
-        background: white;
+        border-bottom: 1px solid #1d3a5c;
+        background: #10233c;
+        color: #e0e6f0;
         cursor: pointer;
     }
 
+    .row:hover {
+        background: #16304f;
+    }
+
     .row.held {
-        background: #e8f5e9;
+        background: #12352b;
     }
 
     .row.traded {
-        background: #fff8e1;
+        background: #33301a;
     }
 
     .row.selected {
-        outline: 2px solid #1565c0;
+        outline: 2px solid #f0af44;
         outline-offset: -2px;
     }
 
@@ -125,11 +132,11 @@
     }
 
     .up {
-        color: #2e7d32;
+        color: #4dd0a5;
     }
 
     .down {
-        color: #c62828;
+        color: #ff8a80;
     }
 
     .row-bottom {
@@ -137,7 +144,7 @@
         justify-content: space-between;
         align-items: center;
         font-size: 0.85rem;
-        color: #444;
+        color: #9fb3c8;
     }
 
     .badge {
@@ -148,11 +155,11 @@
 
     .held-badge {
         background: #2e7d32;
-        color: white;
+        color: #eafff3;
     }
 
     .traded-badge {
         background: #f9a825;
-        color: #333;
+        color: #33280a;
     }
 </style>

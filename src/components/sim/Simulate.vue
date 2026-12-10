@@ -262,13 +262,14 @@
 
     .finished-banner {
         padding: 0.6rem;
-        background: #fff3cd;
+        background: #33301a;
         border: 1px solid #f0af44;
         border-radius: 6px;
         display: flex;
         gap: 0.8rem;
         align-items: center;
         justify-content: center;
+        color: #ffe082;
     }
 
     .finished-banner button {
@@ -276,6 +277,8 @@
         border-radius: 4px;
         border: 1px solid #b26a00;
         background: #f0af44;
+        color: #33280a;
+        font-weight: 700;
         cursor: pointer;
     }
 </style>

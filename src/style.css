@@ -9,8 +9,8 @@ body {
   min-height: 100vh;
   display: flex;
   place-items: center;
-  background-color: #ffffff;
-  color: #213547;
+  background-color: #0b1c2c;
+  color: #e0e6f0;
 }
 
 #app {
