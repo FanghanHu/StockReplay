@@ -47,18 +47,38 @@
         const fmtMoney = (v: number) => `$${v.toFixed(2)}`
         const fmtVolume = (v: number) => v.toLocaleString('en-US')
 
-        // Data rows as [time, value] pairs so the time axis spaces bars by real
-        // elapsed time: gaps (weekends, holidays, missing data) appear as gaps.
-        const closePoints = times.map((t, i) => [t, closes[i]])
-        const volumePoints = times.map((t, i) => [t, volumes[i]])
-        const rangePoints = times.map((t, i) => [t, lows[i], highs[i]])
+        // Category axis: bars are evenly spaced by index, so weekends and
+        // holidays do not create gaps in the chart.
+        const closeLine = closes.slice()
+
+        // Candle bodies span the previous close to the current close (not the
+        // bar's open), colored by that same change; the first bar of the
+        // window has no reference and stays neutral gray. Wicks still show
+        // the bar's true high/low.
+        const upColor = '#26a69a'
+        const downColor = '#ef5350'
+        const neutralColor = '#90a4ae'
+        const candlePoints = times.map((t, i) => {
+            const prevClose = i > 0 ? closes[i - 1] : null
+            const color = prevClose === null ? neutralColor : closes[i] >= prevClose ? upColor : downColor
+            const bodyBottom = prevClose === null ? Math.min(opens[i], closes[i]) : Math.min(prevClose, closes[i])
+            const bodyTop = prevClose === null ? Math.max(opens[i], closes[i]) : Math.max(prevClose, closes[i])
+            return {
+                value: [bodyBottom, bodyTop, lows[i], highs[i]],
+                itemStyle: { color, color0: color, borderColor: color, borderColor0: color },
+            }
+        })
+        const volumePoints = times.map((t, i) => {
+            const color = i === 0 ? neutralColor : closes[i] >= closes[i - 1] ? upColor : downColor
+            return { value: volumes[i], itemStyle: { color } }
+        })
 
         const tradePoints = trades
             .filter((tr) => tr.tick >= start && tr.tick <= end)
             .map((tr) => {
                 const i = tr.tick - start
                 return {
-                    value: [times[i], tr.price],
+                    value: [xLabels[i], tr.price],
                     itemStyle: { color: tr.side === 'buy' ? '#2e7d32' : '#c62828' },
                     symbolSize: 10,
                     tr,
@@ -72,7 +92,7 @@
                 let i = times.findIndex((x) => x >= t)
                 if (i < 0) i = times.length - 1
                 return {
-                    value: [t, closes[i]],
+                    value: [xLabels[i], closes[i]],
                     itemStyle: { color: '#ef6c00' },
                     symbolSize: 9,
                     e,
@@ -114,15 +134,20 @@
                     // Otherwise show the OHLCV data for the hovered bar.
                     const i = list.find((p) => p.dataIndex !== undefined)?.dataIndex
                     if (i === undefined || i < 0 || i >= times.length) return ''
-                    const change = i > 0 ? closes[i] - closes[i - 1] : 0
-                    const changePct = i > 0 && closes[i - 1] ? (change / closes[i - 1]) * 100 : 0
+                    const prevClose = i > 0 ? closes[i - 1] : null
+                    const change = prevClose !== null ? closes[i] - prevClose : 0
+                    const changePct = prevClose ? (change / prevClose) * 100 : 0
                     const changeColor = change >= 0 ? '#2e7d32' : '#c62828'
+                    const changeLabel = prevClose !== null
+                        ? ` <span style="color:${changeColor}">(${change >= 0 ? '+' : ''}${change.toFixed(2)}, ${change >= 0 ? '+' : ''}${changePct.toFixed(2)}%)</span>`
+                        : ''
                     const rows: string[] = [
                         `<b>${xLabels[i]} UTC</b>`,
                         `Open: ${fmtMoney(opens[i])}`,
                         `High: ${fmtMoney(highs[i])}`,
                         `Low: ${fmtMoney(lows[i])}`,
-                        `Close: ${fmtMoney(closes[i])} <span style="color:${changeColor}">(${change >= 0 ? '+' : ''}${change.toFixed(2)}, ${change >= 0 ? '+' : ''}${changePct.toFixed(2)}%)</span>`,
+                        `Prev Close: ${prevClose !== null ? fmtMoney(prevClose) : '—'}`,
+                        `Close: ${fmtMoney(closes[i])}${changeLabel}`,
                         `Volume: ${fmtVolume(volumes[i])}`,
                     ]
                     const localTrades = trades.filter((tr) => tr.tick - start === i)
@@ -141,8 +166,8 @@
                 },
             },
             xAxis: [
-                { type: 'time', gridIndex: 0, axisLabel: { show: false }, min: times[0], max: times[times.length - 1] },
-                { type: 'time', gridIndex: 1, min: times[0], max: times[times.length - 1] },
+                { type: 'category', data: xLabels, gridIndex: 0, axisLabel: { show: false } },
+                { type: 'category', data: xLabels, gridIndex: 1 },
             ],
             yAxis: [
                 { type: 'value', scale: true, gridIndex: 0 },
@@ -150,32 +175,24 @@
             ],
             series: [
                 {
-                    name: 'Close',
-                    type: 'line',
-                    data: closePoints,
-                    showSymbol: false,
-                    lineStyle: { width: 1.5, color: '#1565c0' },
+                    name: 'Candles',
+                    type: 'candlestick',
+                    data: candlePoints,
                     xAxisIndex: 0,
                     yAxisIndex: 0,
                 },
                 {
-                    name: 'Range',
-                    type: 'custom',
-                    renderItem: (params: any, api: any) => {
-                        const x = api.coord([api.value(0), 0])[0]
-                        const lowY = api.coord([api.value(0), api.value(1)])[1]
-                        const highY = api.coord([api.value(0), api.value(2)])[1]
-                        return {
-                            type: 'line',
-                            shape: { x1: x, y1: lowY, x2: x, y2: highY },
-                            style: { stroke: '#90a4ae', lineWidth: 1 },
-                        }
-                    },
-                    encode: { x: 0, y: [1, 2] },
-                    data: rangePoints,
+                    name: 'Close',
+                    type: 'line',
+                    data: closeLine,
+                    showSymbol: false,
+                    // Thin and desaturated so it reads as a background trend
+                    // guide rather than competing with the candles.
+                    lineStyle: { width: 0.8, color: 'rgba(21, 101, 192, 0.35)' },
+                    silent: true,
                     xAxisIndex: 0,
                     yAxisIndex: 0,
-                    silent: true,
+                    z: 4,
                 },
                 {
                     name: 'Trades',
@@ -200,8 +217,6 @@
                     data: volumePoints,
                     xAxisIndex: 1,
                     yAxisIndex: 1,
-                    itemStyle: { color: '#b0bec5' },
-                    barMaxWidth: 8,
                 },
             ],
         }
