@@ -24,7 +24,7 @@
         <div v-if="modal" class="modal-backdrop" @click.self="closeModal">
             <div class="modal">
                 <h3>{{ modalTitle }}</h3>
-                <p class="modal-stock">{{ sim.selectedTicker }} @ {{ currentPriceLabel }}</p>
+                <p class="modal-stock">{{ sim.selectedTicker }} @ {{ currentPriceLabel() }}</p>
 
                 <label v-if="needsPrice">
                     {{ modal === 'stop-loss' ? 'Stop price' : 'Limit price' }}
@@ -32,7 +32,12 @@
                 </label>
                 <label>
                     Shares
-                    <input type="number" step="1" min="1" v-model.number="form.shares" />
+                    <span class="shares-row">
+                        <input type="number" step="1" min="1" v-model.number="form.shares" />
+                        <button type="button" class="max-btn" :disabled="maxShares <= 0" @click="form.shares = maxShares">
+                            Max
+                        </button>
+                    </span>
                 </label>
                 <label>
                     Note (optional)
@@ -79,15 +84,37 @@
 
     const needsPrice = computed(() => modal.value === 'limit-buy' || modal.value === 'limit-sell' || modal.value === 'stop-loss')
 
-    const currentPriceLabel = computed(() => {
+    /**
+     * The most shares the player could trade right now: for buys, what the
+     * cash affords at the entered price; for sells, what they hold. Limit
+     * orders use the limit price since that is what will execute at.
+     */
+    const maxShares = computed(() => {
         void sim.version
         const engine = sim.engine
-        if (!engine) return '—'
+        if (!engine || !modal.value) return 0
+        const kind = modal.value
+        if (kind === 'sell' || kind === 'limit-sell' || kind === 'stop-loss') {
+            return engine.positions.get(sim.selectedTicker)?.shares ?? 0
+        }
+        const price = kind === 'buy' ? currentPrice.value : form.price
+        if (!(price > 0)) return 0
+        return Math.floor(engine.cash / price)
+    })
+
+    const currentPrice = computed(() => {
+        void sim.version
+        const engine = sim.engine
+        if (!engine) return 0
         const idx = engine.timeline.stocks.get(sim.selectedTicker)?.indices[engine.tickIndex] ?? -1
         const stock = sim.stocks.find((s) => s.ticker === sim.selectedTicker)
-        if (!stock || idx < 0) return 'no bar'
-        return `$${stock.close[idx].toFixed(2)}`
+        return stock && idx >= 0 ? stock.close[idx] : 0
     })
+
+    function currentPriceLabel(): string {
+        void sim.version
+        return currentPrice.value > 0 ? `$${currentPrice.value.toFixed(2)}` : 'no bar'
+    }
 
     function openModal(kind: ModalKind): void {
         if (!sim.engine || sim.finished) return
@@ -323,6 +350,36 @@
         gap: 0.2rem;
         font-size: 0.9rem;
         font-weight: 600;
+    }
+
+    .shares-row {
+        display: flex;
+        gap: 0.4rem;
+    }
+
+    .shares-row input {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .max-btn {
+        border: 1px solid #3d5a80;
+        background: #1b263b;
+        color: #f0af44;
+        border-radius: 4px;
+        padding: 0 0.7rem;
+        font-size: 0.8rem;
+        font-weight: 700;
+        cursor: pointer;
+    }
+
+    .max-btn:hover:not(:disabled) {
+        border-color: #f0af44;
+    }
+
+    .max-btn:disabled {
+        opacity: 0.4;
+        cursor: not-allowed;
     }
 
     .modal input {

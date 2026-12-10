@@ -137,7 +137,6 @@
     }
 
     .worth.hold {
-        opacity: 0.85;
         font-size: 0.9rem;
         position: relative;
         cursor: help;
