@@ -9,9 +9,23 @@
                 :title="`Just hold ${hold.ticker}: bought with all cash at the first available price`">
                 Hold {{ hold.ticker }}: <b :class="hold.delta >= 0 ? 'up' : 'down'">{{ money(hold.worth) }}</b>
             </span>
-            <span v-if="randomTrader" class="worth random"
-                title="Fake player making one random trade every 1-100 ticks">
+            <span v-if="randomTrader !== null" class="worth random"
+                title="Fake player making one random trade every 1-100 ticks"
+                @mouseenter="holdingsOpen = true" @mouseleave="holdingsOpen = false">
                 Random: <b :class="randomTrader >= 10000 ? 'up' : 'down'">{{ money(randomTrader) }}</b>
+                <span v-if="holdingsOpen" class="holdings-popup">
+                    <span class="holdings-title">Random trader holdings</span>
+                    <span class="holdings-desc">
+                        A fake player that trades randomly. there are no strategies or logic behind its trades, but it can be fun to watch how it performs.
+                    </span>
+                    <span class="holdings-row"><span>Cash</span><b>{{ money(randomHoldings?.cash ?? 0) }}</b></span>
+                    <span v-for="pos in randomHoldings?.positions ?? []" :key="pos.ticker" class="holdings-row">
+                        <span>{{ pos.ticker }} × {{ pos.shares }}</span>
+                        <b :class="pos.price >= pos.avgCost ? 'up' : 'down'">{{ money(pos.shares * pos.price) }}</b>
+                    </span>
+                    <span v-if="(randomHoldings?.positions.length ?? 0) === 0" class="holdings-empty">No positions yet</span>
+                    <span class="holdings-foot">{{ randomHoldings?.tradeCount ?? 0 }} trades made</span>
+                </span>
             </span>
         </div>
         <div class="right">
@@ -29,14 +43,15 @@
 </template>
 
 <script setup lang="ts">
-    import { computed } from 'vue'
-    import { sim } from './store'
+    import { computed, ref } from 'vue'
+    import { sim, type RandomTraderHoldings } from './store'
     import { formatDateTime, formatMoney as money } from '../../lib/format'
 
     const props = defineProps<{
         speed: number
         paused: boolean
         randomTrader: number | null
+        randomHoldings: RandomTraderHoldings | null
     }>()
 
     defineEmits<{
@@ -44,6 +59,8 @@
         (e: 'toggle-pause'): void
         (e: 'update:speed', value: number): void
     }>()
+
+    const holdingsOpen = ref(false)
 
     // version dependency keeps the bar reactive to engine ticks.
     const dateTimeLabel = computed(() => {
@@ -95,6 +112,64 @@
     .worth.hold {
         opacity: 0.85;
         font-size: 0.9rem;
+    }
+
+    .worth.random {
+        position: relative;
+        cursor: help;
+    }
+
+    .holdings-popup {
+        position: absolute;
+        top: 100%;
+        right: 0;
+        margin-top: 6px;
+        min-width: 220px;
+        background: #1c3d5a;
+        border: 1px solid #486581;
+        border-radius: 6px;
+        padding: 0.5rem 0.7rem;
+        display: flex;
+        flex-direction: column;
+        gap: 0.25rem;
+        font-size: 0.85rem;
+        text-align: left;
+        z-index: 50;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+        cursor: default;
+    }
+
+    .holdings-title {
+        font-weight: 700;
+        border-bottom: 1px solid #486581;
+        padding-bottom: 0.25rem;
+        margin-bottom: 0.15rem;
+    }
+
+    .holdings-desc {
+        opacity: 0.8;
+        font-size: 0.78rem;
+        line-height: 1.3;
+        margin-bottom: 0.25rem;
+    }
+
+    .holdings-row {
+        display: flex;
+        justify-content: space-between;
+        gap: 1rem;
+    }
+
+    .holdings-empty {
+        opacity: 0.7;
+        font-style: italic;
+    }
+
+    .holdings-foot {
+        border-top: 1px solid #486581;
+        padding-top: 0.25rem;
+        margin-top: 0.15rem;
+        opacity: 0.8;
+        font-size: 0.75rem;
     }
 
     .up {

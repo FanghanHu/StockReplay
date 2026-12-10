@@ -1,6 +1,7 @@
 <template>
     <div class="simulate" v-if="sim.engine">
         <StatusBar :speed="speed" :paused="paused" :random-trader="randomTraderWorth"
+            :random-holdings="randomTraderHoldings"
             @restart="$emit('restart')" @toggle-pause="togglePause" @update:speed="speed = $event" />
 
         <div class="layout">
@@ -29,7 +30,7 @@
 
 <script setup lang="ts">
     import { computed, onBeforeUnmount, onMounted, ref, watch } from 'vue'
-    import { sim, selectedStock, type ChartRange } from './store'
+    import { sim, selectedStock, type ChartRange, type RandomTraderHoldings } from './store'
     import StatusBar from './StatusBar.vue'
     import StockList from './StockList.vue'
     import StockChart from './StockChart.vue'
@@ -46,6 +47,8 @@
     let timer: number | null = null
     let randomTrader: RandomTrader | null = null
     const randomTraderWorth = ref<number | null>(null)
+    /** Snapshot of the random trader's holdings for the status bar hover tooltip. */
+    const randomTraderHoldings = ref<RandomTraderHoldings | null>(null)
     const finalWorth = ref(0)
     const chartRange = ref<ChartRange>('month')
 
@@ -101,7 +104,9 @@
         if (!engine || engine.status !== 'running') return
         const advanced = engine.tick()
         if (randomTrader) {
-            randomTraderWorth.value = randomTrader.netWorth(currentPrices())
+            const prices = currentPrices()
+            randomTraderWorth.value = randomTrader.netWorth(prices)
+            randomTraderHoldings.value = snapshotHoldings(randomTrader, prices)
         }
         const status: string = engine.status
         if (!advanced || status === 'finished') {
@@ -120,6 +125,19 @@
             if (idx >= 0) prices.set(stock.ticker, stock.close[idx])
         }
         return prices
+    }
+
+    /** Copies the trader's positions into a plain snapshot for display. */
+    function snapshotHoldings(trader: RandomTrader, prices: Map<string, number>): RandomTraderHoldings {
+        const positions = Array.from(trader.positions.entries())
+            .map(([ticker, pos]) => ({
+                ticker,
+                shares: pos.shares,
+                avgCost: pos.avgCost,
+                price: prices.get(ticker) ?? pos.avgCost,
+            }))
+            .sort((a, b) => b.shares * b.price - a.shares * a.price)
+        return { cash: trader.cash, positions, tradeCount: trader.trades.length }
     }
 
     function startLoop(): void {

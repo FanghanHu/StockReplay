@@ -12,6 +12,21 @@ export const CHART_RANGES: Array<{ key: ChartRange; label: string }> = [
     { key: 'max', label: 'Max' },
 ]
 
+/** A snapshot of one holding of the random-trading bot. */
+export interface RandomTraderPosition {
+    ticker: string
+    shares: number
+    avgCost: number
+    price: number
+}
+
+/** A plain snapshot of the random trader's portfolio for display. */
+export interface RandomTraderHoldings {
+    cash: number
+    positions: RandomTraderPosition[]
+    tradeCount: number
+}
+
 export interface SimState {
     stocks: LoadedStock[]
     engine: Engine | null
