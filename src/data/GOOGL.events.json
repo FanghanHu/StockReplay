@@ -1,0 +1,122 @@
+[
+  {
+    "time": "2004-10-22T04:00:00Z",
+    "Title": "[MOCK] Company details cost-reduction program",
+    "summary": "Mock event: hypothetical headline used to test event rendering, tooltips, and filtering. It contains no real news and should not be interpreted as financial information.",
+    "importance": "medium",
+    "links": [
+      "https://example.com/mock-news/2004-10-22/8647",
+      "https://example.org/sample/80006"
+    ]
+  },
+  {
+    "time": "2005-10-21T04:00:00Z",
+    "Title": "[MOCK] Company announces quarterly earnings beat",
+    "summary": "This is placeholder mock content generated for development. Real news events will replace this file. The simulated summary describes a hypothetical development that moved the stock, written only to exercise the event feed UI.",
+    "importance": "medium",
+    "links": [
+      "https://example.com/mock-news/2005-10-21/5304",
+      "https://example.org/sample/84464"
+    ]
+  },
+  {
+    "time": "2008-04-18T04:00:00Z",
+    "Title": "[MOCK] Company files updated guidance for next quarter",
+    "summary": "Sample text for the event card layout. The real implementation will pull summaries from news coverage within the 300-word limit described in the data readme.",
+    "importance": "medium",
+    "links": [
+      "https://example.com/mock-news/2008-04-18/9440",
+      "https://example.org/sample/34109"
+    ]
+  },
+  {
+    "time": "2008-09-29T04:00:00Z",
+    "Title": "[MOCK] Management restructuring reported by outlets",
+    "summary": "Development placeholder. When real event data is populated, this summary will be replaced with a concise report of what happened, why it mattered, and how the market reacted.",
+    "importance": "high",
+    "links": [
+      "https://example.com/mock-news/2008-09-29/2341",
+      "https://example.org/sample/60651"
+    ]
+  },
+  {
+    "time": "2008-10-13T04:00:00Z",
+    "Title": "[MOCK] Board approves additional buyback authorization",
+    "summary": "Development placeholder. When real event data is populated, this summary will be replaced with a concise report of what happened, why it mattered, and how the market reacted.",
+    "importance": "low",
+    "links": [
+      "https://example.com/mock-news/2008-10-13/8326",
+      "https://example.org/sample/97692"
+    ]
+  },
+  {
+    "time": "2008-10-28T04:00:00Z",
+    "Title": "[MOCK] Institutional investors increase exposure",
+    "summary": "Development placeholder. When real event data is populated, this summary will be replaced with a concise report of what happened, why it mattered, and how the market reacted.",
+    "importance": "high",
+    "links": [
+      "https://example.com/mock-news/2008-10-28/7971",
+      "https://example.org/sample/17654"
+    ]
+  },
+  {
+    "time": "2010-10-15T04:00:00Z",
+    "Title": "[MOCK] Company announces partnership expansion",
+    "summary": "Mock event: hypothetical headline used to test event rendering, tooltips, and filtering. It contains no real news and should not be interpreted as financial information.",
+    "importance": "critical",
+    "links": [
+      "https://example.com/mock-news/2010-10-15/4327",
+      "https://example.org/sample/18886"
+    ]
+  },
+  {
+    "time": "2011-07-15T04:00:00Z",
+    "Title": "[MOCK] Supply chain constraints ease, production ramps",
+    "summary": "Mock event: hypothetical headline used to test event rendering, tooltips, and filtering. It contains no real news and should not be interpreted as financial information.",
+    "importance": "critical",
+    "links": [
+      "https://example.com/mock-news/2011-07-15/2885",
+      "https://example.org/sample/28087"
+    ]
+  },
+  {
+    "time": "2013-10-18T04:00:00Z",
+    "Title": "[MOCK] Regulators open review of industry practices",
+    "summary": "This is placeholder mock content generated for development. Real news events will replace this file. The simulated summary describes a hypothetical development that moved the stock, written only to exercise the event feed UI.",
+    "importance": "medium",
+    "links": [
+      "https://example.com/mock-news/2013-10-18/3232",
+      "https://example.org/sample/68140"
+    ]
+  },
+  {
+    "time": "2015-07-17T04:00:00Z",
+    "Title": "[MOCK] Supply chain constraints ease, production ramps",
+    "summary": "Mock event: hypothetical headline used to test event rendering, tooltips, and filtering. It contains no real news and should not be interpreted as financial information.",
+    "importance": "critical",
+    "links": [
+      "https://example.com/mock-news/2015-07-17/1161",
+      "https://example.org/sample/38699"
+    ]
+  },
+  {
+    "time": "2020-03-16T04:00:00Z",
+    "Title": "[MOCK] Supply chain constraints ease, production ramps",
+    "summary": "This is placeholder mock content generated for development. Real news events will replace this file. The simulated summary describes a hypothetical development that moved the stock, written only to exercise the event feed UI.",
+    "importance": "medium",
+    "links": [
+      "https://example.com/mock-news/2020-03-16/7805",
+      "https://example.org/sample/30174"
+    ]
+  },
+  {
+    "time": "2026-10-29T04:00:00Z",
+    "Title": "[MOCK] Board approves additional buyback authorization",
+    "summary": "Sample text for the event card layout. The real implementation will pull summaries from news coverage within the 300-word limit described in the data readme.",
+    "importance": "low",
+    "links": [
+      "https://example.com/mock-news/2026-10-29/6142",
+      "https://example.org/sample/31040"
+    ]
+  }
+]

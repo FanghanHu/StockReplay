@@ -1,0 +1,111 @@
+import { reactive } from 'vue'
+import { Engine } from '../../lib/engine'
+import { availableTickers, loadStocks, type LoadedStock } from '../../lib/dataLoader'
+import type { SimulationOptions, StockEvent, Trade } from '../../lib/types'
+
+export type ChartRange = 'day' | 'week' | 'month' | 'max'
+
+export const CHART_RANGES: Array<{ key: ChartRange; label: string }> = [
+    { key: 'day', label: 'Day' },
+    { key: 'week', label: 'Week' },
+    { key: 'month', label: 'Month' },
+    { key: 'max', label: 'Max' },
+]
+
+export interface SimState {
+    stocks: LoadedStock[]
+    engine: Engine | null
+    /** Merged event feed across all stocks, newest first, capped at 50. */
+    eventFeed: StockEvent[]
+    /** Ticker of the stock shown in the main display. */
+    selectedTicker: string
+    loading: boolean
+    loadError: string | null
+    loadProgress: { loaded: number; total: number; ticker: string } | null
+    started: boolean
+    finished: boolean
+    /** Monotonic counter bumped on every engine tick so views can react. */
+    version: number
+}
+
+export const sim = reactive<SimState>({
+    stocks: [],
+    engine: null,
+    eventFeed: [],
+    selectedTicker: '',
+    loading: false,
+    loadError: null,
+    loadProgress: null,
+    started: false,
+    finished: false,
+    version: 0,
+})
+
+const EVENT_FEED_CAP = 50
+
+export function resetSim(): void {
+    sim.stocks = []
+    sim.engine = null
+    sim.eventFeed = []
+    sim.selectedTicker = ''
+    sim.loading = false
+    sim.loadError = null
+    sim.loadProgress = null
+    sim.started = false
+    sim.finished = false
+    sim.version++
+}
+
+export function tickerList(): string[] {
+    return availableTickers().filter((t) => t !== 'ALL')
+}
+
+export async function startSimulation(tickers: string[], fromMs: number, toMs: number): Promise<void> {
+    resetSim()
+    sim.loading = true
+    sim.loadError = null
+    try {
+        const stocks = await loadStocks(tickers, fromMs, toMs, (p) => {
+            sim.loadProgress = p
+        })
+        const options: SimulationOptions = { start: fromMs, end: toMs }
+        const engine = new Engine(stocks, options)
+        const allEvents = stocks.flatMap((s) => s.events)
+        engine.setEvents(allEvents)
+        sim.stocks = stocks
+        sim.engine = engine
+        sim.selectedTicker = tickers[0] ?? ''
+        sim.eventFeed = [...allEvents].sort((a, b) => Date.parse(b.time) - Date.parse(a.time)).slice(0, EVENT_FEED_CAP)
+
+        engine.onTick((payload) => {
+            sim.version++
+            if (payload.events.length > 0) {
+                // Events fire when the tick reaches them, but stocks can share
+                // timestamps, so re-sort the merged feed to keep it newest-first.
+                const merged = [...sim.eventFeed, ...payload.events]
+                    .sort((a, b) => Date.parse(b.time) - Date.parse(a.time))
+                    .slice(0, EVENT_FEED_CAP)
+                sim.eventFeed = merged
+            }
+            if (engine.status === 'finished') sim.finished = true
+        })
+        engine.onStatus((status) => {
+            sim.version++
+            if (status === 'finished') sim.finished = true
+        })
+        sim.started = true
+    } catch (err) {
+        sim.loadError = err instanceof Error ? err.message : String(err)
+    } finally {
+        sim.loading = false
+        sim.loadProgress = null
+    }
+}
+
+export function selectedStock(): LoadedStock | null {
+    return sim.stocks.find((s) => s.ticker === sim.selectedTicker) ?? null
+}
+
+export function tradesForTicker(ticker: string): Trade[] {
+    return sim.engine ? sim.engine.trades.filter((t) => t.ticker === ticker) : []
+}
