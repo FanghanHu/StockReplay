@@ -10,3 +10,9 @@ Simulation game. vue.js. E-chart.js. TypeScript. Test oriented development.
 - Do not commit changes
 - Don't add new dependencies without asking first.
 - If requirements are ambiguous, ask before writing a lot of code.
+- For gathering events data
+    - Gathering event data is a huge task, expect to do the work across multiple sessions
+    - Work on one stock at a time, search for events related to it one day at a time, starting from the most recent date.
+    - Ignore small events, record only events that effect the market.
+    - save the gathered events into file as soon as you get them, do not keep a lot of events in memory or in context.
+    - Write a log file in the `/src/data` folder, call it `events.log`, log a line when a date for a stock has been researched. So progress can be tracked, and work can be resumed after interruption.
