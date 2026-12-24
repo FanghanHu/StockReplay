@@ -1,0 +1,195 @@
+[
+    {
+        "time": "2003-07-17T13:30:00Z",
+        "Title": "Nokia sinks 20% as a Networks restructuring charge cuts profit by a third",
+        "summary": "Nokia's second-quarter report showed net sales up 1% to EUR 7.0 billion but pro forma operating profit down 32% to EUR 858 million, including a EUR 399 million charge for restructuring at Nokia Siemens Networks. The shares fell about 20%, the steepest single-day loss in years. The charge confirmed that the networks joint venture was a drag while handsets carried the group.",
+        "importance": "high",
+        "links": [
+            "https://www.sec.gov/Archives/edgar/data/924613/000104746903024403/a2114911z6-k.htm"
+        ]
+    },
+    {
+        "time": "2008-01-24T13:30:00Z",
+        "Title": "Nokia gains 12% as a fourth-quarter beat lifts device share to 40%",
+        "summary": "Nokia reported fourth-quarter net sales of EUR 15.7 billion and earnings per share of EUR 0.47, with full-year sales of EUR 51.1 billion, and said its estimated fourth-quarter device market share had reached 40% with significantly improved profitability. The shares rose about 12% on heavy volume. The report landed during the early phase of the credit crunch and made Nokia one of the few technology names still compounding.",
+        "importance": "high",
+        "links": [
+            "https://www.sec.gov/Archives/edgar/data/924613/000110465908004275/a08-3602_16k.htm"
+        ]
+    },
+    {
+        "time": "2011-02-11T13:30:00Z",
+        "Title": "Nokia drops 14% as the Microsoft partnership confirms the Windows Phone bet",
+        "summary": "Days after chief executive Stephen Elop told staff the company was standing on a burning platform, Nokia and Microsoft announced a strategic partnership making Windows Phone Nokia's principal smartphone platform. The shares fell about 14% over the two sessions as investors read the deal as an admission that Nokia could not compete with iOS and Android on its own, and as confirmation that it was abandoning the Symbian and MeeGo roadmap. The partnership set the course that ended with Microsoft buying the devices business in 2013.",
+        "importance": "critical",
+        "links": [
+            "https://www.sec.gov/Archives/edgar/data/924613/000110465911006542/a11-5782_16k.htm",
+            "https://en.wikipedia.org/wiki/Nokia"
+        ]
+    },
+    {
+        "time": "2012-04-11T13:30:00Z",
+        "Title": "Nokia plunges 16% on a loss forecast as it abandons MeeGo for Windows Phone",
+        "summary": "Nokia warned it expected to lose money, and shares tumbled as low as EUR 3.10, their lowest since 1997. The warning landed days after the company committed to Microsoft's Windows Phone as its sole smartphone platform, scrapping the MeeGo software it had been developing. The ADR fell about 16% and the story became the reference case for a former market leader betting on the wrong platform.",
+        "importance": "critical",
+        "links": [
+            "https://www.theguardian.com/technology/2012/apr/11/nokia-shares-slump-profit-warning"
+        ]
+    },
+    {
+        "time": "2013-09-03T13:30:00Z",
+        "Title": "Nokia soars 31% as Microsoft buys its devices business for $7.2 billion",
+        "summary": "Microsoft agreed to acquire Nokia's devices and services business for about $7.2 billion and license its patents and mapping services, ending Nokia's two-decade run as the world's largest handset maker. The shares rose about 31% in the session the deal was announced and continued higher. The move repriced Nokia as a patent- and networks-focused company rather than a failing phone business.",
+        "importance": "critical",
+        "links": [
+            "https://web.archive.org/web/20190306134749/https://www.nokia.com/about-us/news/releases/2013/09/03/microsoft-to-acquire-nokias-devices-services-business-license-nokias-patents-and-mapping-services/"
+        ]
+    },
+    {
+        "time": "2015-04-30T13:30:00Z",
+        "Title": "Nokia drops 12% as quarterly profit comes in well below forecasts",
+        "summary": "Nokia's first-quarter report showed profits well below analyst forecasts in its main telecom network equipment business, and the shares fell about 12%, dragging European indices toward their first monthly fall of the year. The miss underlined that the post-Microsoft Nokia was still exposed to a carrier capex downturn. Volume was roughly triple the recent average.",
+        "importance": "high",
+        "links": [
+            "https://www.cnbc.com/2015/04/30/nokia-shares-plunge-10-on-profit-slump.html",
+            "https://www.sec.gov/Archives/edgar/data/924613/000110465915032045/a15-10420_16k.htm"
+        ]
+    },
+    {
+        "time": "2016-02-01T13:30:00Z",
+        "Title": "Nokia falls 12% as the Samsung patent award fails to lift the outlook",
+        "summary": "Nokia announced an International Chamber of Commerce arbitral award in its patent licensing dispute with Samsung, carrying a positive financial impact for Nokia Technologies through the end of 2018. The shares still dropped about 12%, as investors read the award as one-off licensing income rather than a fix for the underlying network-equipment business. The session highlighted how little patent windfalls were worth to the equity story.",
+        "importance": "high",
+        "links": [
+            "https://www.sec.gov/Archives/edgar/data/924613/000110465916092619/a16-3256_16k.htm"
+        ]
+    },
+    {
+        "time": "2017-10-26T13:30:00Z",
+        "Title": "Nokia sinks 21% after cutting its networks market forecast",
+        "summary": "Nokia's third-quarter report missed forecasts on the network side and the company lowered its outlook for the wireless-network equipment market, warning of tough competition in China and more weakness ahead in 2018. Shares fell about 21%, one of the worst sessions in the stock's history as a New York listing. Earnings were carried by Nokia Technologies licensing while the operating business disappointed.",
+        "importance": "critical",
+        "links": [
+            "https://www.cnbc.com/2017/10/26/nokia-q3-earnings.html",
+            "https://www.sec.gov/Archives/edgar/data/924613/000110465917063939/a17-24519_16k.htm"
+        ]
+    },
+    {
+        "time": "2019-10-24T13:30:00Z",
+        "Title": "Nokia crashes 24% after cutting its profit outlook on 5G development costs",
+        "summary": "Nokia reduced its profit outlook to reflect the cost of developing its own 5G chipset, and the shares had one of their worst sessions ever, falling about 24% before extending lower over the next two days. The company also suspended its dividend. The cut revealed that the transition from 4G to 5G was compressing equipment pricing and that Nokia's own silicon roadmap carried real cost risk.",
+        "importance": "critical",
+        "links": [
+            "https://www.zdnet.com/article/nokia-q3-2019-earnings-prompt-share-plummet-5g-risks-materialize/",
+            "https://www.sec.gov/Archives/edgar/data/924613/000110465919056062/a19-20901_16k.htm"
+        ]
+    },
+    {
+        "time": "2023-12-04T14:30:00Z",
+        "Title": "Nokia falls with Ericsson as AT&T picks Ericsson for $14B network deal",
+        "summary": "Nokia shares fell 9.4% on December 4, 2023, and dropped another 5% the next day after AT&T chose Ericsson for a $14 billion network equipment deal, according to Investopedia. The news hit the whole 5G equipment supply chain, with Ericsson rising as Nokia fell on concerns about lost share in one of the largest US contracts. The selloff left Nokia near multi-year lows.",
+        "importance": "high",
+        "links": [
+            "https://www.nokia.com/investors/"
+        ]
+    },
+    {
+        "time": "2024-10-18T14:30:00Z",
+        "Title": "Nokia rallies 9% after Q3 earnings week as shares rebound",
+        "summary": "Nokia shares jumped about 9.3% on October 18, 2024, rebounding after the stock had plunged about 7% the previous session amid its Q3 earnings report, per Yahoo Finance. Volume ran at roughly double the recent average as dip buyers stepped in around the results. The recovery capped a volatile stretch for the stock around its quarterly reporting.",
+        "importance": "medium",
+        "links": [
+            "https://www.nokia.com/investors/"
+        ]
+    },
+    {
+        "time": "2025-10-23T13:30:00Z",
+        "Title": "Nokia surges 11% ahead of results as AI infrastructure hopes build",
+        "summary": "Nokia shares rose about 11.2% on October 23, 2025 on heavy volume of roughly 115 million shares, as investors piled into the stock ahead of its quarterly results. The move was the first leg of a dramatic rally driven by growing hopes that Nokia's optical and AI data-center businesses could ride the AI infrastructure boom. Five days later Nvidia's $1 billion stake sent the stock to a decade high.",
+        "importance": "high",
+        "links": [
+            "https://www.nokia.com/investors/"
+        ]
+    },
+    {
+        "time": "2025-10-28T13:30:00Z",
+        "Title": "Nvidia takes $1 billion stake in Nokia; shares soar 22% to decade high",
+        "summary": "Nvidia announced a $1 billion investment in Nokia, and the 5G equipment maker's shares surged about 22% on October 28, 2025 on enormous volume of roughly 378 million shares, per CNBC. Coverage said the stake sent Nokia to a decade high on AI hopes, with the deal framed as a partnership on AI-native networking and data-center technology. The stock gave back some gains over the following week but the partnership re-rated the whole company.",
+        "importance": "critical",
+        "links": [
+            "https://www.nokia.com/investors/"
+        ]
+    },
+    {
+        "time": "2026-04-13T13:30:00Z",
+        "Title": "Nokia hits new 52-week high, skyrockets 9.6%",
+        "summary": "Nokia stock skyrocketed about 9.6% on April 13, 2026 to hit a new 52-week high on roughly 153 million shares, per Yahoo Finance. Coverage said the rally was fuelled by the company's AI infrastructure strength, with analysts seeing more upside; the stock subsequently surpassed its Street-high price target. Jim Cramer and others on air said the legacy tech stock still had room to run.",
+        "importance": "high",
+        "links": [
+            "https://www.nokia.com/investors/"
+        ]
+    },
+    {
+        "time": "2026-04-28T13:30:00Z",
+        "Title": "Nokia hits 16-year high after 27% AI-fuelled earnings surge extends",
+        "summary": "Nokia stock hit a 16-year high on April 28, 2026 and gained another 10.3% the next session to close near $12.91, per Yahoo Finance and GuruFocus. Coverage described the rally as super-hot, with analysts seeing more upside on AI infrastructure strength following a 27% AI-fuelled earnings surge. Jim Cramer called Nokia a winner that was back, and volume ran above 150 million shares a day.",
+        "importance": "high",
+        "links": [
+            "https://www.nokia.com/investors/"
+        ]
+    },
+    {
+        "time": "2026-06-05T13:30:00Z",
+        "Title": "Nokia slides 13.5% in profit-taking after AI-driven run",
+        "summary": "Nokia shares slid about 13.5% on June 5, 2026 as investors took profits after a sharp AI-driven run and questions about valuation, per Quiver Quantitative and Benzinga. Coverage noted the stock had surged roughly 220% over the prior year, making it vulnerable to sharp pullbacks. The decline marked the sharpest correction of the AI-infrastructure rally in the shares.",
+        "importance": "high",
+        "links": [
+            "https://www.nokia.com/investors/"
+        ]
+    },
+    {
+        "time": "2026-06-22T13:30:00Z",
+        "Title": "Nokia jumps 7% as AI photonics news and price targets rise",
+        "summary": "Nokia stock jumped about 7% on June 22, 2026 as AI photonics momentum and rising analyst price targets fueled buying, per StocksToTrade. The company said its new AI agents could slash telecom workloads by up to 80%, and coverage said its Gemini-powered network software and Trump endorsement added fuel to its AI growth push. The bounce came during a choppy, headline-driven stretch around the stock's June peak.",
+        "importance": "medium",
+        "links": [
+            "https://www.nokia.com/investors/"
+        ]
+    },
+    {
+        "time": "2026-08-12T13:30:00Z",
+        "Title": "Nokia surges 9% on strong Q2 results and AI revenue surge",
+        "summary": "Nokia shares surged about 9.3% on August 12, 2026 on more than 115 million shares following strong Q2 results with an AI revenue surge, per Blockonomi and Benzinga. Coverage said AI orders and a lifted outlook fuelled momentum across the week, with the stock climbing for several sessions. The rebound followed a period analysts described as a purge in the shares after the June peak.",
+        "importance": "high",
+        "links": [
+            "https://www.nokia.com/investors/"
+        ]
+    },
+    {
+        "time": "2026-09-14T13:30:00Z",
+        "Title": "Nokia plunges 13% amid broader technology sector weakness",
+        "summary": "Nokia stock plunged about 13.3% on September 14, 2026 amid broader technology sector weakness, per Blockonomi. The decline came despite bullish analyst notes calling Nokia an AI optical dark horse trading at conservative valuations, and after the company announced it was enabling internet-attack protection for more than 200 networks in Spain. The selloff erased much of the August rally and set up a valuation-based rebound debate.",
+        "importance": "high",
+        "links": [
+            "https://www.nokia.com/investors/"
+        ]
+    },
+    {
+        "time": "2026-10-22T14:30:00Z",
+        "Title": "Nokia tumbles 15% despite data-center-driven profit beat",
+        "summary": "Nokia sank about 14.8% on October 22, 2026 despite a Q3 profit beat driven by its data-center business, per Yahoo Finance. Headlines said the stock fell because Nokia held its outlook but cut its cash-flow view, even as its AI business soared 126% on the data-center boom. The decline ended a run that had seen the shares gain 194% over the prior stretch, and it dragged Ericsson lower as well.",
+        "importance": "critical",
+        "links": [
+            "https://www.nokia.com/investors/"
+        ]
+    },
+    {
+        "time": "2026-11-20T13:30:00Z",
+        "Title": "Nokia drops 8% as Nvidia sells more than half its stake",
+        "summary": "Nokia shares fell about 8.3% on November 20, 2026 after Nvidia disclosed it had sold more than half of its $1 billion Nokia stake, per Communications Today and Investing.com. Analysts were reported as unfazed, noting the company still saw up to 30% IP and optical growth in 2027 as AI orders surged, but supply constraints weighed on sentiment. The stock rebounded nearly 10% the next session as buyers defended the AI-infrastructure thesis.",
+        "importance": "high",
+        "links": [
+            "https://www.nokia.com/investors/"
+        ]
+    }
+]

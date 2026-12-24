@@ -1,0 +1,155 @@
+[
+    {
+        "time": "1987-10-19T13:30:00Z",
+        "Title": "Intel sinks 32% in Black Monday's worst tech drawdown",
+        "summary": "The Dow's 22.6% collapse on Black Monday was the largest one-day fall in index history, and the semiconductor complex was among the hardest hit. Intel lost roughly a third of its value in the session as portfolio-insurance selling and programme trading amplified the panic across the market. The move is a reminder of how little company-specific news mattered that day: the entire equity market repriced at once.",
+        "importance": "critical",
+        "links": [
+            "https://en.wikipedia.org/wiki/Black_Monday_(1987)"
+        ]
+    },
+    {
+        "time": "2000-09-22T14:30:00Z",
+        "Title": "Intel plunges 22% on a third-quarter revenue warning",
+        "summary": "Intel warned after the close that third-quarter revenue would come in well below Wall Street's expectations, citing weakening demand in Europe. Shares were savaged the next session, falling about 22% and taking the rest of the semiconductor sector down with them. The warning marked the start of the 2000-01 dot-com peak unwinding through chip stocks, and Intel's guidance call became one of the year's most-watched corporate errors.",
+        "importance": "critical",
+        "links": [
+            "https://www.latimes.com/archives/la-xpm-2000-sep-22-fi-24926-story.html"
+        ]
+    },
+    {
+        "time": "2002-06-07T14:30:00Z",
+        "Title": "Intel drops 19% after cutting spending and lowering guidance",
+        "summary": "Intel cut its capital expenditure plan and lowered its revenue guidance, and the stock fell about 19% in a single session, dragging the Nasdaq and the Dow down with it. Analysts including J.P. Morgan and CIBC World Markets reset their ratings on the news. June 2002 became one of Intel's worst months on record, with shares down roughly a third as the semiconductor recession deepened.",
+        "importance": "critical",
+        "links": [
+            "https://www.cbc.ca/news/business/intel-shares-plunge-on-lowered-revenue-guidance-1.321866"
+        ]
+    },
+    {
+        "time": "2002-10-16T14:30:00Z",
+        "Title": "Intel falls 18% as a third-quarter miss caps the sector",
+        "summary": "Intel reported third-quarter profit that rose year on year but still fell short of expectations, on sales flat against the prior year, and lowered the bar for the fourth quarter. Shares dropped about 18% and the miss ended a short-lived technology rally. As a bellwether, Intel's guidance carried the whole chip complex lower that day.",
+        "importance": "high",
+        "links": [
+            "https://www.cbc.ca/news/business/intel-misses-wall-street-profit-forecasts-shares-take-big-drop-1.306403"
+        ]
+    },
+    {
+        "time": "2006-01-18T14:30:00Z",
+        "Title": "Intel sinks 11% after a fourth quarter that missed",
+        "summary": "Intel's fourth-quarter sales and earnings came in below analysts' expectations, and the stock fell about 11% the next session, leading US equities through their first two-day decline of 2006 alongside Yahoo. The disappointment foreshadowed a difficult year: Intel later cited weakened demand and share loss to AMD as pressures on sales. The report reset expectations for the company's margin profile going into the Core 2 era.",
+        "importance": "high",
+        "links": [
+            "https://www.intc.com/news-events/press-releases"
+        ]
+    },
+    {
+        "time": "2008-01-16T14:30:00Z",
+        "Title": "Intel drops 12% as profit and sales fall short",
+        "summary": "Intel reported fourth-quarter profit and sales that fell short of estimates and guided lower, sending the shares down about 12% and pulling Microsoft, Cisco and Yahoo down with it. The report landed in the middle of the 2008 bear market, when any chipmaker miss was amplified by falling PC demand. Intel's guidance was the session's dominant single-stock story.",
+        "importance": "high",
+        "links": [
+            "https://www.cnbc.com/2008/01/15/intel-profit-sales-fall-short-shares-plunge-after-hours.html"
+        ]
+    },
+    {
+        "time": "2018-01-26T20:15:00Z",
+        "Title": "Intel jumps 11% on a Q4 beat and an upbeat 2018 outlook",
+        "summary": "Intel's fourth-quarter results beat estimates and the company forecast a strong first quarter, lifting shares about 11% and putting the stock within reach of a seventeen-year high. Analysts credited diversification into data centre and other non-PC markets with carrying results above estimates, and Intel paired the report with a dividend increase. The session helped lift semiconductor exchange-traded funds off their early-February volatility lows.",
+        "importance": "high",
+        "links": [
+            "https://www.bloomberg.com/news/articles/2018-01-26/here-s-what-analysts-are-saying-about-intel-s-solid-earnings"
+        ]
+    },
+    {
+        "time": "2020-07-24T13:30:00Z",
+        "Title": "Intel plunges 16% as investors turn on manufacturing defects",
+        "summary": "Intel shares fell about 16% after the company detailed new manufacturing defects and the continued slip of its 7-nanometer process, erasing roughly $42 billion of market value in the session. The July announcement that 7nm would arrive in 2023 for servers had already damaged confidence, and this disclosure confirmed the roadmap risk was operational rather than one-off. AMD's market value passed Intel's around the same week, a symbolic marker of the leadership change.",
+        "importance": "critical",
+        "links": [
+            "https://www.intc.com/news-events/press-releases"
+        ]
+    },
+    {
+        "time": "2020-10-23T14:30:00Z",
+        "Title": "Intel falls 11% on weak data centre results and a paused buyback",
+        "summary": "Intel's third-quarter earnings beat on the top line but exposed fresh weakness in its data centre group, and management suspended the share buyback. Shares closed down more than 10% the following session, the worst day for the stock since the July manufacturing disclosures. The muted guidance reinforced the view that Intel's process transition was costing it share in the most profitable part of its business.",
+        "importance": "high",
+        "links": [
+            "https://www.cnbc.com/2020/10/23/intel-stock-slumps-in-premarket-after-weak-data-center-results-chip-delay.html"
+        ]
+    },
+    {
+        "time": "2021-10-22T13:30:00Z",
+        "Title": "Intel drops 12% as component shortages hurt the PC business",
+        "summary": "Intel warned that component shortages were damaging its PC chip business, and shares fell about 12% in the session. The commentary landed days before the company's quarterly report and turned the industry-wide shortage into a stock-specific problem, since Intel sells finished processors rather than only components. It was the first public signal that Intel's own supply chain, not just its manufacturing roadmap, was constraining growth.",
+        "importance": "high",
+        "links": [
+            "https://www.intc.com/news-events/press-releases"
+        ]
+    },
+    {
+        "time": "2026-09-17T14:00:00Z",
+        "Title": "Intel rallies on CPU demand as AI agents gain traction",
+        "summary": "Intel began a multi-session advance on the thesis that AI inference workloads running on general-purpose CPUs would benefit server silicon broadly, not only GPU accelerators. Analysts raised price targets on the strength of the narrative. Shares rose about 8% in the session, the first leg of a 25% five-day run.",
+        "importance": "medium",
+        "links": [
+            "https://www.intc.com/news-events/press-releases"
+        ]
+    },
+    {
+        "time": "2026-09-21T13:30:00Z",
+        "Title": "Intel jumps 12% as the semiconductor sector rallies on AI demand",
+        "summary": "Intel rose about 12% alongside AMD's climb to a $1 trillion market value and a broad chip rally driven by AI demand. Price targets moved higher across the sector as investors embraced the CPU-demand revival story. The move left the stock extended heading into its earnings report.",
+        "importance": "high",
+        "links": [
+            "https://www.intc.com/news-events/press-releases"
+        ]
+    },
+    {
+        "time": "2026-10-29T20:15:00Z",
+        "Title": "Intel plunges 23% after hours, blaming a PC slowdown for weak guidance",
+        "summary": "Intel's third-quarter report and guidance missed badly, with management attributing the shortfall to a slowdown in the PC market. Shares collapsed about 23% after hours and fell again the next session, producing the worst single-day decline since the 1970s and erasing roughly $140B of market value, including about $12B off the US government's stake. The drop reversed the entire autumn rally in a matter of sessions.",
+        "importance": "critical",
+        "links": [
+            "https://www.intc.com/news-events/press-releases"
+        ]
+    },
+    {
+        "time": "2026-10-30T14:30:00Z",
+        "Title": "Intel's decline deepens as the sector sells off",
+        "summary": "Intel continued lower alongside the rest of the semiconductor complex, which was de-rating on doubts about AI infrastructure spending. The stock's fall compounded the post-earnings collapse and extended the wipeout of the government's equity stake.",
+        "importance": "high",
+        "links": [
+            "https://www.intc.com/news-events/press-releases"
+        ]
+    },
+    {
+        "time": "2026-11-11T15:00:00Z",
+        "Title": "Intel rebounds 8% as oversold chip stocks attract buyers",
+        "summary": "Intel rose about 8% as Goldman Sachs declared chip stocks oversold and dip buyers returned to the sector after a heavy week. The rebound was a positioning trade following the post-earnings collapse rather than a response to new disclosure.",
+        "importance": "medium",
+        "links": [
+            "https://www.intc.com/news-events/press-releases"
+        ]
+    },
+    {
+        "time": "2026-11-20T14:30:00Z",
+        "Title": "Intel falls with the market as the S&P 500 corrects",
+        "summary": "Intel declined about 8% across the cluster as the broader market entered correction territory amid AI funding concerns and its longest losing streak since February 2020. The stock remained under pressure from the October guidance miss throughout.",
+        "importance": "medium",
+        "links": [
+            "https://www.intc.com/news-events/press-releases"
+        ]
+    },
+    {
+        "time": "2026-12-04T14:30:00Z",
+        "Title": "Chip stocks extend losses as Nvidia delays its filing",
+        "summary": "Intel fell about 7% with the semiconductor sector after Nvidia disclosed material weaknesses in internal controls and postponed its quarterly report. The governance news added to existing concerns about disclosure quality in AI-linked companies and pushed the group lower into the end of the year.",
+        "importance": "medium",
+        "links": [
+            "https://www.intc.com/news-events/press-releases"
+        ]
+    }
+]

@@ -1,0 +1,265 @@
+[
+    {
+        "time": "2022-09-13T12:30:00Z",
+        "Title": "August CPI resets Fed expectations and the Nasdaq 100 posts its worst day in two years",
+        "summary": "August consumer inflation came in above consensus and Wall Street suffered its biggest one-day loss in two years, with the Dow shedding roughly 1,300 points. The Nasdaq 100 fell about 5% and an ultra-leveraged version of the index dropped more than 16% in the session on enormous volume. Long-duration growth assets were repriced hardest as rate expectations moved higher within hours of the print. The session marked the start of the leg down that took the index into a full bear market.",
+        "importance": "critical",
+        "links": [
+            "https://www.proshares.com/our-etfs/leveraged-and-inverse/tqqq",
+            "https://www.bls.gov/schedule/news_release/cpi.htm"
+        ]
+    },
+    {
+        "time": "2022-11-10T13:30:00Z",
+        "Title": "Cooler October CPI triggers the best Nasdaq session since 2020",
+        "summary": "October inflation slowed more than expected and equities posted their best session since 2020, with the Nasdaq exploding higher and growth investors piling back into the most oversold names. An ultra-leveraged Nasdaq-100 fund gained roughly 22% in the session on record volume, one of the largest one-day moves in its history. The reflexive squeeze reflected how crowded the short-growth trade had become after a year of relentless selling. The relief rally faded within days as officials warned disinflation would be slow.",
+        "importance": "critical",
+        "links": [
+            "https://www.proshares.com/our-etfs/leveraged-and-inverse/tqqq",
+            "https://www.bls.gov/schedule/news_release/cpi.htm"
+        ]
+    },
+    {
+        "time": "2022-11-30T13:30:00Z",
+        "Title": "Powell's dovish Jackson Hole pivot lifts the Nasdaq and starts the 2023 rally",
+        "summary": "Federal Reserve Chair Jerome Powell indicated the central bank could slow the pace of rate hikes, and the S&P 500 rose 3.2% in the session that launched the 2023 bull market. The Nasdaq 100 outperformed and an ultra-leveraged version gained roughly 13% in the session. Rate-sensitive growth names led as yields fell over the following sessions. The pivot marked the point at which the 2022 bear market stopped being tradeable in the downside direction.",
+        "importance": "critical",
+        "links": [
+            "https://www.proshares.com/our-etfs/leveraged-and-inverse/tqqq",
+            "https://www.federalreserve.gov/newsevents/speech/powell20221130a.htm"
+        ]
+    },
+    {
+        "time": "2023-03-10T13:30:00Z",
+        "Title": "Regional bank stress spills into a broad technology rout",
+        "summary": "Global markets sank after a sharp selloff in US bank stocks, and risk assets extended losses as deposit-flight headlines dominated the tape. Technology stocks sold off further as investors de-risked across the board, and an ultra-leveraged Nasdaq fund fell about 4% in the session. Banking stress transmits to growth equities through risk appetite rather than fundamentals, which is why the two moved together. The episode preceded the stabilisation that set up the spring rally.",
+        "importance": "high",
+        "links": [
+            "https://www.proshares.com/our-etfs/leveraged-and-inverse/tqqq"
+        ]
+    },
+    {
+        "time": "2023-10-25T13:30:00Z",
+        "Title": "10-year Treasury yield tops 5% and bonds crash, hitting long-duration tech",
+        "summary": "The 10-year Treasury yield pushed above 5% for the first time in more than a decade, triggering a bond-market crash and the worst stretch for stocks of the year. The Nasdaq 100 fell more than 7% in the session as the highest-multiple names were repriced hardest. Leverage compounded the move, and the fund gave up a large share of its recent gains in a single day. The yield spike forced a broader de-rating that carried into November.",
+        "importance": "critical",
+        "links": [
+            "https://www.proshares.com/our-etfs/leveraged-and-inverse/tqqq",
+            "https://www.treasury.gov/resource-center/data-chart-center/interest-rates/Pages/TextView.aspx?data=yield"
+        ]
+    },
+    {
+        "time": "2023-12-13T13:30:00Z",
+        "Title": "Fed signals three 2024 cuts as the Nasdaq runs to record highs",
+        "summary": "The Federal Reserve cut its benchmark rate and projected three cuts for the following year, sending stocks to all-time highs and the Dow to a record close. The Nasdaq 100 rallied and an ultra-leveraged version added about 3.5% in the session, extending a multi-day advance that took the fund to new highs. The policy pivot compressed yields and revived the highest-duration corner of the market. The run continued over the next two sessions.",
+        "importance": "high",
+        "links": [
+            "https://www.proshares.com/our-etfs/leveraged-and-inverse/tqqq",
+            "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+        ]
+    },
+    {
+        "time": "2024-08-05T13:30:00Z",
+        "Title": "Yen carry trade unwind and a weak US report trigger a global tech rout",
+        "summary": "Japan's stock market plunged and led a global selloff as the yen strengthened and the largest carry trade in the world unwound, compounded by a weak US jobs report that revived recession fears. Tech stocks with global supply chains and heavy leverage sold off hardest, and an ultra-leveraged Nasdaq fund fell nearly 9% in the session on heavy volume. US indexes recovered the next day, but the episode exposed how quickly crowded positioning can reverse. Semiconductors and AI infrastructure names were among the worst hit.",
+        "importance": "critical",
+        "links": [
+            "https://www.proshares.com/our-etfs/leveraged-and-inverse/tqqq"
+        ]
+    },
+    {
+        "time": "2024-08-08T13:30:00Z",
+        "Title": "Soft US jobs report kills rate-hike fears and snaps the tech rebound",
+        "summary": "A weaker-than-expected US jobs report pushed rate-hike expectations off the table entirely and sent bond yields lower, triggering a sharp rebound in growth stocks. The Nasdaq 100 rallied and an ultra-leveraged version gained more than 9% in the session, recovering part of the previous week's collapse. The episode illustrated how fast sentiment can flip when labour data cracks. Semiconductors and AI names led the bounce.",
+        "importance": "high",
+        "links": [
+            "https://www.proshares.com/our-etfs/leveraged-and-inverse/tqqq",
+            "https://www.bls.gov/schedule/news_release/empsit.htm"
+        ]
+    },
+    {
+        "time": "2024-09-03T13:30:00Z",
+        "Title": "Weak jobs report and a record Nvidia wipeout hit the Nasdaq 100",
+        "summary": "A disappointing US jobs report revived recession fears and forced a global equity selloff, with Nvidia suffering the largest single-day loss in US market history at about $279 billion. Because of the index's heavy concentration, the Nasdaq 100 fell disproportionately and an ultra-leveraged version dropped about 9%. The company denied reports of a Department of Justice subpoena, but sentiment was damaged. The decline extended over the following week before a policy-driven rebound.",
+        "importance": "high",
+        "links": [
+            "https://www.proshares.com/our-etfs/leveraged-and-inverse/tqqq"
+        ]
+    },
+    {
+        "time": "2024-11-06T14:30:00Z",
+        "Title": "Trump election win and a Republican sweep send the Nasdaq to records",
+        "summary": "Donald Trump's presidential win, combined with Republican control of Congress, produced the largest one-day equity gain in two years and a broad rotation into deregulation-sensitive stocks. The Nasdaq 100 rallied and an ultra-leveraged version gained about 8% as megacap technology led. Expectations of lighter enforcement and continued support for AI infrastructure underpinned the move. The 'Trump trade' carried the index higher for weeks afterwards.",
+        "importance": "critical",
+        "links": [
+            "https://www.proshares.com/our-etfs/leveraged-and-inverse/tqqq"
+        ]
+    },
+    {
+        "time": "2024-12-18T13:30:00Z",
+        "Title": "Fed's dot-plot shock ends the rally and hits long-duration tech",
+        "summary": "The Federal Reserve cut rates but signalled fewer cuts for the following year, and stocks reversed sharply with the Dow losing more than 1,100 points in the session. Bond yields spiked and long-duration growth assets sold off hardest, with an ultra-leveraged Nasdaq fund falling almost 11% as the reversal completed. The episode ended the strongest stretch of the year and forced a de-risking that carried into the new year. Fewer projected cuts mattered more than the cut itself.",
+        "importance": "high",
+        "links": [
+            "https://www.proshares.com/our-etfs/leveraged-and-inverse/tqqq",
+            "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+        ]
+    },
+    {
+        "time": "2025-01-27T14:30:00Z",
+        "Title": "DeepSeek shock erases a record Nvidia market-cap loss and halts the AI trade",
+        "summary": "Chinese AI lab DeepSeek released a low-cost model rivaling leading US systems, prompting questions about how much compute the AI buildout actually requires. Nvidia posted the largest single-day market-value loss in US history at about $589 billion, and the Nasdaq 100's concentration in AI infrastructure amplified the damage. An ultra-leveraged version fell almost 9% in the session. The episode exposed how much of the index's performance depended on a single AI capital-spending thesis.",
+        "importance": "critical",
+        "links": [
+            "https://www.proshares.com/our-etfs/leveraged-and-inverse/tqqq"
+        ]
+    },
+    {
+        "time": "2025-03-10T13:30:00Z",
+        "Title": "Recession fears and tariff worries erase the year's gains as the Nasdaq 100 sheds $1.1 trillion",
+        "summary": "Wall Street ended sharply lower as recession fears loomed over the tariff agenda, and the Nasdaq 100 lost about $1.1 trillion in value in a tech meltdown that pushed the index to a six-month low. An ultra-leveraged version fell more than 11% in the session. Nvidia alone had shed roughly a trillion dollars of market capitalisation from its record high over the stretch. The selloff erased the year's gains and marked the start of the spring correction.",
+        "importance": "critical",
+        "links": [
+            "https://www.proshares.com/our-etfs/leveraged-and-inverse/tqqq"
+        ]
+    },
+    {
+        "time": "2025-04-03T13:30:00Z",
+        "Title": "Sweeping reciprocal tariffs trigger the worst tech session since the pandemic",
+        "summary": "The White House announced a comprehensive tariff regime including steep reciprocal levies on major trading partners, and US equities suffered their worst day since the pandemic crash. The Nasdaq 100 fell about 5% and an ultra-leveraged version dropped roughly 16% in the session, then another 18% the next day. Technology stocks with global supply chains and consumer exposure were hit hardest. Volatility spiked and all of the year's gains were erased in four sessions.",
+        "importance": "critical",
+        "links": [
+            "https://www.proshares.com/our-etfs/leveraged-and-inverse/tqqq",
+            "https://www.whitehouse.gov/briefings-statements/"
+        ]
+    },
+    {
+        "time": "2025-04-09T13:30:00Z",
+        "Title": "90-day tariff pause produces a historic rebound in growth stocks",
+        "summary": "The administration paused the higher reciprocal tariff rates for most trading partners for 90 days, and US stocks shot to historic one-day gains, with the S&P 500 up about 9.3%. The Nasdaq 100 rebounded sharply and an ultra-leveraged version gained roughly 35% in the session, its largest one-day move in years. The move showed the asymmetry of daily-reset leverage: the same mechanism that compounded losses in the crash compounded gains in the reversal. Prices did not fully recover, but sentiment reset.",
+        "importance": "critical",
+        "links": [
+            "https://www.proshares.com/our-etfs/leveraged-and-inverse/tqqq",
+            "https://www.whitehouse.gov/briefings-statements/"
+        ]
+    },
+    {
+        "time": "2025-05-12T13:30:00Z",
+        "Title": "US-China tariff truce and a Saudi chip deal lift the Nasdaq 3.3%",
+        "summary": "The United States and China agreed to slash bilateral tariffs for 90 days following talks in Geneva, and Nvidia separately confirmed a multibillion-dollar AI chip commitment from Saudi Arabia. The Nasdaq 100 rose about 3.3% and an ultra-leveraged version gained roughly 12% in the session. Asian equity markets rallied on the de-escalation, removing a major tail risk for companies with Asian supply chains. The combination of trade relief and new AI demand ended a painful spring.",
+        "importance": "high",
+        "links": [
+            "https://www.proshares.com/our-etfs/leveraged-and-inverse/tqqq",
+            "https://ustr.gov/"
+        ]
+    },
+    {
+        "time": "2025-10-10T13:30:00Z",
+        "Title": "A threatened 100% China tariff reignites the trade war and shakes Wall Street",
+        "summary": "The administration threatened a 100% tariff on Chinese imports, reigniting the trade war between the world's two largest economies and triggering a broad selloff. The Dow tumbled nearly 900 points and the Nasdaq 100 fell more than 10% for an ultra-leveraged holder in the session, with CNBC reporting roughly $2 trillion erased from US stocks. The move reversed after the announcement but the damage to sentiment persisted. It was the sharpest single-day shock since the April tariff crash.",
+        "importance": "critical",
+        "links": [
+            "https://www.proshares.com/our-etfs/leveraged-and-inverse/tqqq"
+        ]
+    },
+    {
+        "time": "2025-11-04T13:30:00Z",
+        "Title": "AI bubble fears spark the first serious rotation out of megacap tech",
+        "summary": "High-flying AI stocks tumbled as investors rotated out of the trade, a move amplified by reports that Michael Burry held about $1.1 billion in bets against AI-linked equities. The Nasdaq 100 fell and an ultra-leveraged version lost about 6% in the session, with the damage extending over the week. Semiconductor and AI infrastructure names led the decline after an extended run-up. Dip-buyers returned the next day, but the episode marked the first serious crack in the AI trade.",
+        "importance": "high",
+        "links": [
+            "https://www.proshares.com/our-etfs/leveraged-and-inverse/tqqq"
+        ]
+    },
+    {
+        "time": "2026-03-03T13:30:00Z",
+        "Title": "Iran war drives an oil and bond shock through global equities",
+        "summary": "Oil surged and bond markets sold off as the US-Iran conflict escalated, and US and European stocks fell together as investors repriced the energy shock. Korean equities suffered their worst selloff since 2024, and memory and semiconductor stocks crashed within the broader decline. The Nasdaq 100 gave back ground and an ultra-leveraged version fell about 3% in the session, with losses extending across the following week. The conflict became the dominant macro driver for months.",
+        "importance": "high",
+        "links": [
+            "https://www.proshares.com/our-etfs/leveraged-and-inverse/tqqq"
+        ]
+    },
+    {
+        "time": "2026-06-05T13:30:00Z",
+        "Title": "Chip slump erases $1.3 trillion as Broadcom tests the AI trade and jobs data tightens rates",
+        "summary": "A weak Broadcom update tested the durability of AI infrastructure spending, and a strong May jobs report lifted the odds of higher interest rates, combining to erase about $1.3 trillion in US stock market value. An ultra-leveraged Nasdaq fund fell more than 14% in the session, its worst day of the year, while the Dow set a record as the damage stayed concentrated. Positioning lacked the usual extremes, so there was no crowded short to squeeze. The rout hit the index's AI-heavy constituents hardest.",
+        "importance": "critical",
+        "links": [
+            "https://www.proshares.com/our-etfs/leveraged-and-inverse/tqqq"
+        ]
+    },
+    {
+        "time": "2026-06-23T13:30:00Z",
+        "Title": "Global AI selloff plunges tech stocks and drags the South Korean market down 10%",
+        "summary": "A technology selloff described as 'unnerving' spread from Wall Street across Asia, with South Korea's market plunging 10% and AI-exposed names leading the decline worldwide. The Nasdaq 100 fell close to 10% for an ultra-leveraged holder in the session as questions about AI capital returns dominated. Commentators openly asked whether AI had become one big bubble. The episode was the broadest AI de-rating of the year and preceded a partial recovery later in the month.",
+        "importance": "critical",
+        "links": [
+            "https://www.proshares.com/our-etfs/leveraged-and-inverse/tqqq"
+        ]
+    },
+    {
+        "time": "2026-08-04T13:30:00Z",
+        "Title": "AI-linked earnings and a Strait of Hormuz deal push the market to records",
+        "summary": "The Dow and S&P 500 closed at record highs on strong AI-linked corporate forecasts and hopes for a deal over the Strait of Hormuz, with oil prices easing. An ultra-leveraged Nasdaq fund gained about 10% across the multi-session cluster as leverage compounded the index advance. AI infrastructure and semiconductor names contributed disproportionately. The episode showed the AI earnings cycle reasserting itself after the June drawdown.",
+        "importance": "high",
+        "links": [
+            "https://www.proshares.com/our-etfs/leveraged-and-inverse/tqqq"
+        ]
+    },
+    {
+        "time": "2026-09-21T13:30:00Z",
+        "Title": "Nasdaq hits a record high as the AI chip rally reignites",
+        "summary": "The Nasdaq Composite closed at a record as chipmakers fuelled stock gains and Treasury yields retreated, with AI optimism returning after a difficult summer. An ultra-leveraged Nasdaq-100 fund gained about 8.6% in the session, extending a multi-week run to new highs. Falling oil and retreating yields removed two of the overhangs capping the sector, and a second record close followed the next day. AI skeptics were reported capitulating as traders looked for the path forward.",
+        "importance": "high",
+        "links": [
+            "https://www.proshares.com/our-etfs/leveraged-and-inverse/tqqq"
+        ]
+    },
+    {
+        "time": "2026-10-16T13:30:00Z",
+        "Title": "AI funding worries and $110 oil send chipmakers to their longest losing streak since 2008",
+        "summary": "Nvidia, AMD and Dell sank in a global tech rout driven by concerns about how AI capacity is being financed, with chipmakers heading for their longest losing streak since 2008. The selloff collided with a $110 oil shock and sticky inflation, producing the biggest weekly drop in big tech since the April tariff shock. An ultra-leveraged Nasdaq fund fell about 7.6% in the session on heavy volume. Flight to Treasuries was sharp even though the broad index fell only modestly.",
+        "importance": "critical",
+        "links": [
+            "https://www.proshares.com/our-etfs/leveraged-and-inverse/tqqq"
+        ]
+    },
+    {
+        "time": "2026-10-22T13:30:00Z",
+        "Title": "Revived AI doubts and Iran war risk collide as the Nasdaq ends sharply lower",
+        "summary": "The S&P 500 and Nasdaq ended sharply lower as revived doubts about AI economics ignited a tech selloff, with markets tumbling as concerns about the Iran war and high AI spending converged. Oil hit its highest in nearly six months, adding an inflation channel to the growth de-rating. An ultra-leveraged Nasdaq fund fell more than 8.5% in the session. Tech shares steadied the following day, but the week confirmed the correction that had begun in October.",
+        "importance": "high",
+        "links": [
+            "https://www.proshares.com/our-etfs/leveraged-and-inverse/tqqq"
+        ]
+    },
+    {
+        "time": "2026-11-05T13:30:00Z",
+        "Title": "AI regulation fears and midterm results drive the Nasdaq's biggest drop in 19 months",
+        "summary": "The Nasdaq posted its biggest daily drop in 19 months as fears about AI regulation gripped the market and the AI trade accelerated its retreat, with chip stocks leading the decline. Reports that midterm results prompted a shift from semiconductors toward hyperscalers underlined the rotation. An ultra-leveraged Nasdaq fund fell nearly 19% in the session on heavy volume, and the VIX surged. Retail investors fled single stocks at the fastest pace since the pandemic crash.",
+        "importance": "critical",
+        "links": [
+            "https://www.proshares.com/our-etfs/leveraged-and-inverse/tqqq"
+        ]
+    },
+    {
+        "time": "2026-11-20T13:30:00Z",
+        "Title": "Nvidia's $2.5 trillion rout deepens on an SEC accounting probe and the Nasdaq slides 5.7%",
+        "summary": "Nvidia's decline deepened as reports emerged of an SEC investigation into the company's accounting, extending a rout that had erased roughly $2.5 trillion of market value. The Nasdaq 100 fell about 5.7% and ended its worst week since 2020, with the S&P 500 entering correction territory. An ultra-leveraged Nasdaq fund fell more than 16% in the session on very heavy volume. Chip stocks and AI-exposed names led the decline across the tech-heavy index.",
+        "importance": "critical",
+        "links": [
+            "https://www.proshares.com/our-etfs/leveraged-and-inverse/tqqq"
+        ]
+    },
+    {
+        "time": "2026-11-23T13:30:00Z",
+        "Title": "Jensen Huang reinstated as Nvidia CEO and the Nasdaq surges 7% in an AI relief rally",
+        "summary": "Nvidia reinstated Jensen Huang as chief executive and the stock soared about 31%, adding close to a trillion dollars in market value and lifting the entire AI complex. The Nasdaq surged roughly 7% and the S&P 500 gained 4.6%, snapping a correction that had cut the index sharply. An ultra-leveraged Nasdaq fund rose almost 20% in the session, one of its largest one-day gains. Brokers described the AI trade as too big to fail and CoreWeave and other Nvidia-linked names rallied with it.",
+        "importance": "critical",
+        "links": [
+            "https://www.proshares.com/our-etfs/leveraged-and-inverse/tqqq",
+            "https://nvidianews.nvidia.com/news"
+        ]
+    }
+]

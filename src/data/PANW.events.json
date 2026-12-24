@@ -1,0 +1,106 @@
+[
+    {
+        "time": "2023-08-21T14:30:00Z",
+        "Title": "Palo Alto rallies 15% on fiscal 2023 Q4 beat",
+        "summary": "Palo Alto Networks beat analyst expectations for its fiscal 2023 fourth quarter and, after an ill-timed Friday afternoon report, the stock sparked a relief rally, climbing about 14.8% on August 21. Bloomberg framed the after-hours announcement as the trigger for the sector-wide bounce. The jump ended a multi-week slide that had included a 6% drop in early August.",
+        "importance": "high",
+        "links": [
+            "https://www.paloaltonetworks.com/company/news",
+            "https://investors.paloaltonetworks.com/"
+        ]
+    },
+    {
+        "time": "2024-02-21T14:30:00Z",
+        "Title": "Palo Alto crashes 28%, worst day since IPO, after slashed guidance",
+        "summary": "Palo Alto Networks cut its full-year billings and revenue guidance and the shares plunged about 28.4% on February 21, its worst drop since the 2012 IPO on nearly 88 million shares. CNBC reported the guidance cut directly, and coverage flagged a key price level being broken. The stock recovered sharply over the following week, regaining more than 15% of its value within five sessions.",
+        "importance": "critical",
+        "links": [
+            "https://www.paloaltonetworks.com/company/news",
+            "https://investors.paloaltonetworks.com/"
+        ]
+    },
+    {
+        "time": "2025-04-09T13:30:00Z",
+        "Title": "Palo Alto jumps 13% in broad market rebound",
+        "summary": "Palo Alto Networks rose about 13.4% on April 9, 2025, as the market rebounded from the tariff-driven crash and the stock was among the movers flagged by wire services. It was one of the strongest single-day gains of the recovery, alongside CrowdStrike and Fortinet, which also rallied that week. Coverage of this older date is thin, so the move appears to have been part of the broad relief rally rather than company-specific news.",
+        "importance": "medium",
+        "links": [
+            "https://investors.paloaltonetworks.com/"
+        ]
+    },
+    {
+        "time": "2025-11-20T14:30:00Z",
+        "Title": "Palo Alto falls 7% after Chronosphere acquisition announcement",
+        "summary": "Palo Alto Networks announced it would buy observability company Chronosphere for $3.35 billion and raised annual forecasts, but the stock fell about 7.4% on November 20 as investors focused on the dilution and spending. Reuters and WSJ led coverage, and Piper Sandler raised its price target to $230 on the acquisition. The decline continued modestly into the following sessions.",
+        "importance": "high",
+        "links": [
+            "https://www.paloaltonetworks.com/company/news",
+            "https://investors.paloaltonetworks.com/"
+        ]
+    },
+    {
+        "time": "2026-06-29T13:30:00Z",
+        "Title": "Palo Alto soars to record on AI security demand",
+        "summary": "Palo Alto Networks and Tenable shares soared on June 29 as AI security and observability momentum built, with the stock rising about 9.1% to a record high. Coverage cited massive upward price-target revisions, AI attack speed fueling demand, and the stock up 85% year to date. Analysts flagged valuation as the main test at those levels.",
+        "importance": "high",
+        "links": [
+            "https://investors.paloaltonetworks.com/"
+        ]
+    },
+    {
+        "time": "2026-08-27T13:30:00Z",
+        "Title": "Palo Alto pops 13% in sector-wide cybersecurity rally",
+        "summary": "Palo Alto Networks surged about 12.8% on August 27 amid a sector-wide rally sparked by twin earnings beats at peers, with Okta spiking 22% and CrowdStrike jumping 13% on its record quarter. Reporting said the company's platform strategy supported a bullish outlook, and one outlet noted the CEO had considered deals to buy Datadog and Okta. The pop left the stock 'frothy' heading into its own Q4 earnings.",
+        "importance": "high",
+        "links": [
+            "https://investors.paloaltonetworks.com/"
+        ]
+    },
+    {
+        "time": "2026-09-02T13:30:00Z",
+        "Title": "Palo Alto sheds 14% over two days despite earnings beat",
+        "summary": "Palo Alto Networks beat quarterly estimates on AI demand and continued its acquisition spree, but the stock dropped about 5.2% on September 1 and another 9.3% on September 2 as investors sold the news after the huge August rally. Headlines asked why the stock was 'nosediving' and 'crashed', while others noted a $9.1 billion AI security opportunity revealed in the earnings. Jim Cramer remained bullish after the report.",
+        "importance": "high",
+        "links": [
+            "https://www.paloaltonetworks.com/company/news",
+            "https://investors.paloaltonetworks.com/"
+        ]
+    },
+    {
+        "time": "2026-11-05T13:30:00Z",
+        "Title": "Palo Alto drops 9.6% extending an eight-session slide",
+        "summary": "Palo Alto Networks fell about 9.6% on November 5, extending losses to an eighth straight session, and was down roughly 13% over the month. Commentary cited a broad cybersecurity de-rating, with CrowdStrike also sinking, and noted the company was in talks for its seventh acquisition of the year, including Clutch Security. Sellers appeared focused on valuation and sector sentiment rather than company fundamentals.",
+        "importance": "medium",
+        "links": [
+            "https://investors.paloaltonetworks.com/"
+        ]
+    },
+    {
+        "time": "2026-11-18T20:15:00Z",
+        "Title": "Palo Alto surges on Q1 beat and $4.5 billion Applied Compute deal",
+        "summary": "Palo Alto Networks beat Q1 earnings and revenue estimates and announced a $4.5 billion acquisition of AI startup Applied Compute, sending the stock up about 9.9% on November 18 and another 6.4% the next day. The CEO said he saw 'hundreds of billions of dollars' in opportunity for AI security. Morningstar called the Applied Compute deal risky, and the stock gave back about 5% on the third session as profit-taking set in.",
+        "importance": "critical",
+        "links": [
+            "https://www.paloaltonetworks.com/company/news",
+            "https://investors.paloaltonetworks.com/"
+        ]
+    },
+    {
+        "time": "2026-11-30T13:30:00Z",
+        "Title": "Palo Alto climbs 10% on AI encryption rally",
+        "summary": "Palo Alto Networks closed up about 10% on November 30 as cyber stocks rallied on talk of AI code-breaking and long-term infrastructure cyber threats, rebounding above $400. One report characterized the jump as driven by an 'unproven encryption rumor'. The rally came despite investor Michael Burry announcing plans to short Palo Alto and CrowdStrike, and a director selling $19 million in stock.",
+        "importance": "high",
+        "links": [
+            "https://investors.paloaltonetworks.com/"
+        ]
+    },
+    {
+        "time": "2026-12-03T13:30:00Z",
+        "Title": "Palo Alto soars 14% as post-quantum encryption push lifts cybersecurity stocks",
+        "summary": "Palo Alto Networks jumped about 14.2% on December 3 as cybersecurity and quantum-related stocks climbed after major tech firms, citing NSA cybersecurity warnings, urged post-quantum encryption upgrades. The stock extended the cluster's gains to more than 26% over four sessions, its strongest run of the year, as investors rotated into security names seen as positioned for the quantum transition.",
+        "importance": "high",
+        "links": [
+            "https://investors.paloaltonetworks.com/"
+        ]
+    }
+]

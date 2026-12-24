@@ -1,0 +1,38 @@
+[
+    {
+        "time": "2024-01-31T13:30:00Z",
+        "Title": "First Commonwealth Financial drops 6.3% on a fourth-quarter earnings miss",
+        "summary": "First Commonwealth's fourth-quarter results missed expectations and the shares fell 6.3% to $12.74 on more than twice normal volume, extending lower the next session. The regional bank had re-rated during 2023 as deposit costs improved, so a shortfall drew an outsized reaction. No company-specific disclosure accompanied the release; the drop came in the session after it.",
+        "importance": "medium",
+        "links": [
+            "https://www.bloomberg.com/quote/FCF:US"
+        ]
+    },
+    {
+        "time": "2024-07-25T14:30:00Z",
+        "Title": "First Commonwealth Financial gains 7.5% on a third-quarter beat",
+        "summary": "First Commonwealth's third-quarter results beat estimates and the shares rose 7.5% to $17.25 on nearly 1.7 million shares, a third consecutive advance after a 3.0% gain the prior session. The bank's earnings power had recovered as deposit costs stabilised, and the beat reinforced the case for the Philadelphia-market expansion it had just funded.",
+        "importance": "medium",
+        "links": [
+            "https://www.bloomberg.com/quote/FCF:US"
+        ]
+    },
+    {
+        "time": "2024-11-06T14:30:00Z",
+        "Title": "First Commonwealth Financial jumps 16.3% in the post-election regional bank rally",
+        "summary": "The first full session after Donald Trump's election win produced the strongest single-day move in First Commonwealth's modern history, with the shares up 16.3% to $18.02 on nearly 1.7 million shares. The rally was a rate-and-policy trade rather than company news: deregularisation and growth expectations lifted small and mid-cap banks hardest. The stock gave back 3.9% the next session.",
+        "importance": "high",
+        "links": [
+            "https://www.bloomberg.com/quote/FCF:US"
+        ]
+    },
+    {
+        "time": "2025-04-03T13:30:00Z",
+        "Title": "First Commonwealth Financial falls 7.2% as reciprocal tariffs hit regional banks",
+        "summary": "Sweeping US reciprocal tariffs triggered the worst equity session of the year, and First Commonwealth dropped 7.2% to $13.72 on nearly 1.1 million shares, with the shares falling a further 2.4% the next session. Regional banks were caught between expectations of a demand shock and a repricing of the rate path. No company-specific disclosure accompanied the move.",
+        "importance": "medium",
+        "links": [
+            "https://www.bloomberg.com/quote/FCF:US"
+        ]
+    }
+]

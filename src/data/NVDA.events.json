@@ -1,0 +1,211 @@
+[
+    {
+        "time": "2000-03-14T13:30:00Z",
+        "Title": "Nvidia's dot-com peak collapses as the Nasdaq tops out",
+        "summary": "Nvidia closed at $0.28 on 13 March 2000, the last session of the Nasdaq's all-time high, then fell 25% the next day as the technology bubble broke. The decline ran for weeks: $0.21, $0.20, $0.18 and $0.16 by 10 October, a drawdown of more than 90% from the peak. Revenue kept growing on graphics and, from 1999, the newly launched GeForce line, but the stock spent the next four years in the low cents.",
+        "importance": "high",
+        "links": [
+            "https://en.wikipedia.org/wiki/Dot-com_bubble"
+        ]
+    },
+    {
+        "time": "2002-07-31T16:20:00Z",
+        "Title": "Nvidia's quarterly report wipes out two-thirds of the share price",
+        "summary": "Nvidia fell 33% on 31 July 2002, from $0.12 to $0.08, on more than 4.8 billion shares, as it reported a sharp slowdown in graphics demand during the post-dot-com recession. The drop was the largest single-session loss of the period and extended a year in which the stock lost most of its value. It underlined how far Nvidia's fortunes had drifted from the peak two and a half years earlier.",
+        "importance": "high",
+        "links": [
+            "https://en.wikipedia.org/wiki/History_of_Nvidia"
+        ]
+    },
+    {
+        "time": "2004-08-06T16:20:00Z",
+        "Title": "Nvidia plunges 36% on weak results and inventory concerns",
+        "summary": "Nvidia fell 36% on 6 August 2004, from $0.11 to $0.07, on more than 5 billion shares after a quarterly report showing gaming demand cooling and channel inventory running high. The next day's 14% bounce recovered only part of the loss. The episode showed how quickly sentiment turned on a company whose earnings were still entirely tied to the PC graphics cycle, years before datacentre computing became the growth engine.",
+        "importance": "high",
+        "links": [
+            "https://en.wikipedia.org/wiki/History_of_Nvidia"
+        ]
+    },
+    {
+        "time": "2008-07-03T13:30:00Z",
+        "Title": "Nvidia tumbles 29% after a profit warning",
+        "summary": "Nvidia issued a profit warning in early July 2008 and the shares fell 29% on 3 July alone, from $0.41 to $0.29, on almost 3 billion shares, sliding further the next week. The credit crisis was hitting consumer electronics demand directly as PC buyers pulled back, and the company was also dealing with the cost of a graphics-component recall. The stock never recovered its pre-crisis level.",
+        "importance": "high",
+        "links": [
+            "https://en.wikipedia.org/wiki/Financial_crisis_of_2007%E2%80%932008"
+        ]
+    },
+    {
+        "time": "2008-10-06T13:30:00Z",
+        "Title": "Nvidia falls 14% as the financial crisis becomes a recession",
+        "summary": "Nvidia dropped 14% on 6 October 2008, from $0.21 to $0.18, as governments moved to stabilise collapsing financial systems and the recession deepened. Volume more than doubled to 1.7 billion shares. The stock lost roughly a third of its value across the four sessions to 10 October. It was the deepest point of the crisis drawdown for a company with no exposure to banks but heavy exposure to discretionary spending on graphics cards.",
+        "importance": "high",
+        "links": [
+            "https://en.wikipedia.org/wiki/Financial_crisis_of_2007%E2%80%932008"
+        ]
+    },
+    {
+        "time": "2011-01-12T13:30:00Z",
+        "Title": "Nvidia rallies 24% over two weeks on the Fermi ramp",
+        "summary": "Nvidia rose 12.8% on 6 January 2011 and another 15.2% on 12 January, from $0.36 to $0.53, on volume above 3 billion shares a day. The rally reflected growing confidence in the Fermi architecture that had shipped in 2010 and speculation about a touchscreen supplier relationship that later became the Tegra-based tablet business. It was the stock's strongest sustained move since the dot-com era and set up the 2013 run in which the shares roughly doubled.",
+        "importance": "medium",
+        "links": [
+            "https://en.wikipedia.org/wiki/History_of_Nvidia"
+        ]
+    },
+    {
+        "time": "2015-11-06T20:20:00Z",
+        "Title": "Nvidia jumps 13% as datacentre revenue starts to offset the gaming slump",
+        "summary": "Nvidia rose 13.4% on 6 November 2015, from $0.67 to $0.76, after a third-quarter report that showed the datacentre business growing fast enough to cushion a flat gaming segment. The company also raised its dividend and authorised a buyback. The print marked the beginning of the re-rating that turned Nvidia from a graphics-card supplier into an AI infrastructure company, though the shares still spent most of 2016 below that level.",
+        "importance": "high",
+        "links": [
+            "https://web.archive.org/web/20151108005339/http://nvidianews.nvidia.com:80/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2016"
+        ]
+    },
+    {
+        "time": "2016-05-13T13:30:00Z",
+        "Title": "Pascal GTX 1080 launch lifts Nvidia 15% on leaked benchmarks",
+        "summary": "Nvidia rose 14.9% on 13 May 2016, from $0.87 to $1.00, on 2.1 billion shares, as 3DMark benchmark leaks confirmed the final specifications of the GTX 1080. The card, the first gaming GPU built on the new Pascal architecture and announced the same week, was widely expected to be the biggest generational leap in Nvidia's graphics line in years. The launch week began a climb that carried the stock to multi-year highs later that year.",
+        "importance": "high",
+        "links": [
+            "https://web.archive.org/web/20160603121028/http://nvidianews.nvidia.com/news/a-quantum-leap-in-gaming:-nvidia-introduces-geforce-gtx-1080",
+            "https://en.wikipedia.org/wiki/GeForce_10_series"
+        ]
+    },
+    {
+        "time": "2016-11-11T16:20:00Z",
+        "Title": "Nvidia profit more than doubles as revenue tops guidance, shares spike 30%",
+        "summary": "Nvidia reported third-quarter results on 10 November 2016 with record revenue of $2.00 billion, up 54% year on year, GAAP earnings per share of $0.83 up 89%, and a 22% dividend increase. Shares spiked 29.5% on 11 November, from $1.66 to $2.15, on 2.2 billion shares - the largest one-day gain in years. Management called it a breakout quarter driven by strength across all product lines, and the beat pulled the stock out of the slump that had followed the Pascal run.",
+        "importance": "critical",
+        "links": [
+            "https://web.archive.org/web/20161115021400/http://nvidianews.nvidia.com:80/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2017"
+        ]
+    },
+    {
+        "time": "2017-05-10T13:30:00Z",
+        "Title": "Nvidia gains 18% on record results and a fast-growing datacentre line",
+        "summary": "Nvidia's first-quarter report on 9 May 2017 beat expectations and the shares rose 17.8% on 10 May, from $2.53 to $2.98, then another 4.4% the next session. Datacentre revenue was the fastest-growing part of the business and the company was central to the deep-learning push that had just produced the Go match result. The move confirmed to the market that Nvidia's earnings were no longer a pure function of the gaming cycle.",
+        "importance": "high",
+        "links": [
+            "https://web.archive.org/web/20170630172234/http://nvidianews.nvidia.com:80/news/nvidia-announces-financial-results-for-first-quarter-fiscal-2018"
+        ]
+    },
+    {
+        "time": "2018-10-10T13:30:00Z",
+        "Title": "Nvidia begins a two-week slide as crypto collapses and tariffs bite",
+        "summary": "Nvidia fell 7.5% on 10 October 2018 and another 4.3% the next day as the sell-off in high-growth technology intensified. Two forces drove it: the collapse in cryptocurrency prices was draining demand from consumer graphics cards used for mining, and rising US-China tariff tension hit Asian supply-chain sentiment. The stock kept falling through the month, losing roughly a third of its value before the November report.",
+        "importance": "high",
+        "links": [
+            "https://en.wikipedia.org/wiki/History_of_Nvidia"
+        ]
+    },
+    {
+        "time": "2018-11-16T16:20:00Z",
+        "Title": "Nvidia tumbles 19% after missing on revenue and weak guidance",
+        "summary": "Nvidia's third-quarter report on 14 November 2018 missed on revenue and guided well below expectations, and the shares fell 18.6% on 16 November, from $4.99 to $4.06, then another 12.1% on 19 November. Inventory in the channel was the central worry, with graphics cards built for mining demand that had evaporated. The two-day loss of about 28% was the worst in years and ended the gaming-led bull run.",
+        "importance": "critical",
+        "links": [
+            "https://web.archive.org/web/20181116160638/https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2019"
+        ]
+    },
+    {
+        "time": "2019-01-28T20:20:00Z",
+        "Title": "Nvidia cuts fourth-quarter guidance below consensus and falls 14%",
+        "summary": "Nvidia updated its fourth-quarter guidance on 28 January 2019 to $2.20 billion against previous guidance of $2.70 billion, citing Gaming and Datacentre revenue below expectations. The company pointed to deteriorating macroeconomic conditions, particularly in China, and to customers delaying purchases of the new Turing ray-tracing GPUs. The shares fell 13.7% that day, from $3.95 to $3.41, on 2.5 billion shares, and another 4.7% the next session.",
+        "importance": "high",
+        "links": [
+            "https://web.archive.org/web/20190204030056/https://nvidianews.nvidia.com/news/nvidia-updates-financial-guidance-for-fourth-quarter-of-fiscal-year-2019"
+        ]
+    },
+    {
+        "time": "2020-03-16T13:30:00Z",
+        "Title": "Nvidia falls 18% in the pandemic melt-down week",
+        "summary": "Nvidia dropped 12.1% on 12 March 2020 and another 18.4% on 16 March, from $5.97 to $4.87, as the coronavirus pandemic triggered the fastest bear market in decades. Factory closures in Asia hit both supply and demand, and the whole technology complex was sold regardless of fundamentals. Nvidia recovered 17% on 24 March after the fiscal stimulus package, but the week left the stock roughly 25% below its February level.",
+        "importance": "critical",
+        "links": [
+            "https://web.archive.org/web/20200303223009/https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-fourth-quarter-and-fiscal-2020",
+            "https://en.wikipedia.org/wiki/Great_Recession"
+        ]
+    },
+    {
+        "time": "2020-09-14T13:30:00Z",
+        "Title": "Nvidia agrees to buy Arm from SoftBank for $40 billion",
+        "summary": "Nvidia announced on 13 September 2020 that it would acquire Arm Holdings from SoftBank for $40 billion, the largest chip deal of the year, and the shares rose 5.8% on 14 September to $12.78 on 1.2 billion shares. The deal would have given Nvidia control of the instruction-set architecture at the heart of every mobile device. It was never completed: regulators in the UK, US and China blocked it, and Nvidia abandoned the purchase in February 2022.",
+        "importance": "high",
+        "links": [
+            "https://en.wikipedia.org/wiki/Arm_(company)"
+        ]
+    },
+    {
+        "time": "2026-02-06T14:30:00Z",
+        "Title": "Nvidia surges on Big Tech's $650B AI spending plan as Huang calls demand 'through the roof'",
+        "summary": "Hyperscaler capital-spending plans totalling roughly $650B were announced around a mid-February earnings week, and Jensen Huang told investors demand for AI accelerators was 'through the roof'. Nvidia rose nearly 8% and led a broad semiconductor rebound, its best session in months. The episode reaffirmed that Nvidia's share price tracks the spending plans of a handful of cloud customers more than its own results.",
+        "importance": "high",
+        "links": [
+            "https://www.nvidia.com/en-us/newsroom/"
+        ]
+    },
+    {
+        "time": "2026-06-05T13:30:00Z",
+        "Title": "Chip stocks fall on renewed US-China export control concerns",
+        "summary": "Shares of Nvidia and the broader semiconductor sector dropped after Washington moved to tighten rules on advanced AI chip shipments, with Senator Elizabeth Warren separately pressing for Huang to testify on China sales. Nvidia fell about 6% in the session. The decline reflected policy risk on the company's largest growth market rather than any change in quarterly fundamentals.",
+        "importance": "high",
+        "links": [
+            "https://www.nvidia.com/en-us/newsroom/"
+        ]
+    },
+    {
+        "time": "2026-08-26T20:20:00Z",
+        "Title": "Nvidia's blowout quarter lifts the AI trade and adds over $400B in market value",
+        "summary": "Nvidia reported results well ahead of expectations and said demand for its AI accelerators was still accelerating, with datacentre revenue setting another record. The report reassured a market that had spent the summer questioning whether AI infrastructure spending was peaking. Shares rose about 9% the next session, adding more than $400B of market value, and lifted the entire semiconductor complex.",
+        "importance": "critical",
+        "links": [
+            "https://nvidianews.nvidia.com/news"
+        ]
+    },
+    {
+        "time": "2026-11-04T20:00:00Z",
+        "Title": "AI regulation fears and a Democratic congressional win push Nvidia into a bear market",
+        "summary": "Nvidia fell more than 9% amid rising concerns over new AI regulation, with AMD and Intel falling sharply alongside it. The sell-off was sharpened by Democratic gains in Congress that investors read as increasing the likelihood of restrictive technology policy, and by rotation out of AI infrastructure names into the hyperscalers funding them. The stock entered bear market territory and continued lower for several sessions.",
+        "importance": "critical",
+        "links": [
+            "https://www.nvidia.com/en-us/newsroom/"
+        ]
+    },
+    {
+        "time": "2026-11-20T14:30:00Z",
+        "Title": "Nvidia plunges 14% as an SEC accounting investigation becomes public",
+        "summary": "Reuters reported that Nvidia's accounting practices had become the focus of a US Securities and Exchange Commission investigation, with revenue recognition and the treatment of vendor financing arrangements among the areas under review. Shares fell more than 14% on over 630 million shares, extending a multi-session decline that had already taken the stock well below its highs. The report set up a sustained governance overhang on the company.",
+        "importance": "critical",
+        "links": [
+            "https://www.reuters.com/technology/"
+        ]
+    },
+    {
+        "time": "2026-11-23T14:30:00Z",
+        "Title": "Nvidia reinstates Jensen Huang as CEO, shares jump 31%",
+        "summary": "In an abrupt reversal Nvidia announced Jensen Huang was returning as chief executive, undoing a leadership change that had been a persistent source of uncertainty. Shares rose more than 31%, the largest single-day gain in the company's history, on record options volume, and short-leveraged products tracking the stock were reported to have suffered losses of up to 92%. The rebound gave back only part of the prior week's decline.",
+        "importance": "critical",
+        "links": [
+            "https://nvidianews.nvidia.com/news"
+        ]
+    },
+    {
+        "time": "2026-12-03T15:00:00Z",
+        "Title": "Huang testifies before Congress as scrutiny over Nvidia mounts",
+        "summary": "Jensen Huang appeared before a congressional hearing addressing export controls, China sales and the company's market position, in a session that also drew attention to unusual options activity ahead of the testimony. The stock trimmed early losses but finished lower as the exchange produced no clarity on the regulatory questions hanging over the company.",
+        "importance": "medium",
+        "links": [
+            "https://www.nvidia.com/en-us/newsroom/"
+        ]
+    },
+    {
+        "time": "2026-12-04T14:30:00Z",
+        "Title": "Nvidia delays its 10-Q filing, citing material weaknesses in internal controls",
+        "summary": "Nvidia announced it would delay its quarterly report after identifying material weaknesses in its control environment, and disclosed it was investigating a former sales executive over an alleged relationship with a customer. The filing delay confirmed that the accounting questions raised days earlier were substantive rather than speculative. Shares fell about 8% and declined further the next session, extending the drawdown since the SEC report.",
+        "importance": "critical",
+        "links": [
+            "https://nvidianews.nvidia.com/news"
+        ]
+    }
+]

@@ -6,6 +6,9 @@ yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
+# event research progress must stay tracked
+!src/data/events.log
+__pycache__/
 
 node_modules
 dist

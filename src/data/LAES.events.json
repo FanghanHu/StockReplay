@@ -1,0 +1,114 @@
+[
+    {
+        "time": "2024-12-10T14:30:00Z",
+        "Title": "SEALSQ surges 46% as a quantum penny-stock melt-up begins",
+        "summary": "SEALSQ announced it was joining forces with IC'Alps to accelerate secure ASIC development, but the real driver was a retail melt-up in quantum-resistant penny stocks. The shares opened at $0.41 and closed at $0.57, up 46.15% on 44.1 million shares against a float that had been trading a few hundred thousand to two million a day for months. Volume then exploded: 225 million shares on 12-11 for a further 101.75%, and 257 million on 12-12, taking the stock from $0.39 to $1.85 in three sessions. Yahoo Finance daily bars match the repo file exactly and report no split, so this was a genuine re-rating of a sub-$10m market-cap spin-off rather than a data artifact. The release itself was a routine corporate item; the price action was sentiment.",
+        "importance": "high",
+        "links": [
+            "https://www.sealsq.com/investors/news-releases/sealsq-joins-forces-with-icalps-to-accelerate-secure-asics-development"
+        ]
+    },
+    {
+        "time": "2024-12-16T14:30:00Z",
+        "Title": "SEALSQ climbs 40% after pricing $25 million offering above market",
+        "summary": "SEALSQ priced a $25.0 million registered direct offering of 13,157,896 ordinary shares at $1.90, above the market under Nasdaq rules, with Maxim Group as sole placement agent. Because the print was above market rather than a dilutive discount, the market read it as institutional endorsement and the stock jumped 40.00% to $2.45 on 204 million shares. This was the third equity raise in five days following $10 million and $25 million tranches announced 12-13 and 12-17; combined with the earlier tranche it took total December funding to roughly $60 million. Proceeds were earmarked for deploying post-quantum semiconductor and ASIC capability in the United States.",
+        "importance": "high",
+        "links": [
+            "https://www.sealsq.com/investors/news-releases/sealsq-announces-pricing-of-25.0-million-registered-direct-offering-priced-above-market-under-nasdaq-rules"
+        ]
+    },
+    {
+        "time": "2024-12-17T14:30:00Z",
+        "Title": "SEALSQ soars 22% on Hedera partnership for post-quantum semiconductors",
+        "summary": "SEALSQ announced a strategic partnership with Hedera, through The Hashgraph Group, to integrate its quantum-resistant hardware into Hedera's distributed ledger network. The release also confirmed the QS7001 open platform had entered quality and functional testing, with production and delivery still targeted for 2025. LAES rose 21.63% to $2.98 on 86 million shares, its fourth consecutive double-digit session. Coverage carried beyond crypto trade press into quantum-sector outlets, which extended the melt-up into a wider audience of retail buyers. The partnership added a marquee blockchain counterparty to a company whose only real asset at the time was its post-quantum roadmap.",
+        "importance": "high",
+        "links": [
+            "https://www.sealsq.com/investors/news-releases/sealsq-partnering-with-hedera-in-the-next-generation-of-post-quantum-semiconductors",
+            "https://thequantuminsider.com/2024/12/18/sealsq-and-hedera-partner-to-launch-quantum-resistant-chips-for-secure-blockchain-infrastructure/"
+        ]
+    },
+    {
+        "time": "2024-12-26T14:30:00Z",
+        "Title": "SEALSQ jumps 60% regaining Nasdaq bid-price compliance and opening SEALQUANTUM lab",
+        "summary": "Two announcements landed together: SEALSQ regained compliance with Nasdaq's minimum bid price requirement after weeks above $1.00, and it announced a SEALQUANTUM.com research lab to expand quantum-safe encryption work. The stock rose 60.15% to $8.76 on 159 million shares, opening at $5.20 and printing an intraday high of $9.32, close to the peak of the December re-rating. Regaining compliance removed the delisting overhang that had pressed the stock below $1.00 for most of 2024. From the $0.39 close on 12-09 the shares were up more than 20x in twelve sessions before the melt-up began to reverse on 12-31, when the stock lost 28.24%.",
+        "importance": "high",
+        "links": [
+            "https://www.sealsq.com/investors/news-releases/sealsq-regains-compliance-with-nasdaqs-minimum-bid-price-requirement",
+            "https://www.sealsq.com/investors/news-releases/sealsq-expands-rd-with-sealquantum.com-lab-to-pioneer-quantum-safe-encryption-and-post-quantum-research"
+        ]
+    },
+    {
+        "time": "2025-10-15T20:15:00Z",
+        "Title": "SEALSQ falls 15% after pricing $200 million offering and warrant private placement",
+        "summary": "After the close on October 15 SEALSQ priced a $200 million raise: a $94.8 million registered offering of 12,640,000 shares at $7.50 plus a $105.2 million private placement of pre-funded warrants for 14,026,666 shares and Class D warrants for up to 53,333,332 shares at $9.25. Heights Capital Management led; Maxim was placement agent. The stock had already run from $3.74 on 9-30 to $7.49 on 10-15, so the warrant overhang dominated the reaction: shares fell 15.09% to $6.36 the next session on 62 million shares. Management pointed to a pro-forma cash position of roughly $400 million to fund the post-quantum and quantum roadmap.",
+        "importance": "high",
+        "links": [
+            "https://www.sealsq.com/investors/news-releases/sealsq-announces-pricing-of-200.0-million-registered-direct-offering-concurrent-private-placement-of-ordinary-shares-and-warrants"
+        ]
+    },
+    {
+        "time": "2025-10-24T14:30:00Z",
+        "Title": "SEALSQ rallies 23% on Nasdaq Global Select uplisting and $1 billion market cap",
+        "summary": "SEALSQ announced its ordinary shares had been approved for trading on the NASDAQ Global Select Market, uplisting from the Capital Market tier, and said its market capitalisation had passed $1 billion. The stock rose 22.55% to $7.01 on 57 million shares after a pullback from the October high. Uplisting to the highest Nasdaq tier widens the institutional buyer base because the Global Select tier carries the strictest financial and liquidity standards. The release also detailed the post-quantum portfolio and plans for a U.S. personalisation centre.",
+        "importance": "high",
+        "links": [
+            "https://www.sealsq.com/investors/news-releases/sealsq-announces-uplisting-to-nasdaq-global-select-market-reaches-1-billion-market-capitalization"
+        ]
+    },
+    {
+        "time": "2026-01-15T14:30:00Z",
+        "Title": "SEALSQ gains 8% on Quobly MOU for roughly $200 million quantum investment",
+        "summary": "SEALSQ disclosed a non-binding memorandum of understanding with the shareholders of Quobly SAS, a French silicon-based quantum processor company, covering an initial minority investment followed by a potential majority acquisition. The release said the contemplated deal would represent roughly $200 million of total SEALSQ investment for a majority stake, funded partly through its dedicated Quantum Fund. LAES closed at $4.65, up 7.89% on 17.8 million shares, the largest volume in two weeks. The move mattered because it was SEALSQ's first proposal to move up the stack from post-quantum security chips into actual quantum computing hardware.",
+        "importance": "high",
+        "links": [
+            "https://www.sealsq.com/investors/news-releases/sealsq-announces-entry-into-a-memorandum-of-understanding-regarding-a-potential-strategic-investment-and-acquisition-of-quantum-computing-firm-quobly"
+        ]
+    },
+    {
+        "time": "2026-03-16T14:30:00Z",
+        "Title": "SEALSQ plunges 17% on $125 million registered direct offering priced at the market",
+        "summary": "SEALSQ announced a $125.0 million registered direct offering priced at-the-market under Nasdaq rules: 30,413,630 ordinary shares or pre-funded warrants plus warrants for up to 60,827,260 more shares at a combined $4.11, with a $5.50 exercise price and seven-year expiry. Heights Capital led; Maxim was placement agent. Shares fell 17.10% to $3.20 on 31.9 million shares, roughly five times normal volume, after opening at $3.55. The warrant coverage - two warrants for every share sold - made this the most dilutive raise of the cycle relative to market capitalisation, and it erased the gains from the Quobly and Miraex news two weeks earlier.",
+        "importance": "critical",
+        "links": [
+            "https://www.sealsq.com/investors/news-releases/sealsq-announces-125.0-million-registered-direct-offering-priced-at-the-market-under-nasdaq-rules"
+        ]
+    },
+    {
+        "time": "2026-05-21T14:30:00Z",
+        "Title": "SEALSQ climbs 15% as IC'Alps acquisition integration completes",
+        "summary": "SEALSQ announced it had completed the integration of IC'Alps, the French ASIC design house it acquired in August 2025, adding custom chip design capability and a new reporting segment. Shares rose 14.74% to $3.27 on 35.5 million shares, the heaviest volume of the spring, and held the gain the next day. The integration mattered because it converted SEALSQ from a fabless secure-element vendor into a company that designs and manages the production supply chain for application-specific circuits in medical, automotive and industrial markets. It also underpinned the argument that the company's large cash pile was being turned into engineering capacity.",
+        "importance": "medium",
+        "links": [
+            "https://www.sealsq.com/investors/news-releases/sealsq-strengthens-chip-design-capabilities-through-the-successful-integration-of-icalps-reinforcing-europes-technological-sovereignty"
+        ]
+    },
+    {
+        "time": "2026-11-18T14:30:00Z",
+        "Title": "SEALSQ rises 10% signing LOI to acquire QuintessenceLabs",
+        "summary": "SEALSQ signed a non-binding letter of intent covering the acquisition of 100% of QuintessenceLabs Pty Ltd, an Australian quantum cybersecurity company, with consideration to be paid in a mix of cash and SEALSQ shares and a 60-day exclusivity period for binding negotiations. The deal would combine SEALSQ's post-quantum secure silicon and PKI with QuintessenceLabs' quantum random number generation, entropy distribution and key-management technology. LAES closed at $1.20, up 10.09%, off a base near multi-year lows. The LOI came as the stock was sliding with the wider quantum complex and signalled management's intent to keep buying growth with its large cash balance.",
+        "importance": "high",
+        "links": [
+            "https://www.sealsq.com/investors/news-releases/sealsq-signs-a-loi-to-acquire-quintessencelabs-with-the-objective-of-creating-a-world-leader-in-the-vertical-quantum-security-stack",
+            "https://www.stocktitan.net/news/LAES/sealsq-signs-a-loi-to-acquire-quintessence-labs-with-the-objective-hp8d5kkf0m52.html"
+        ]
+    },
+    {
+        "time": "2026-12-02T14:30:00Z",
+        "Title": "SEALSQ surges 36% after review finds no product impact from Anthropic cryptography research",
+        "summary": "SEALSQ published its assessment of Anthropic's lattice-based cryptography research and concluded there was no practical impact on its products, a defensive statement that landed during a sector-wide scramble into quantum-resistant security after a National Security Agency advisory urged accelerated post-quantum migration. Shares jumped 35.59% to $3.01 on 92.8 million shares, the largest single-day gain since December 2024, the fourth straight session up more than 27% and part of a run that had already tripled the stock off its 24 November low. Combined with anticipation of the Euronext Growth Paris debut, it turned a three-week slide below $1.50 into a vertical re-rating.",
+        "importance": "high",
+        "links": [
+            "https://www.stocktitan.net/news/LAES/sealsq-finds-no-practical-impact-on-its-products-from-anthropic-s-1bj7e20atydn.html"
+        ]
+    },
+    {
+        "time": "2026-12-03T14:30:00Z",
+        "Title": "SEALSQ climbs 17% as shares begin trading on Euronext Growth Paris",
+        "summary": "SEALSQ began trading its ordinary shares on Euronext Growth Paris alongside its existing Nasdaq listing, giving European investors direct euro access during European hours. The listing admitted existing shares with no new issuance and no capital raised. LAES rose 17.28% to $3.53 on 187.5 million shares, ten times its average daily volume and the heaviest session of the rally, after opening at $3.95 and pushing to $4.29 intraday. A same-day NSA advisory urging accelerated post-quantum migration reinforced the sector bid. The stock had roughly tripled from its 24 November low in six sessions.",
+        "importance": "high",
+        "links": [
+            "https://www.stocktitan.net/news/LAES/sealsq-celebrates-listing-and-commencement-of-trading-on-euronext-u8whjqescrjj.html",
+            "https://www.sealsq.com/investors/news-releases/sealsq-celebrates-listing-and-commencement-of-trading-on-euronext-growth-paris"
+        ]
+    }
+]

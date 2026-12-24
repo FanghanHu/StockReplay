@@ -1,0 +1,56 @@
+[
+    {
+        "time": "2025-09-03T16:00:00Z",
+        "Title": "Alphabet dodges a Chrome divestiture in the landmark search antitrust case",
+        "summary": "A federal judge ruled that Google's search monopoly should be remedied without forcing a sale of the Chrome browser, a far lighter outcome than the Department of Justice had sought. Alphabet added roughly $230B in market value in the session, the largest one-day gain of the year for the company at that point, since a Chrome divestiture would have removed its dominant distribution channel. The ruling preserved the advertising business intact while leaving appeals and the remedies phase to play out.",
+        "importance": "critical",
+        "links": [
+            "https://abc.xyz/investor/"
+        ]
+    },
+    {
+        "time": "2026-04-30T20:15:00Z",
+        "Title": "Alphabet beats on cloud surge and AI momentum, but capex draws scrutiny",
+        "summary": "Alphabet's first-quarter results beat expectations with Google Cloud accelerating on AI demand, and the company was widely framed as the winner among hyperscalers reporting that earnings week. Commentary nonetheless flagged capital expenditure rising faster than revenue, and shares rose about 10% as investors prioritised demonstrated AI monetisation over the spending concern.",
+        "importance": "high",
+        "links": [
+            "https://abc.xyz/investor/"
+        ]
+    },
+    {
+        "time": "2026-07-23T13:30:00Z",
+        "Title": "Alphabet falls 8% despite strong Q2 as AI spending questions resurface",
+        "summary": "Alphabet dropped about 8% the day after a solid second-quarter report, as investors focused on the cost of its AI buildout rather than the results themselves. The session echoed a broader post-earnings decline in which Tesla and Alphabet together lost hundreds of billions in value. Analyst debate centred on whether the AI investment was building a durable moat or compressing margins.",
+        "importance": "high",
+        "links": [
+            "https://abc.xyz/investor/"
+        ]
+    },
+    {
+        "time": "2026-10-29T13:30:00Z",
+        "Title": "Alphabet erases a record $500B as AI eats into search revenue",
+        "summary": "Alphabet's third-quarter report missed forecasts, and the market read the combination of a search growth slowdown and heavy AI capital spending as AI beginning to cannibalise its most profitable business rather than supplement it. Shares fell more than 12%, wiping out roughly $500B of market value, among the largest single-day losses ever recorded by a company of its size. The decline deepened doubts about AI cash generation across the entire megacap group.",
+        "importance": "critical",
+        "links": [
+            "https://abc.xyz/investor/"
+        ]
+    },
+    {
+        "time": "2026-11-23T14:30:00Z",
+        "Title": "Alphabet rebounds with the market after the AI drawdown",
+        "summary": "Alphabet rose about 6% as equities recovered from a prolonged decline driven by AI funding and monetisation concerns. The bounce followed the sharpest repricing of megacap AI stocks in late October and did not rest on any new company disclosure.",
+        "importance": "medium",
+        "links": [
+            "https://abc.xyz/investor/"
+        ]
+    },
+    {
+        "time": "2026-11-30T14:30:00Z",
+        "Title": "Alphabet extends its recovery as AI sentiment stabilises",
+        "summary": "Alphabet gained about 7% as the AI trade stabilised after weeks of de-rating, with investors rotating back into the largest platforms. The move was part of a broad rebound in megacap technology rather than driven by Alphabet-specific news.",
+        "importance": "medium",
+        "links": [
+            "https://abc.xyz/investor/"
+        ]
+    }
+]

@@ -1,0 +1,155 @@
+[
+    {
+        "time": "2022-02-03T13:30:00Z",
+        "Title": "Nasdaq 100 drops 4% as Fed rate-hike fears hit growth stocks hardest",
+        "summary": "The Nasdaq 100 fell 4.0% as the Federal Reserve's aggressive tightening trajectory spooked growth investors. Tech-heavy QQQ underperformed the broader S&P 500 as rising rates compressed valuations for long-duration assets. The session was part of a broader February selloff driven by fears that the Fed would move faster than expected to combat inflation.",
+        "importance": "high",
+        "links": [
+            "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+        ]
+    },
+    {
+        "time": "2022-04-29T13:30:00Z",
+        "Title": "Nasdaq 100 plunges 4.5% on Amazon earnings miss and Fed policy uncertainty",
+        "summary": "The Nasdaq 100 dropped 4.5% in a single session as Amazon reported a quarterly loss and Meta warned of a slowdown, compounding the damage from the Fed's rate-hike campaign. Growth stocks were hit hardest as investors rotated out of tech into value and energy. The selloff accelerated QQQ's decline toward its June bear-market bottom.",
+        "importance": "high",
+        "links": [
+            "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+        ]
+    },
+    {
+        "time": "2022-05-05T13:30:00Z",
+        "Title": "Nasdaq 100 falls 5% as Fed signals 75-basis-point hike, tech selloff deepens",
+        "summary": "The Nasdaq 100 plunged 5.0% after the Federal Reserve indicated it would consider a larger 75-basis-point rate hike at the next FOMC meeting. The move marked an escalation in the tightening cycle and hit rate-sensitive growth stocks disproportionately. QQQ continued lower over the following sessions, with the index entering a technical bear market.",
+        "importance": "critical",
+        "links": [
+            "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+        ]
+    },
+    {
+        "time": "2022-06-13T13:30:00Z",
+        "Title": "Nasdaq 100 sheds 4.7% as inflation fears mount, Fed's 75-bp hike lands",
+        "summary": "The Nasdaq 100 fell 4.7% as the Federal Reserve delivered a 75-basis-point rate hike, its largest since 1994. The session was part of a brutal two-day selloff that pushed QQQ to multi-year lows. Investors braced for further tightening as CPI printed above 8% and the Fed signalled it would remain aggressive until inflation showed sustained decline.",
+        "importance": "critical",
+        "links": [
+            "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+        ]
+    },
+    {
+        "time": "2022-09-13T12:30:00Z",
+        "Title": "August CPI beats expectations, Nasdaq 100 plunges 5.5% in worst day of 2022",
+        "summary": "The Nasdaq 100 fell 5.5% \u00e2\u20ac\u201d its worst single-day decline of the year \u00e2\u20ac\u201d after August CPI came in at 8.3% year over year, well above consensus. The hotter-than-expected inflation print shattered hopes that the peak was behind us and signalled the Fed would maintain its aggressive tightening. QQQ's tech-heavy composition amplified the selloff relative to the broader market.",
+        "importance": "critical",
+        "links": [
+            "https://www.bls.gov/schedule/news_release/cpi.htm"
+        ]
+    },
+    {
+        "time": "2022-11-10T12:30:00Z",
+        "Title": "October CPI cooler than expected, Nasdaq 100 surges 7.4% in best day since 2020",
+        "summary": "The Nasdaq 100 exploded 7.4% after October CPI came in at 7.7% year over year, the first cooling reading after a year of accelerating inflation. The data suggested the Fed could slow the pace of rate hikes, triggering a massive relief rally in growth and tech stocks. QQQ's best single-day gain in over two years marked the beginning of a multi-month recovery.",
+        "importance": "critical",
+        "links": [
+            "https://www.bls.gov/schedule/news_release/cpi.htm"
+        ]
+    },
+    {
+        "time": "2022-11-30T13:30:00Z",
+        "Title": "Fed Chair Powell signals slower rate hikes, Nasdaq 100 rallies 4.6%",
+        "summary": "The Nasdaq 100 rose 4.6% after Federal Reserve Chair Jerome Powell indicated the central bank could slow the pace of rate hikes in upcoming meetings. The dovish shift at the Jackson Hole symposium gave investors hope that the tightening cycle was nearing its end. QQQ rebounded sharply as rate-sensitive growth stocks led the broader market recovery.",
+        "importance": "high",
+        "links": [
+            "https://www.federalreserve.gov/newsevents/speech/powell20221130a.htm"
+        ]
+    },
+    {
+        "time": "2024-11-06T14:30:00Z",
+        "Title": "Trump wins election, Nasdaq 100 surges on tech-friendly policy expectations",
+        "summary": "The Nasdaq 100 rose sharply after Donald Trump won the presidential election, with tech stocks leading the rally on expectations of deregulation and tax cuts. The S&P 500 climbed 2.5% while growth-oriented indices outperformed as investors priced in a more business-friendly environment for technology companies.",
+        "importance": "high",
+        "links": [
+            "https://www.fec.gov/"
+        ]
+    },
+    {
+        "time": "2025-01-27T14:30:00Z",
+        "Title": "DeepSeek AI shock hits Nasdaq 100 as Nvidia drops $586 billion in market value",
+        "summary": "Chinese AI startup DeepSeek released a low-cost model rivaling Silicon Valley's best, sending shockwaves through the AI infrastructure trade. Nvidia alone lost approximately $586 billion in market value, dragging the Nasdaq 100 lower as the index's heavy tech concentration amplified the selloff. The episode exposed the concentrated risk in QQQ's top holdings.",
+        "importance": "high",
+        "links": [
+            "https://www.federalreserve.gov/newsevents/pressreleases.htm"
+        ]
+    },
+    {
+        "time": "2025-04-03T13:30:00Z",
+        "Title": "Sweeping US tariffs announced, Nasdaq 100 drops 5% in two-day rout",
+        "summary": "The White House announced a comprehensive tariff regime including steep reciprocal levies on major trading partners. The Nasdaq 100 fell 5.4% on April 3 and another 6.2% on April 4, as tech stocks with global supply chains and consumer exposure were hit hardest. The shock sent volatility spiking and erased all gains from the year.",
+        "importance": "critical",
+        "links": [
+            "https://www.whitehouse.gov/briefings-statements/"
+        ]
+    },
+    {
+        "time": "2025-04-09T13:30:00Z",
+        "Title": "Trump pauses reciprocal tariffs for 90 days, Nasdaq 100 rallies 12%",
+        "summary": "The administration announced a 90-day pause on the higher reciprocal tariff rates for most trading partners, removing the worst-case escalation scenario. The Nasdaq 100 surged 12%, its largest single-day gain in decades, as the entire tech complex reversed the tariff-driven crash. QQQ's beta to market sentiment was on full display as growth stocks led the rebound.",
+        "importance": "critical",
+        "links": [
+            "https://www.whitehouse.gov/briefings-statements/"
+        ]
+    },
+    {
+        "time": "2025-05-12T13:30:00Z",
+        "Title": "US-China tariff truce lifts Nasdaq 100 4.1% as Geneva talks slash bilateral rates",
+        "summary": "The US and China agreed to slash bilateral tariffs for 90 days following talks in Geneva, easing the trade war that had escalated through April. The Nasdaq 100 rose 4.1% as the de-escalation removed a major tail risk for tech companies with Asian supply chains. Asian equity markets also rallied on the news.",
+        "importance": "high",
+        "links": [
+            "https://ustr.gov/about/policy-offices/press-office/press-releases"
+        ]
+    },
+    {
+        "time": "2026-06-05T13:30:00Z",
+        "Title": "Nasdaq 100 drops 4.8% as chip stocks reverse, AI bubble fears intensify",
+        "summary": "The Nasdaq 100 fell 4.8% as Arm, AMD, and Micron led a broad tech selloff driven by AI valuation concerns. Citi's bear-market indicator hit its highest level since the global financial crisis, and Michael Burry's comparison of AI valuations to the dot-com bubble gained traction. The selloff hit QQQ's heavy chip and AI holdings disproportionately.",
+        "importance": "high",
+        "links": [
+            "https://www.citigroup.com/global/insights"
+        ]
+    },
+    {
+        "time": "2026-09-16T18:00:00Z",
+        "Title": "Fed hikes rates for first time since 2023, Nasdaq 100 reverses gains on yield spike",
+        "summary": "The Federal Reserve raised its benchmark rate by 25 basis points, its first hike since July 2023, as the 10-year Treasury yield hit 5%. The Nasdaq 100 initially reversed gains after the decision but recovered as yields slipped below 5% the following session. Fed Chair Warsh described the move as 'doing what's needed,' signalling a more hawkish stance than markets had priced.",
+        "importance": "critical",
+        "links": [
+            "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm"
+        ]
+    },
+    {
+        "time": "2026-11-05T13:30:00Z",
+        "Title": "AI selloff drives 6.5% Nasdaq 100 drop, chip stocks lead the decline",
+        "summary": "The Nasdaq 100 plunged 6.5% in a broad selloff driven by AI valuation concerns and post-midterm uncertainty. Chip stocks led the decline, the VIX surged, and retail investors fled single stocks at the fastest pace since the pandemic crash. Seven in 10 Nasdaq 100 stocks were in a bear market, highlighting the breadth of the tech correction.",
+        "importance": "high",
+        "links": [
+            "https://www.federalreserve.gov/newsevents/pressreleases.htm"
+        ]
+    },
+    {
+        "time": "2026-11-20T13:30:00Z",
+        "Title": "Nvidia sinks 7%, Nasdaq 100 drops 5.7% as AI rout sours investor sentiment",
+        "summary": "The Nasdaq 100 fell 5.7% as Nvidia dropped 7% on the seventh consecutive weekly loss, dragged down by the Jensen Huang investigation and broader AI sentiment deterioration. The index ended its worst week since 2020, with the S&P 500 entering correction territory. Chip stocks and AI-exposed names led the decline across the tech-heavy index.",
+        "importance": "high",
+        "links": [
+            "https://www.federalreserve.gov/newsevents/pressreleases.htm"
+        ]
+    },
+    {
+        "time": "2026-11-23T13:30:00Z",
+        "Title": "Jensen Huang reinstated as Nvidia CEO, Nasdaq 100 surges 7% in AI relief rally",
+        "summary": "Nvidia reinstated Jensen Huang as CEO, and the stock soared 31%, adding nearly $1 trillion in value. The Nasdaq 100 surged 7% as the AI trade roared back, with CoreWeave jumping 29% and other Nvidia-linked names rallying. Nomura described AI as 'too big to fail,' and the session marked a sharp reversal of the November correction.",
+        "importance": "critical",
+        "links": [
+            "https://nvidianews.nvidia.com/news"
+        ]
+    }
+]

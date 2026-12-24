@@ -1,0 +1,108 @@
+[
+    {
+        "time": "2024-05-03T20:15:00Z",
+        "Title": "Cloudflare plunges 16% on disappointing revenue outlook",
+        "summary": "Cloudflare reported Q1 2024 results and guided revenue below investor expectations, and the stock fell about 16% the next session on very heavy volume. Headlines focused on the soft sales outlook rather than the quarter itself, with one outlet flagging a key technical price level after the drop. It was one of the worst single-day declines in the stock's history.",
+        "importance": "high",
+        "links": [
+            "https://blog.cloudflare.com/",
+            "https://investors.cloudflare.com/"
+        ]
+    },
+    {
+        "time": "2025-02-07T20:15:00Z",
+        "Title": "Cloudflare surges 18% after Q4 2024 earnings",
+        "summary": "Cloudflare reported Q4 2024 results after the close on February 6 and the stock jumped about 17.8% the following day on the largest volume of the cluster. Google News coverage of this older date is thin, but the move followed the company's earnings report. The rally carried the stock to new highs and extended its multi-year run.",
+        "importance": "high",
+        "links": [
+            "https://blog.cloudflare.com/",
+            "https://investors.cloudflare.com/"
+        ]
+    },
+    {
+        "time": "2025-10-31T20:15:00Z",
+        "Title": "Cloudflare jumps 14% on Q3 2025 enterprise and AI momentum",
+        "summary": "Cloudflare announced Q3 2025 results on October 30 and the stock rose about 13.8% the next day. Coverage highlighted enterprise momentum, AI partnerships, and product expansion as the drivers of growth, and Morningstar said top-line acceleration more than offset rising costs. The move was the largest single-day gain of that stretch.",
+        "importance": "high",
+        "links": [
+            "https://blog.cloudflare.com/",
+            "https://investors.cloudflare.com/"
+        ]
+    },
+    {
+        "time": "2026-01-27T14:30:00Z",
+        "Title": "Cloudflare surges on viral AI agent buzz",
+        "summary": "Cloudflare rose about 9% over the January 26-28 cluster as viral buzz around AI agents lifted expectations for its connectivity cloud business. Reuters reported the surge, attributing it to expectations that AI agent traffic would drive demand for Cloudflare's network. The move renewed momentum after a weak start to 2026.",
+        "importance": "medium",
+        "links": [
+            "https://www.reuters.com/technology/",
+            "https://investors.cloudflare.com/"
+        ]
+    },
+    {
+        "time": "2026-04-09T14:30:00Z",
+        "Title": "Cloudflare drops 11% in software sector repricing",
+        "summary": "Cloudflare fell about 11% on April 9, its worst drop in over two years, as the market repriced the entire software sector. Headlines described a SaaS meltdown that hit ServiceNow, Salesforce, Snowflake and Cloudflare together, with one account also citing Anthropic launching a Managed Agent product that rattled cloud and edge stocks. Reporting pushed back on the idea that insider selling drove the decline. The stock did not fully recover during the week-long cluster.",
+        "importance": "high",
+        "links": [
+            "https://investors.cloudflare.com/"
+        ]
+    },
+    {
+        "time": "2026-05-28T13:30:00Z",
+        "Title": "Cloudflare begins multi-day rally on AI growth narrative",
+        "summary": "Cloudflare climbed about 10.7% over the May 28 to June 1 cluster, including an 11.99% gain on June 1, as the AI-driven growth narrative regained favor. Yahoo Finance covered the surge, and RBC Capital remained bullish on the stock during the run. The advance restored confidence after the April software drawdown.",
+        "importance": "medium",
+        "links": [
+            "https://investors.cloudflare.com/"
+        ]
+    },
+    {
+        "time": "2026-09-09T13:30:00Z",
+        "Title": "Cloudflare soars 10.5% on OpenAI security partnership",
+        "summary": "Cloudflare jumped about 10.5% on September 9 after announcing a security partnership with OpenAI, with headlines also citing a SpaceX partnership and an upbeat outlook describing opportunities as 'larger' than the business has been. Investors rewarded the AI-related wins and the stock set a new high. Zscaler rose 3% in sympathy.",
+        "importance": "high",
+        "links": [
+            "https://blog.cloudflare.com/",
+            "https://investors.cloudflare.com/"
+        ]
+    },
+    {
+        "time": "2026-09-21T13:30:00Z",
+        "Title": "Cloudflare climbs 8.7% on AI security push",
+        "summary": "Cloudflare rose about 8.7% on September 21 as its AI security push and a strong growth narrative drew buyers. The stock moved alongside Fastly, which soared 14% on an AI firewall launch, and Datadog. Commentary a day earlier had flagged valuation risk after the stock's huge three-year run, but buyers persisted.",
+        "importance": "medium",
+        "links": [
+            "https://investors.cloudflare.com/"
+        ]
+    },
+    {
+        "time": "2026-11-05T20:15:00Z",
+        "Title": "Cloudflare beats Q3 2026 estimates; stock swings wildly",
+        "summary": "Cloudflare fell about 8.3% on November 5 ahead of its Q3 2026 report, which the company released after the close that day and which beat earnings and revenue estimates. The stock then opened 17% higher on November 6 per Yahoo Finance coverage and closed up about 10%, with commentary citing strong numbers and 39% revenue growth. It gained another 9.3% on November 9, ending the cluster well above its pre-earnings close despite 'overvalued after a 326% three-year run' cautions.",
+        "importance": "high",
+        "links": [
+            "https://blog.cloudflare.com/",
+            "https://investors.cloudflare.com/"
+        ]
+    },
+    {
+        "time": "2026-11-30T14:30:00Z",
+        "Title": "Cloudflare jumps 11.8% in cybersecurity and AI rebound",
+        "summary": "Cloudflare rose about 11.8% on November 30 as Cloudflare, Rubrik, Okta, Tenable and A10 Networks traded up together. Commentary cited the company's 39% quarterly revenue growth and an $845 million figure in the advance, and an AI rebound was rolling through the market. The gain extended a positive stretch that had carried the stock back above its 50-day moving average.",
+        "importance": "medium",
+        "links": [
+            "https://investors.cloudflare.com/"
+        ]
+    },
+    {
+        "time": "2026-12-03T14:30:00Z",
+        "Title": "Cloudflare surges 13% on post-quantum encryption push",
+        "summary": "Cybersecurity and quantum-related stocks climbed on December 3 after major tech firms, backed by NSA cybersecurity warnings, urged post-quantum encryption upgrades. Cloudflare, which had joined the big tech post-quantum call, jumped as much as 17% intraday and closed up 13.2%, with unusually high call option buying noted. Its CEO was quoted warning the quantum threat was 'no longer a distant' problem.",
+        "importance": "high",
+        "links": [
+            "https://blog.cloudflare.com/",
+            "https://investors.cloudflare.com/"
+        ]
+    }
+]

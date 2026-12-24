@@ -1,0 +1,138 @@
+[
+    {
+        "time": "1996-07-11T13:30:00Z",
+        "Title": "UnitedHealthCare sinks 30% after warning on second-quarter earnings",
+        "summary": "UnitedHealthCare told the market it expected disappointing second-quarter earnings, and the shares lost about 30% in one session on enormous volume, erasing roughly $2.3 billion of value. The warning centred on its Medicare and commercial managed-care businesses, where utilisation and pricing were running worse than planned. It was the largest single-day loss in the company's history up to that point and forced a reset of the managed-care growth story.",
+        "importance": "critical",
+        "links": [
+            "https://web.archive.org/web/20000824110959/http://www.bizjournals.com/stlouis/stories/1996/07/29/story3.html",
+            "https://www.sec.gov/Archives/edgar/data/731766/000095013196003241/0000950131-96-003241.txt"
+        ]
+    },
+    {
+        "time": "1998-08-06T13:30:00Z",
+        "Title": "UnitedHealth drops 28% in the worst session of the managed-care rout",
+        "summary": "UnitedHealth fell about 28% in a single session as the Asian crisis and rising medical cost trends hit managed-care stocks, with the shares continuing lower for several more days. The decline became the benchmark for severity: twenty-seven years later, commentary on a bad UnitedHealth report still described it as the stock's worst day since August 1998. Volume was more than ten times the recent average.",
+        "importance": "critical",
+        "links": [
+            "https://en.wikipedia.org/wiki/Asian_financial_crisis"
+        ]
+    },
+    {
+        "time": "2008-03-11T13:30:00Z",
+        "Title": "UnitedHealth falls 15% as a peer's warning drags down insurer stocks",
+        "summary": "A large managed-care peer cut its outlook the previous evening, and the whole health-insurer group repriced. UnitedHealth dropped about 15%, its steepest single-day loss in years, and kept sliding the next session. The company itself had no adverse news, but the sector read-across raised fears that medical cost trends were worse than management had signalled.",
+        "importance": "high",
+        "links": [
+            "https://www.cnbc.com/2008/03/11/wellpoint-warning-takes-shine-off-insurer-stocks.html"
+        ]
+    },
+    {
+        "time": "2008-07-22T13:30:00Z",
+        "Title": "UnitedHealth jumps 10% as second-quarter earnings beat its revised outlook",
+        "summary": "UnitedHealth reported revenue up 7% to $20.3 billion with 73 million people served, and said adjusted earnings per share of $0.67 exceeded the outlook it had revised downward in early July. Reported GAAP earnings were only $0.27 after a $922 million charge for settling class actions over historical stock option practices. Shares rose about 10% and continued higher, as investors looked through the legal charge to the operating result.",
+        "importance": "high",
+        "links": [
+            "https://www.sec.gov/Archives/edgar/data/731766/000119312508154726/dex991.htm"
+        ]
+    },
+    {
+        "time": "2008-10-13T13:30:00Z",
+        "Title": "UnitedHealth rebounds 35% in the crisis-driven market reversal",
+        "summary": "After a week in which managed-care and financial stocks lost a third of their value, UnitedHealth jumped about 35% in a single session as the broad market reversed off its lows. The stock had fallen from $18.30 to $13.17 across the previous five sessions before the rebound. The move marked the sharpest, if shortest, leg of the October 2008 bear-market bottom.",
+        "importance": "critical",
+        "links": [
+            "https://en.wikipedia.org/wiki/Financial_crisis_of_2008%E2%80%932009"
+        ]
+    },
+    {
+        "time": "2020-03-16T13:30:00Z",
+        "Title": "UnitedHealth falls 17% in the pandemic crash",
+        "summary": "UnitedHealth dropped about 17% as pandemic panic swept equities and investors questioned both the medical cost of coronavirus care and the disruption to elective procedures. The stock kept falling the next session before a broad relief rally began. Managed-care names were caught between fears of higher claims and the prospect of fewer enrolments.",
+        "importance": "high",
+        "links": [
+            "https://en.wikipedia.org/wiki/2020_stock_market_crash"
+        ]
+    },
+    {
+        "time": "2020-11-04T13:30:00Z",
+        "Title": "UnitedHealth jumps 10% on vaccine news and the post-election rotation",
+        "summary": "UnitedHealth rose about 10% in one session as early coronavirus vaccine announcements and the post-election rotation into cyclical and healthcare names lifted the group. Volume roughly tripled. The move began a run that took the stock to record highs, as investors positioned for a world with effective treatment even while case counts were rising.",
+        "importance": "high",
+        "links": [
+            "https://www.unitedhealthgroup.com/newsroom/"
+        ]
+    },
+    {
+        "time": "2025-05-13T20:15:00Z",
+        "Title": "UnitedHealth replaces its CEO as its Medicare strategy stumbles",
+        "summary": "UnitedHealth announced a chief executive change after its Medicare Advantage strategy came under sustained pressure from rising utilisation and cost-of-care trends that outpaced pricing. The company also withdrew its annual guidance, a rare move that amplified the sense of distress. Shares fell about 9% and the stock continued lower over the following sessions, having already lost roughly half its value in six months and weighing heavily on the Dow.",
+        "importance": "critical",
+        "links": [
+            "https://www.unitedhealthgroup.com/newsroom.html"
+        ]
+    },
+    {
+        "time": "2025-07-29T20:15:00Z",
+        "Title": "UnitedHealth falls as managed care margins come under scrutiny",
+        "summary": "UnitedHealth declined about 7% across the cluster as medical cost trends and regulatory attention on Medicare Advantage continued to pressure the sector. Insurers were sold off broadly on concerns that the pricing environment would not catch up with utilisation. The move extended a prolonged drawdown for the group.",
+        "importance": "medium",
+        "links": [
+            "https://www.unitedhealthgroup.com/newsroom.html"
+        ]
+    },
+    {
+        "time": "2025-08-15T13:30:00Z",
+        "Title": "Berkshire Hathaway discloses a UnitedHealth stake; shares post best day since 2020",
+        "summary": "Warren Buffett's Berkshire Hathaway revealed it had acquired about 5 million UnitedHealth shares, betting on a recovery after the stock's steep decline. UnitedHealth rose about 12%, its best session since 2020, as investors read the disclosure as a validation of the valuation. Commentary framed the purchase as a classic contrarian value position in a franchise business.",
+        "importance": "high",
+        "links": [
+            "https://www.berkshirehathaway.com/"
+        ]
+    },
+    {
+        "time": "2025-09-09T14:00:00Z",
+        "Title": "UnitedHealth rallies on signs of stabilising medical costs",
+        "summary": "UnitedHealth gained about 9% as data suggested medical cost trends were beginning to normalise, offering the first evidence that the margin pressure behind the year's decline could ease. The recovery attempt was tentative and the stock remained far below its highs, but the session marked a shift in the sector narrative from deterioration to stabilisation.",
+        "importance": "medium",
+        "links": [
+            "https://www.unitedhealthgroup.com/newsroom.html"
+        ]
+    },
+    {
+        "time": "2026-01-27T20:15:00Z",
+        "Title": "UnitedHealth guides to its first annual revenue drop in nearly four decades",
+        "summary": "UnitedHealth's fourth-quarter results beat modestly on earnings, but the company forecast its first annual revenue decline in almost forty years as it plotted a turnaround. A separate Trump administration Medicare spending plan added policy risk on top. Shares plunged about 20%, the steepest one-day fall in the company's history, and led the entire insurance sector lower.",
+        "importance": "critical",
+        "links": [
+            "https://www.unitedhealthgroup.com/newsroom.html"
+        ]
+    },
+    {
+        "time": "2026-04-07T14:00:00Z",
+        "Title": "UnitedHealth rebounds as the broader market recovers",
+        "summary": "UnitedHealth rose about 9% as equities rebounded from the spring sell-off. The managed care group had been among the most heavily sold names during the drawdown, so it recovered sharply in the relief rally.",
+        "importance": "medium",
+        "links": [
+            "https://www.unitedhealthgroup.com/newsroom.html"
+        ]
+    },
+    {
+        "time": "2026-04-21T14:00:00Z",
+        "Title": "UnitedHealth extends gains on turnaround progress",
+        "summary": "UnitedHealth gained about 7% as investors looked for evidence the cost controls and margin recovery promised during the January guidance shock were taking hold. The move was part of a broader recovery in managed care stocks.",
+        "importance": "medium",
+        "links": [
+            "https://www.unitedhealthgroup.com/newsroom.html"
+        ]
+    },
+    {
+        "time": "2026-11-18T14:30:00Z",
+        "Title": "UnitedHealth tumbles 10% on a proposed Medicare Advantage crackdown",
+        "summary": "UnitedHealth fell more than 10% after the Centers for Medicare & Medicaid Services signalled new audits and pressure on the Medicare Advantage segment's business model. Insurers sold off across the board, dragging down the Dow, and UnitedHealth was the weakest performer. The proposal revived the regulatory risk that had driven the stock's 2025-26 decline.",
+        "importance": "critical",
+        "links": [
+            "https://www.unitedhealthgroup.com/newsroom.html"
+        ]
+    }
+]

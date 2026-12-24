@@ -1,0 +1,101 @@
+[
+    {
+        "time": "2025-03-28T13:30:00Z",
+        "Title": "CoreWeave whipsaws in Nasdaq debut after heavily downsized $1.5B IPO",
+        "summary": "CoreWeave began trading on Nasdaq after a much smaller than planned $1.5 billion IPO at $40 per share, a marked downgrade from earlier ambitions driven by weak investor demand. The stock closed its first session little changed and then slid about 7% the next day as the tepid reception sank in. The debut underscored concerns about the AI infrastructure provider's heavy debt load and customer concentration.",
+        "importance": "high",
+        "links": [
+            "https://investors.coreweave.com/"
+        ]
+    },
+    {
+        "time": "2025-04-01T13:30:00Z",
+        "Title": "CoreWeave soars 42% past IPO price as bargain hunters step in",
+        "summary": "CoreWeave shares ripped nearly 41.8% on their third trading day, climbing well past the $40 IPO price after the early dip lured buyers. A reported partnership with Google to secure Nvidia compute kept the rally alive, with the stock adding another 16.7% the next session for a two-day pop of about 65%. The surge helped investors forget the tepid debut.",
+        "importance": "critical",
+        "links": [
+            "https://investors.coreweave.com/"
+        ]
+    },
+    {
+        "time": "2025-11-10T20:15:00Z",
+        "Title": "CoreWeave slides despite revenue doubling on weak guidance and data-centre delays",
+        "summary": "CoreWeave's stock slid after third-quarter results in which revenue more than doubled year over year on AI demand, but guidance disappointed. Reports of data-centre build-out delays and heavy capital spending stoked concerns about the company's ability to fund its growth, and the shares kept falling through the following week, shedding roughly 15% from the print.",
+        "importance": "high",
+        "links": [
+            "https://investors.coreweave.com/"
+        ]
+    },
+    {
+        "time": "2026-05-01T13:30:00Z",
+        "Title": "CoreWeave rallies ~8% as Meta deal and Citi upgrade lift neoclouds",
+        "summary": "CoreWeave shares jumped roughly 7.4% as a deepening Meta partnership strengthened its AI cloud growth story and Citi raised its price target on bullish sector read-throughs. Blowout results from the big cloud providers also lifted neocloud names across the board. The gain extended a multi-week recovery that had begun in mid-April.",
+        "importance": "medium",
+        "links": [
+            "https://investors.coreweave.com/"
+        ]
+    },
+    {
+        "time": "2026-06-01T13:30:00Z",
+        "Title": "CoreWeave jumps 7% after becoming first to launch Nvidia's Vera Rubin NVL72",
+        "summary": "CoreWeave shares climbed after the company announced it had become the first to launch Nvidia's next-generation Vera Rubin NVL72 platform, with Michael Dell publicly praising the milestone. The news reinforced CoreWeave's positioning at the front of the AI infrastructure stack. The stock continued rising over the following days as analysts turned more bullish on the backlog.",
+        "importance": "medium",
+        "links": [
+            "https://investors.coreweave.com/"
+        ]
+    },
+    {
+        "time": "2026-07-01T13:30:00Z",
+        "Title": "CoreWeave plunges ~14% on Meta excess-compute scare",
+        "summary": "CoreWeave and fellow neocloud Nebius tumbled after reports that Meta stood to become a fresh competitor in AI cloud by selling its excess compute capacity. The news triggered a sector-wide rout in neocloud stocks, with CoreWeave down roughly 14% in the session as investors questioned the durability of the neocloud model. Bulls argued the selloff overblown a long-term threat.",
+        "importance": "critical",
+        "links": [
+            "https://investors.coreweave.com/"
+        ]
+    },
+    {
+        "time": "2026-08-11T20:15:00Z",
+        "Title": "CoreWeave surges ~19% as revenue doubles and outlook beats",
+        "summary": "CoreWeave shares soared about 19.3% after second-quarter results showed revenue roughly doubling year over year on accelerating AI infrastructure demand, with an above-consensus outlook. Commentators called the report 'an important inflection point', and analysts debated both the bull and bear implications of the backlog and capital plans. The pop extended a powerful August rally in the stock.",
+        "importance": "critical",
+        "links": [
+            "https://investors.coreweave.com/"
+        ]
+    },
+    {
+        "time": "2026-10-14T13:30:00Z",
+        "Title": "CoreWeave crashes 15% on bond-market fears as CEO blames 'irrational' market",
+        "summary": "CoreWeave shares tanked about 15% as its bond yields spiked and the bond market appeared to be warning about the company's heavy debt load. CEO Michael Intrator publicly blamed the market for acting 'irrationally', but the rout deepened the next session, pushing the stock to 52-week lows alongside other leveraged AI names. JPMorgan later called the weekly selloff 'overdone', citing robust AI demand.",
+        "importance": "critical",
+        "links": [
+            "https://investors.coreweave.com/"
+        ]
+    },
+    {
+        "time": "2026-11-16T20:15:00Z",
+        "Title": "CoreWeave beats Q3 estimates despite leverage worries",
+        "summary": "CoreWeave smashed third-quarter estimates with revenue growth driven by its roughly $99 billion backlog, even as the stock had already fallen more than 60% from all-time highs. Investors remained focused on leverage, a $452 million fourth-quarter loss, and funding risk, and the shares initially faded despite the beat. Nvidia's confirmation that it was sticking to its financing commitments later in the week eased some of the pressure.",
+        "importance": "high",
+        "links": [
+            "https://investors.coreweave.com/"
+        ]
+    },
+    {
+        "time": "2026-11-24T13:30:00Z",
+        "Title": "CoreWeave rebounds ~18% as oversold AI infrastructure names catch a bid",
+        "summary": "CoreWeave shares recovered strongly over the week, gaining roughly 18% as dip buyers returned to the deeply oversold neocloud after a brutal month that had seen a 40% slide and heavy short selling. A stabilising AI infrastructure sentiment and the Meta-backed loan market supported the rebound. The move marked a partial recovery rather than a confirmed turnaround.",
+        "importance": "high",
+        "links": [
+            "https://investors.coreweave.com/"
+        ]
+    },
+    {
+        "time": "2026-12-05T13:30:00Z",
+        "Title": "CoreWeave lands Meta-backed loan as demand for its debt exceeds $8B",
+        "summary": "CoreWeave moved up the deadline for a $4.3 billion loan sale after strong demand drew more than $8 billion in orders, including a Meta-backed tranche, per press coverage around the deal. The reception suggested credit markets still had appetite for its financing even after October's yield scare, though analysts remained divided on whether the stock was fully priced given the funding needs of its buildout.",
+        "importance": "medium",
+        "links": [
+            "https://investors.coreweave.com/"
+        ]
+    }
+]

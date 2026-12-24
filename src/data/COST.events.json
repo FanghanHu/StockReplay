@@ -1,0 +1,101 @@
+[
+    {
+        "time": "1987-10-19T13:30:00Z",
+        "Title": "Costco sinks 12% in Black Monday's early retail selloff",
+        "summary": "The crash that began on Black Monday hit Costco hard, with the shares down about 12% on Monday and another 7% the next session before a partial bounce. Costco was a small, thinly traded stock at the time, so the index-wide de-rating showed up with unusual force in the price. The episode is one of the earliest in the file's history where the move came entirely from the market rather than company news.",
+        "importance": "high",
+        "links": [
+            "https://en.wikipedia.org/wiki/Black_Monday_(1987)"
+        ]
+    },
+    {
+        "time": "1993-06-16T13:30:00Z",
+        "Title": "Costco jumps 19% on the merger that creates Price/Costco",
+        "summary": "Costco and Price Co. announced they would merge into a single company, Price/Costco, creating 195 membership warehouses with about $16 billion of annual sales and replacing Sam's Club as the largest US warehouse club operator. Shares of the combined company's two parents rallied as investors endorsed the deal, with Costco up about 19% on roughly seven times normal volume even though it reported a 13% decline in quarterly profits in the same release. The combination ended a year of takeover speculation around Price and reshaped the warehouse-club industry.",
+        "importance": "high",
+        "links": [
+            "https://www.upi.com/Archives/1993/06/16/Price-Costco-announce-merger/5779740203200/"
+        ]
+    },
+    {
+        "time": "2000-05-24T13:30:00Z",
+        "Title": "Costco plunges 22% after warning that earnings growth will slow",
+        "summary": "Costco told Wall Street it expected earnings growth of 11-13% for the next year, down from about 15%, citing softer sales in the Pacific Northwest and New York, wage pressure and the cost of opening nearly 30 new stores. The shares plunged about 22% to $31.88, erasing close to $4 billion of market value, and dragged Home Depot, Wal-Mart and Best Buy down with them. The warning ended a run as Wall Street's favourite slow-and-steady compounder.",
+        "importance": "critical",
+        "links": [
+            "https://www.latimes.com/archives/la-xpm-2000-may-25-fi-33754-story.html"
+        ]
+    },
+    {
+        "time": "2003-08-05T13:30:00Z",
+        "Title": "Costco drops 19% after cutting its fiscal fourth-quarter outlook",
+        "summary": "Reporting July sales up 12% to $3.34 billion, Costco simultaneously revised its earnings outlook downward, taking fourth-quarter EPS guidance from $0.54-$0.56 to $0.46-$0.48 and full-year guidance to $1.48-$1.50. The shares fell about 19% on roughly twenty times normal volume. The disconnect between strong sales and weaker profit fed concerns about how much of Costco's margin depended on membership fees rather than merchandise.",
+        "importance": "high",
+        "links": [
+            "https://www.sec.gov/Archives/edgar/data/909832/000119312503028786/dex991.htm"
+        ]
+    },
+    {
+        "time": "2008-07-23T13:30:00Z",
+        "Title": "Costco falls 12% as energy inflation crushes the fourth-quarter outlook",
+        "summary": "Costco said fourth-quarter earnings would fall well below the $1.00 consensus, blaming a larger-than-expected LIFO charge, a negative swing in gasoline profitability and lower merchandise margins as it held price points. The shares dropped about 12% on heavy volume. The board simultaneously declared a dividend and authorised an additional $1 billion buyback, but the outlook cut dominated the session.",
+        "importance": "high",
+        "links": [
+            "https://www.sec.gov/Archives/edgar/data/909832/000119312508155601/dex991.htm"
+        ]
+    },
+    {
+        "time": "2021-12-10T21:00:00Z",
+        "Title": "Costco posts record holiday-quarter sales and a special $15 dividend",
+        "summary": "Costco's first fiscal quarter beat on same-store sales, helped by strong e-commerce growth and membership fee increases, and the board declared an additional special dividend. Shares rose about 7% as the report confirmed the company's ability to keep compounding through the pandemic's demand shifts. The move came early in a session when the market was choppy ahead of a Federal Reserve decision.",
+        "importance": "high",
+        "links": [
+            "https://investor.costco.com/"
+        ]
+    },
+    {
+        "time": "2022-05-18T13:30:00Z",
+        "Title": "Costco falls 12% on a third-quarter miss and inflation-driven margin pressure",
+        "summary": "Costco's third-quarter results missed expectations as gross margins compressed under cost inflation that the company had been slow to pass through to members. Shares dropped about 12%, one of the largest single-day declines in the stock's history, and continued lower for several sessions. The report marked the point where the consumer staples sector began repricing for a prolonged inflation environment.",
+        "importance": "critical",
+        "links": [
+            "https://investor.costco.com/"
+        ]
+    },
+    {
+        "time": "2022-06-02T13:30:00Z",
+        "Title": "Costco rallies on a Memorial Day weekend sales beat",
+        "summary": "Costco's unofficial holiday-weekend sales figures came in stronger than expected, and shares rose about 7% as investors took the data as evidence the company could hold volume through inflation. The rebound recovered part of the May decline but the stock remained well below its high.",
+        "importance": "medium",
+        "links": [
+            "https://investor.costco.com/"
+        ]
+    },
+    {
+        "time": "2022-12-01T14:00:00Z",
+        "Title": "Costco drops on a weak November sales report",
+        "summary": "Costco's November sales growth disappointed, and the stock fell about 7% in a session with no Costco-specific news cycle to offset it. The decline reflected concerns that shrinking excess savings would pull forward-demand, a theme that pressured discretionary staples broadly.",
+        "importance": "medium",
+        "links": [
+            "https://investor.costco.com/"
+        ]
+    },
+    {
+        "time": "2023-01-06T14:00:00Z",
+        "Title": "Costco jumps 7% on a strong December sales report",
+        "summary": "December comparable-sales figures beat expectations and shares rose about 7%, easing concerns raised by the prior month's weak report. The strength in holiday traffic suggested demand had held up better than feared.",
+        "importance": "medium",
+        "links": [
+            "https://investor.costco.com/"
+        ]
+    },
+    {
+        "time": "2024-03-07T20:30:00Z",
+        "Title": "Costco misses holiday-quarter revenue expectations; shares fall 8%",
+        "summary": "Costco's second-quarter results beat on profit but missed on revenue as top-line growth disappointed despite strong online performance. Shares fell about 8%, the steepest decline in over a year, after a long run that had left the stock at a premium valuation. Commentary focused on whether comparable-sales growth had peaked.",
+        "importance": "high",
+        "links": [
+            "https://investor.costco.com/"
+        ]
+    }
+]

@@ -85,22 +85,43 @@
                 }
             })
 
+        // Severity-based colors for event markers and pulse rings.
+        const EVENT_COLORS: Record<string, string> = {
+            low: '#64b5f6',       // blue — minor, informational
+            medium: '#ffb74d',    // amber — moderate impact
+            high: '#ef5350',      // red — significant move
+            critical: '#e040fb',  // magenta — market-moving, rare
+        }
+        const EVENT_PULSE_COLORS: Record<string, string> = {
+            low: 'rgba(100, 181, 246, 0.4)',
+            medium: 'rgba(255, 183, 77, 0.4)',
+            high: 'rgba(239, 83, 80, 0.4)',
+            critical: 'rgba(224, 64, 251, 0.4)',
+        }
+
         const eventPoints = events
             .map((e) => ({ e, t: Date.parse(e.time) }))
             .filter(({ t }) => t >= times[0] && t <= times[times.length - 1])
             .map(({ e, t }) => {
                 let i = times.findIndex((x) => x >= t)
                 if (i < 0) i = times.length - 1
+                const color = EVENT_COLORS[e.importance] ?? '#ef6c00'
                 return {
                     value: [xLabels[i], closes[i]],
-                    itemStyle: { color: '#ef6c00' },
+                    itemStyle: { color },
                     symbolSize: 9,
                     e,
                 }
             })
 
+        const eventPulsePoints = eventPoints.map((p) => ({
+            value: [...(p.value as [string, number])],
+            itemStyle: { color: EVENT_PULSE_COLORS[(p.e as StockEvent).importance] ?? 'rgba(239, 108, 0, 0.4)' },
+            e: p.e,
+        }))
+
         return {
-            animation: false,
+            animation: true,
             backgroundColor: 'transparent',
             textStyle: { color: '#c9d6e4' },
             grid: [
@@ -114,6 +135,7 @@
                 backgroundColor: '#16304f',
                 borderColor: '#2c4a6e',
                 textStyle: { color: '#e0e6f0' },
+                extraCssText: 'max-width:320px;overflow-wrap:break-word;word-wrap:break-word;',
                 formatter: (params: unknown) => {
                     const list = params as Array<{
                         seriesName?: string
@@ -131,8 +153,20 @@
                         }
                         if (p.data?.e) {
                             const e = p.data.e
-                            const links = e.links.map((l) => `<a href="${l}" target="_blank" rel="noopener">link</a>`).join(' ')
-                            return `<b>${e.title}</b><br/>${e.summary}<br/><small>${links}</small>`
+                            const evColor = EVENT_COLORS[e.importance] ?? '#ef6c00'
+                            const impLabel = e.importance.charAt(0).toUpperCase() + e.importance.slice(1)
+                            const dateStr = new Date(e.time).toISOString().slice(0, 10)
+                            return [
+                                `<div style="max-width:300px;word-wrap:break-word;overflow-wrap:break-word;white-space:normal;line-height:1.4">`,
+                                `<div style="display:flex;align-items:center;gap:6px;margin-bottom:4px">`,
+                                `<span style="display:inline-block;width:8px;height:8px;border-radius:50%;background:${evColor};flex-shrink:0"></span>`,
+                                `<span style="font-size:0.7rem;color:${evColor};text-transform:uppercase;letter-spacing:0.5px">${impLabel}</span>`,
+                                `<span style="font-size:0.7rem;color:#7a8fa6">${dateStr}</span>`,
+                                `</div>`,
+                                `<div style="font-weight:600;margin-bottom:4px">${e.title}</div>`,
+                                `<div style="font-size:0.85rem;color:#b0bec5">${e.summary}</div>`,
+                                `</div>`,
+                            ].join('')
                         }
                     }
 
@@ -165,7 +199,9 @@
                         return j === i
                     })
                     for (const e of localEvents) {
-                        rows.push(`<span style="color:#ef6c00"><b>Event:</b> ${e.title}</span>`)
+                        const evColor = EVENT_COLORS[e.importance] ?? '#ef6c00'
+                        const impLabel = e.importance.charAt(0).toUpperCase() + e.importance.slice(1)
+                        rows.push(`<span style="color:${evColor}">●</span> <span style="color:#7a8fa6;font-size:0.8rem">${impLabel}</span> <b>${e.title}</b>`)
                     }
                     return rows.join('<br/>')
                 },
@@ -197,6 +233,7 @@
                     data: candlePoints,
                     xAxisIndex: 0,
                     yAxisIndex: 0,
+                    animation: false,
                 },
                 {
                     name: 'Close',
@@ -210,6 +247,7 @@
                     xAxisIndex: 0,
                     yAxisIndex: 0,
                     z: 4,
+                    animation: false,
                 },
                 {
                     name: 'Trades',
@@ -218,6 +256,7 @@
                     xAxisIndex: 0,
                     yAxisIndex: 0,
                     z: 10,
+                    animation: false,
                 },
                 {
                     name: 'Events',
@@ -227,6 +266,24 @@
                     yAxisIndex: 0,
                     symbol: 'diamond',
                     z: 11,
+                    animation: false,
+                },
+                {
+                    name: 'EventPulse',
+                    type: 'effectScatter',
+                    data: eventPulsePoints,
+                    xAxisIndex: 0,
+                    yAxisIndex: 0,
+                    symbol: 'circle',
+                    symbolSize: 18,
+                    z: 10,
+                    silent: true,
+                    rippleEffect: {
+                        brushType: 'stroke',
+                        scale: 3,
+                        period: 2.5,
+                        number: 2,
+                    },
                 },
                 {
                     name: 'Volume',
@@ -234,6 +291,7 @@
                     data: volumePoints,
                     xAxisIndex: 1,
                     yAxisIndex: 1,
+                    animation: false,
                 },
             ],
         }

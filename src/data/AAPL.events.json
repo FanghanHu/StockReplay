@@ -1,0 +1,150 @@
+[
+    {
+        "time": "1987-10-19T13:30:00Z",
+        "Title": "Black Monday crash sinks Apple with the rest of the market",
+        "summary": "On Black Monday the Dow Jones Industrial Average fell 22.6% in a single session, the largest one-day decline in US market history at the time. Apple was caught up in the worldwide selloff, with the stock down roughly 24% on the day and sliding further the next session as the crash spread across global exchanges. It was the first contemporary global financial crisis, and tech and other high-flying stocks sold off hardest as portfolio insurance and program trading amplified the fall.",
+        "importance": "critical",
+        "links": [
+            "https://www.federalreservehistory.org/essays/stock-market-crash-of-1987",
+            "https://en.wikipedia.org/wiki/Black_Monday_(1987)"
+        ]
+    },
+    {
+        "time": "2007-01-09T14:30:00Z",
+        "Title": "Apple unveils the iPhone at Macworld, reshaping the company's future",
+        "summary": "At Macworld, Steve Jobs introduced the iPhone, combining a mobile phone, a widescreen iPod with touch controls, and an internet communicator into one device with a multi-touch interface. Jobs called it a product five years ahead of anything else on the market, and the announcement confirmed Apple's move beyond computers into mobile phones, a pivot that would come to dominate its results. Shares rose about 9% on the news as investors embraced the entry into the vast handset market.",
+        "importance": "critical",
+        "links": [
+            "https://web.archive.org/web/20110717094433/http://www.apple.com:80/pr/library/2007/01/09Apple-Reinvents-the-Phone-with-iPhone.html",
+            "https://en.wikipedia.org/wiki/IPhone"
+        ]
+    },
+    {
+        "time": "2011-08-24T16:00:00Z",
+        "Title": "Steve Jobs resigns as Apple CEO, naming Tim Cook as his successor",
+        "summary": "Apple's board announced that Steve Jobs was resigning as chief executive and that chief operating officer Tim Cook had been named his successor, with Jobs becoming chairman. The letter was driven by Jobs' ongoing health problems, including his pancreatic cancer treatment and recent liver transplant. Investors had worried for years about the succession risk at the company most identified with its founder, and the resignation formalised a smooth transition rather than a vacuum.",
+        "importance": "critical",
+        "links": [
+            "https://www.apple.com/newsroom/2011/08/24Steve-Jobs-Resigns-as-CEO-of-Apple/",
+            "https://www.theguardian.com/technology/2011/aug/25/apple-stock-drops-steve-jobs-resigns"
+        ]
+    },
+    {
+        "time": "2011-10-05T14:30:00Z",
+        "Title": "Steve Jobs, Apple's co-founder and chairman, dies at 56",
+        "summary": "Apple announced that Steve Jobs had died, six weeks after he stepped down as chief executive. The board statement praised him as a genius whose vision turned Apple into the world's most valuable technology company. Jobs co-founded the business in his parents' garage in 1976 and led it through the Macintosh, the iPod, the iPhone and the iPad. Tributes poured in worldwide, and the company entered an era without its iconic founder.",
+        "importance": "critical",
+        "links": [
+            "https://www.apple.com/newsroom/2011/10/05Statement-by-Apples-Board-of-Directors/",
+            "https://en.wikipedia.org/wiki/Steve_Jobs"
+        ]
+    },
+    {
+        "time": "2013-01-24T13:30:00Z",
+        "Title": "Apple stock plunges after record quarter as iPhone growth stalls",
+        "summary": "Apple reported record December-quarter results, with revenue of $54.5B and record iPhone and iPad unit sales, but the stock fell roughly 12% the next session as investors focused on slowing growth rather than the records. Management guided March-quarter revenue to $42-45B, below the roughly $46B analysts expected, the first time in years expectations pointed downward. Questions mounted about whether the iPhone franchise had peaked.",
+        "importance": "high",
+        "links": [
+            "https://www.apple.com/newsroom/2013/01/23Apple-Reports-Record-Results/"
+        ]
+    },
+    {
+        "time": "2019-01-03T13:30:00Z",
+        "Title": "Apple guidance cut on China weakness sends shares down 10%",
+        "summary": "Apple shares fell about 10% at the open, their biggest single-day drop in six years, after the company cut revenue guidance the previous evening, citing weaker iPhone demand in Greater China and a stronger dollar. It was a rare public forecast reduction for Apple, and it rattled the broader market, with US and Asian indices sliding on the news. The episode reset expectations for iPhone growth just as the trade war with China was intensifying.",
+        "importance": "high",
+        "links": [
+            "https://en.wikipedia.org/wiki/History_of_Apple"
+        ]
+    },
+    {
+        "time": "2020-03-16T13:30:00Z",
+        "Title": "Pandemic panic and store closures drive Apple's worst day of the crash",
+        "summary": "US stocks fell sharply as the coronavirus pandemic spread, with the S&P 500 dropping about 7% and hitting a bear market, and Apple dropped roughly 13% in the session. Apple closed every retail store outside China and later all US stores, directly hitting revenue, and CEO Tim Cook warned of a significant revenue disruption for the March quarter. The selloff was market-wide, driven by lockdown fears and collapsing oil prices rather than company-specific news.",
+        "importance": "high",
+        "links": [
+            "https://en.wikipedia.org/wiki/History_of_Apple"
+        ]
+    },
+    {
+        "time": "2022-01-27T21:30:00Z",
+        "Title": "Apple Q1 FY2022 earnings beat, announces $150B buyback and 4-for-1 stock split",
+        "summary": "Apple reported fiscal Q1 2022 results for the December 2021 quarter with revenue of $123.9B, up 11% year over year, and EPS of $1.46, both ahead of consensus. Services revenue hit an all-time high. Management also authorised a new $150B share repurchase programme, raised the dividend 7%, and announced a 4-for-1 stock split effective in May 2022. The beat-and-buyback combination drove the sharpest one-day gain for the stock in over two years.",
+        "importance": "critical",
+        "links": [
+            "https://www.apple.com/newsroom/2022/01/apple-reports-first-quarter-results/"
+        ]
+    },
+    {
+        "time": "2022-10-27T20:30:00Z",
+        "Title": "Apple Q4 FY2022 revenue rises despite China slowdown and strong dollar",
+        "summary": "Apple's fiscal Q4 2022 results showed revenue of $90.1B, up 8% year over year, beating expectations even as a weakening dollar and supply constraints threatened margins. iPhone revenue held up better than feared while Services set another record. The report eased fears that the Chinese lockdowns and macro slowdown would materially damage Apple's hardware business, and the stock reversed several sessions of losses.",
+        "importance": "high",
+        "links": [
+            "https://www.apple.com/newsroom/2022/10/apple-reports-fourth-quarter-results/"
+        ]
+    },
+    {
+        "time": "2022-11-09T22:00:00Z",
+        "Title": "CPI print below forecast triggers broad market rally led by megacap tech",
+        "summary": "October US CPI came in at 7.7% year over year versus expectations, the first cooling reading after a year of accelerating inflation. The print signalled the Federal Reserve could slow the pace of rate hikes, and rates-sensitive megacap growth stocks reversed hard. Apple rose nearly 9% in the session, its best single day in over two years, as the entire technology complex rallied on the disinflation signal.",
+        "importance": "critical",
+        "links": [
+            "https://www.bls.gov/news.release/archives/cpi_11102022.htm"
+        ]
+    },
+    {
+        "time": "2024-06-10T20:00:00Z",
+        "Title": "Apple unveils Apple Intelligence at WWDC, betting on on-device AI",
+        "summary": "At its annual developers conference Apple introduced Apple Intelligence, a set of generative AI features integrated across iOS, iPadOS and macOS, built on a combination of on-device models and a private cloud compute tier. The announcement confirmed Apple's entrance into the AI race roughly two years after rivals, and framed a software refresh cycle as the catalyst for an upgrade wave. Shares jumped more than 7% and extended gains the following session.",
+        "importance": "critical",
+        "links": [
+            "https://www.apple.com/newsroom/2024/06/introducing-apple-intelligence-for-iphone-ipad-and-mac/"
+        ]
+    },
+    {
+        "time": "2025-04-03T13:30:00Z",
+        "Title": "Sweeping US tariffs announced, Apple shares lead the market lower",
+        "summary": "The White House announced a comprehensive tariff regime including a 41% rate on goods imported from China and steep levies on Vietnamese and Indian assembly. Apple assembles the majority of its iPhones in China and had been shifting production to India and Vietnam, so the schedule hit its supply chain directly. The stock fell over 9% and continued lower for several sessions, with analysts warning of margin pressure or forced price increases.",
+        "importance": "critical",
+        "links": [
+            "https://www.whitehouse.gov/fact-sheets/2025/04/fact-sheet-reciproc-tariffs/"
+        ]
+    },
+    {
+        "time": "2025-04-09T13:00:00Z",
+        "Title": "Trump pauses reciprocal tariffs for 90 days excluding China",
+        "summary": "The administration announced a 90-day pause on the higher reciprocal tariff rates for most trading partners while explicitly excluding China, whose rates continued to rise. The move removed the worst-case scenario of across-the-board escalation for companies with diversified Asian supply chains. Apple rebounded more than 15%, the largest single-day gain in years, as the broader market staged its biggest rally of the year.",
+        "importance": "critical",
+        "links": [
+            "https://www.whitehouse.gov/presidential-actions/2025/04/amending-adjustments-to-reciprocal-tariff-regimes/"
+        ]
+    },
+    {
+        "time": "2025-05-12T13:30:00Z",
+        "Title": "US-China tariff truce lifts Apple and the wider market",
+        "summary": "The US and China agreed to slash bilateral tariffs for 90 days following talks in Geneva, easing the trade war that had escalated through April. Apple, whose hardware supply chain and China sales are both heavily exposed, gained more than 6% as the de-escalation removed a major overhang. The rally was market-wide rather than company specific, driven by the removal of tail risk rather than Apple-related news.",
+        "importance": "high",
+        "links": [
+            "https://ustr.gov/about/policy-offices/press-office/fact-sheets/2025/may/united-states-and-china-geneva-joint-statement"
+        ]
+    },
+    {
+        "time": "2026-06-25T13:35:00Z",
+        "Title": "Apple raises prices across MacBooks and iPads amid global memory shortage",
+        "summary": "Apple increased list prices on nearly its entire hardware lineup, including MacBook and iPad models, citing surging memory costs driven by AI datacentre demand for DRAM and NAND. Analysts flagged demand friction as a risk in price-sensitive categories, while UBS separately reported iPhone sell-in to China down 19% year over year. The stock dropped about 6% in the session, its worst single-day decline of the year to that point.",
+        "importance": "high",
+        "links": [
+            "https://www.apple.com/newsroom/"
+        ]
+    },
+    {
+        "time": "2026-07-30T20:05:00Z",
+        "Title": "Apple Q3 FY2026 beats on record revenue but guides lower on AI-driven cost pressure",
+        "summary": "Apple posted record June-quarter revenue of $109.4B, up 16% year over year, with iPhone sales surging 22% and market capitalisation briefly crossing $5 trillion days earlier. Despite beating on both top and bottom lines, shares fell sharply after management guided to slower growth, warning that memory and component costs inflated by the AI buildout would compress margins. Tim Cook also cited a demand forecast miss. The stock had its worst post-earnings decline in over a decade and erased roughly $460B in market value.",
+        "importance": "critical",
+        "links": [
+            "https://www.apple.com/newsroom/2026/07/apple-reports-third-quarter-results/"
+        ]
+    }
+]

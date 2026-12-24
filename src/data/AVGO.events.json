@@ -1,0 +1,65 @@
+[
+    {
+        "time": "2026-02-06T14:30:00Z",
+        "Title": "Broadcom rallies with chip stocks on Big Tech's AI spending plans",
+        "summary": "Broadcom rose about 7% as hyperscaler capital-spending plans of roughly $650B lifted custom AI silicon suppliers. As the designer of application-specific chips for major cloud customers, Broadcom trades as a leveraged play on that spending. The move was sector-wide rather than driven by company disclosure.",
+        "importance": "medium",
+        "links": [
+            "https://investors.broadcom.com/"
+        ]
+    },
+    {
+        "time": "2026-04-07T13:30:00Z",
+        "Title": "Broadcom jumps on expanded Google and Anthropic custom chip deals",
+        "summary": "Broadcom announced expanded agreements with Google and Anthropic for custom AI accelerator work, strengthening its position as the leading designer of application-specific silicon for large AI labs. Shares rose about 6%, with analysts calling the deals significant for the durability of its AI order book. A rare contrarian downgrade over the software segment followed the next session.",
+        "importance": "high",
+        "links": [
+            "https://investors.broadcom.com/"
+        ]
+    },
+    {
+        "time": "2026-06-03T20:15:00Z",
+        "Title": "Broadcom plunges on weak software sales and an unchanged AI chip forecast",
+        "summary": "Broadcom's results showed accelerating AI chip growth but disappointing infrastructure software sales, and management left its full-year AI semiconductor forecast unchanged rather than raising it. Investors reading a high multiple had expected upward revision. Shares fell more than 6% and dragged the chip sector, contributing to a record market-cap loss at Micron the following session.",
+        "importance": "high",
+        "links": [
+            "https://investors.broadcom.com/"
+        ]
+    },
+    {
+        "time": "2026-11-05T14:30:00Z",
+        "Title": "Broadcom falls 10% amid AI regulation fears and a sector-wide drawdown",
+        "summary": "Broadcom declined more than 10% as concerns over new AI regulation and Democratic gains in US elections pushed semiconductor stocks lower. AMD, Nvidia and Intel fell sharply in the same session, and the decline carried the sector into bear market territory for several names.",
+        "importance": "high",
+        "links": [
+            "https://investors.broadcom.com/"
+        ]
+    },
+    {
+        "time": "2026-11-09T15:00:00Z",
+        "Title": "Broadcom rebounds 9% as oversold chip stocks attract dip buyers",
+        "summary": "Broadcom rose about 9% as Goldman Sachs declared chip stocks oversold and recommended specific names for accumulation. The rebound came after a week in which AI infrastructure hardware had sold off hard on regulation and funding concerns, and it was driven by positioning rather than new fundamentals.",
+        "importance": "medium",
+        "links": [
+            "https://investors.broadcom.com/"
+        ]
+    },
+    {
+        "time": "2026-11-20T14:30:00Z",
+        "Title": "Broadcom drops 12% in the broad market correction",
+        "summary": "Broadcom fell more than 12% as the S&P 500 entered correction territory amid AI funding concerns and a prolonged losing streak, its longest since February 2020. High-multiple semiconductor suppliers were among the hardest hit as investors de-risked.",
+        "importance": "high",
+        "links": [
+            "https://investors.broadcom.com/"
+        ]
+    },
+    {
+        "time": "2026-12-04T14:30:00Z",
+        "Title": "Chip stocks extend losses as Nvidia's accounting turmoil spreads",
+        "summary": "Broadcom fell about 8% alongside the rest of the semiconductor sector after Nvidia disclosed material weaknesses in internal controls and delayed its quarterly filing. The governance news reinforced existing concerns about AI-related disclosure quality and pushed the whole group lower into the close of the year.",
+        "importance": "medium",
+        "links": [
+            "https://investors.broadcom.com/"
+        ]
+    }
+]

@@ -1,0 +1,65 @@
+[
+    {
+        "time": "2026-06-12T13:30:00Z",
+        "Title": "SpaceX debuts on Nasdaq under SPCX after a record-raising IPO",
+        "summary": "SpaceX began trading on Nasdaq under the ticker SPCX, with underwriters exercising the greenshoe overallotment to bring the total raised to about $85.7 billion. Trading volume on the first session exceeded 519 million shares. The listing was one of the largest equity offerings ever completed and immediately became one of the most closely watched new issues.",
+        "importance": "critical",
+        "links": [
+            "https://www.spacex.com/updates/"
+        ]
+    },
+    {
+        "time": "2026-06-15T14:30:00Z",
+        "Title": "SpaceX jumps 20% in its first full trading day",
+        "summary": "SpaceX rose about 20% in its first full session after a strong debut, extending the post-IPO rally to roughly 49% by the third day. Options trading opened to record demand as retail investors chased the stock. Coverage focused on valuation questions and on how investors could gain exposure.",
+        "importance": "critical",
+        "links": [
+            "https://www.spacex.com/updates/"
+        ]
+    },
+    {
+        "time": "2026-06-17T14:30:00Z",
+        "Title": "SpaceX overtakes Amazon in market value as the post-IPO rally hits 58%",
+        "summary": "SpaceX's market capitalisation passed Amazon's on the third day of trading as the stock extended its rally to about 58% above the offer price. The company became one of the most valuable listed businesses in the world within days of listing. Commentators debated whether the valuation was sustainable given the concentration of the story in a single founder-led company.",
+        "importance": "critical",
+        "links": [
+            "https://www.spacex.com/updates/"
+        ]
+    },
+    {
+        "time": "2026-06-22T14:00:00Z",
+        "Title": "SpaceX drops 16% as the post-IPO surge unwinds",
+        "summary": "SpaceX fell more than 16% in a single session, giving back a large part of the post-listing run and returning toward its issue price within about ten trading days. The reversal followed record options activity and commentary questioning the valuation. Volume stayed elevated as the stock found a level.",
+        "importance": "high",
+        "links": [
+            "https://www.spacex.com/updates/"
+        ]
+    },
+    {
+        "time": "2026-10-02T14:00:00Z",
+        "Title": "SpaceX advances through early October",
+        "summary": "SpaceX gained about 8% across the first week of October as enthusiasm for the newly listed space and satellite-connectivity business returned. The move came amid a generally firm market for recent listings rather than a company-specific announcement.",
+        "importance": "medium",
+        "links": [
+            "https://www.spacex.com/updates/"
+        ]
+    },
+    {
+        "time": "2026-11-04T14:00:00Z",
+        "Title": "SpaceX and Tesla fall after Democrats sweep the midterms",
+        "summary": "SpaceX shares declined premarket and over the following sessions after Democratic gains in the US midterm elections, with analysts warning the outcome would create regulatory hurdles for Elon Musk's businesses. Investors also weighed reports that a large share of SpaceX revenue could be at risk from a contract change. The stock lost roughly 10% across the cluster.",
+        "importance": "high",
+        "links": [
+            "https://www.spacex.com/updates/"
+        ]
+    },
+    {
+        "time": "2026-11-20T14:30:00Z",
+        "Title": "SpaceX falls with Musk-related names in the market correction",
+        "summary": "SpaceX declined about 8% across the cluster as the S&P 500 entered correction territory and investors de-risked from high-profile, high-multiple listings. The weakness coincided with the collapse of the proposed Tesla-SpaceX merger and continued political risk around Musk's companies.",
+        "importance": "medium",
+        "links": [
+            "https://www.spacex.com/updates/"
+        ]
+    }
+]

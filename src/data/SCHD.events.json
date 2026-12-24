@@ -1,0 +1,20 @@
+[
+    {
+        "time": "2025-04-03T13:30:00Z",
+        "Title": "Schwab US Dividend ETF drops 4.1% then 5.4% as reciprocal tariffs hit the market",
+        "summary": "Sweeping US reciprocal tariffs triggered the worst equity session of the year, and the Schwab US Dividend Equity ETF fell 4.1% to $25.33 and then 5.4% to $23.96 on volume of 30 million and 45 million shares, several times its normal turnover. Dividend names are typically defensive, but the fund fell in line with the broad market as leveraged positions were unwound. The decline continued through 8 April to $23.05, about 13% below the pre-tariff level.",
+        "importance": "high",
+        "links": [
+            "https://www.bloomberg.com/quote/SCHD:US"
+        ]
+    },
+    {
+        "time": "2025-04-09T13:30:00Z",
+        "Title": "Schwab US Dividend ETF gains 6.4% as the 90-day tariff pause sparks a broad rebound",
+        "summary": "The administration suspended the higher reciprocal tariff rates for most trading partners for 90 days, producing one of the largest single-day rallies in market history. The dividend ETF rose 6.4% to $24.52 on 46 million shares, recovering roughly half of the prior week's tariff losses, before giving back 3.5% the next session. The move was entirely macro-driven; the fund released no news of its own.",
+        "importance": "high",
+        "links": [
+            "https://www.bloomberg.com/quote/SCHD:US"
+        ]
+    }
+]

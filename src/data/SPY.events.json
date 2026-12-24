@@ -1,0 +1,155 @@
+[
+    {
+        "time": "2022-05-18T13:30:00Z",
+        "Title": "S&P 500 enters bear market as Fed rate-hike fears and recession concerns deepen",
+        "summary": "The S&P 500 fell 4.0% on heavy volume, confirming a bear market as the index dropped more than 20% from its January high. Investor confidence was battered by the Federal Reserve's aggressive 50-basis-point rate hikes to combat 8.6% inflation, with markets bracing for a 75-basis-point hike at the next FOMC meeting. Recession fears intensified as consumer spending slowed and tech-heavy growth stocks continued to de-rate.",
+        "importance": "critical",
+        "links": [
+            "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+        ]
+    },
+    {
+        "time": "2022-09-13T12:30:00Z",
+        "Title": "August CPI comes in hotter than expected, triggering a 4.3% single-day selloff",
+        "summary": "The S&P 500 plunged 4.3% after the Bureau of Labor Statistics reported August CPI at 8.3% year over year, well above consensus expectations. The print shattered hopes that inflation had peaked in June and signalled the Fed would maintain its aggressive tightening trajectory. The selloff accelerated the index's decline toward its October bear-market bottom.",
+        "importance": "critical",
+        "links": [
+            "https://www.bls.gov/schedule/news_release/cpi.htm"
+        ]
+    },
+    {
+        "time": "2022-11-10T12:30:00Z",
+        "Title": "October CPI cooler than expected sparks a 5.5% relief rally",
+        "summary": "The S&P 500 surged 5.5% \u00e2\u20ac\u201d its best single day since 2020 \u00e2\u20ac\u201d after the BLS reported October CPI at 7.7% year over year, the first cooling reading after a year of accelerating inflation. The data suggested the Fed could slow the pace of rate hikes from 75 to 50 basis points, triggering a broad rally across growth and cyclical stocks. The session marked the beginning of a multi-month recovery off the October lows.",
+        "importance": "critical",
+        "links": [
+            "https://www.bls.gov/schedule/news_release/cpi.htm"
+        ]
+    },
+    {
+        "time": "2023-03-10T14:30:00Z",
+        "Title": "Silicon Valley Bank collapse rattles financials, ignites flight-to-safety",
+        "summary": "Silicon Valley Bank was seized by regulators, becoming the second-largest bank failure in US history. The S&P 500 opened lower as regional bank stocks sold off sharply and investors questioned contagion risk across the sector. The market stabilised after the FDIC announced a full bailout of depositors and the Fed introduced the Bank Term Funding Program, but the episode exposed vulnerabilities in the rate-sensitive banking system.",
+        "importance": "high",
+        "links": [
+            "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230312a.htm"
+        ]
+    },
+    {
+        "time": "2024-08-05T14:30:00Z",
+        "Title": "Yen carry trade unwind triggers global selloff, S&P 500 drops nearly 3%",
+        "summary": "Global equity markets plunged as the Bank of Japan raised rates and the yen surged, forcing the unwinding of the long-standing yen carry trade. The S&P 500 fell nearly 3% in the session, with volatility spiking to multi-year highs. The selloff reversed a period of narrow market leadership and highlighted the interconnectedness of global monetary policy and US equity risk appetite.",
+        "importance": "high",
+        "links": [
+            "https://www.boj.or.jp/en/mopo/mpmsche_minu/"
+        ]
+    },
+    {
+        "time": "2024-11-06T14:30:00Z",
+        "Title": "Trump wins election, S&P 500 surges 2.5% in post-election relief rally",
+        "summary": "The S&P 500 rose 2.5% after Donald Trump won the presidential election, with the Dow Jones surging 1,500 points. The rally reflected investor optimism about potential tax cuts and deregulation under a Trump administration. Tesla and other crypto-exposed stocks led the gains as markets priced in a more business-friendly policy environment.",
+        "importance": "high",
+        "links": [
+            "https://www.fec.gov/"
+        ]
+    },
+    {
+        "time": "2025-01-27T14:30:00Z",
+        "Title": "DeepSeek AI shock wipes $586 billion off Nvidia, sends S&P 500 lower",
+        "summary": "Chinese AI startup DeepSeek released a low-cost model that rivalled Silicon Valley's best, raising doubts about the massive capital expenditure driving AI infrastructure stocks. Nvidia alone lost approximately $586 billion in market value as the S&P 500 and Nasdaq sold off sharply. The episode exposed the concentrated risk in the AI trade and triggered a broader rotation away from mega-cap technology.",
+        "importance": "high",
+        "links": [
+            "https://www.federalreserve.gov/newsevents/pressreleases.htm"
+        ]
+    },
+    {
+        "time": "2025-04-03T13:30:00Z",
+        "Title": "Sweeping US tariffs announced, S&P 500 drops 4.9% in two-day rout",
+        "summary": "The White House announced a comprehensive tariff regime including steep reciprocal levies on major trading partners. The S&P 500 fell 4.9% on April 3 and another 5.9% on April 4, erasing all gains from the year to that point. The shock sent volatility spiking above 50 and triggered circuit-breaker discussions, as investors grappled with the prospect of a global trade war hitting corporate margins and consumer confidence.",
+        "importance": "critical",
+        "links": [
+            "https://www.whitehouse.gov/briefings-statements/"
+        ]
+    },
+    {
+        "time": "2025-04-09T13:30:00Z",
+        "Title": "Trump pauses reciprocal tariffs for 90 days, S&P 500 rallies 10.5%",
+        "summary": "The administration announced a 90-day pause on the higher reciprocal tariff rates for most trading partners, removing the worst-case escalation scenario. The S&P 500 surged 10.5%, its largest single-day gain in decades, as the entire market reversed the tariff-driven crash. Bond yields stabilised and volatility collapsed, though China was explicitly excluded from the pause.",
+        "importance": "critical",
+        "links": [
+            "https://www.whitehouse.gov/briefings-statements/"
+        ]
+    },
+    {
+        "time": "2025-05-12T13:30:00Z",
+        "Title": "US-China tariff truce lifts S&P 500 4.1% as Geneva talks slash bilateral rates",
+        "summary": "The US and China agreed to slash bilateral tariffs for 90 days following talks in Geneva, easing the trade war that had escalated through April. The S&P 500 rose 4.1% as the de-escalation removed a major tail risk. Japanese and Asian equity markets also rallied on the news, reflecting the global nature of the trade uncertainty that had been weighing on sentiment.",
+        "importance": "high",
+        "links": [
+            "https://ustr.gov/about/policy-offices/press-office/press-releases"
+        ]
+    },
+    {
+        "time": "2025-09-17T18:00:00Z",
+        "Title": "Fed delivers first rate cut of the cycle, signals two more in 2025",
+        "summary": "The Federal Reserve cut its benchmark rate and signalled two more reductions before year-end, raising its GDP forecast for the year. The move marked the start of the easing cycle after two years of restrictive policy. The S&P 500 was near all-time highs as investors balanced hopes for a soft landing against warnings that rate cuts near peak valuations had historically delivered modest returns.",
+        "importance": "high",
+        "links": [
+            "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250917a.htm"
+        ]
+    },
+    {
+        "time": "2026-03-06T14:00:00Z",
+        "Title": "Oil price shock and geopolitical tensions rattle markets, $150 oil fears emerge",
+        "summary": "The S&P 500 fell sharply as oil prices surged on escalating geopolitical tensions, with some analysts warning of $150 crude. Trump's trade deal announcements and tariff threats added to the uncertainty, while pressure on Fed independence via public calls for rate cuts complicated the policy outlook. The session exposed the market's sensitivity to supply-side shocks after a prolonged period of stability.",
+        "importance": "high",
+        "links": [
+            "https://www.whitehouse.gov/briefings-statements/"
+        ]
+    },
+    {
+        "time": "2026-06-05T13:30:00Z",
+        "Title": "AI bubble fears trigger 4.8% Nasdaq selloff as Citi bear-market indicator hits post-GFC peak",
+        "summary": "The S&P 500 and Nasdaq fell sharply as Citi's bear-market indicator reached its highest level since the global financial crisis. Chip stocks reversed a months-long rally, and Michael Burry's comparison of AI valuations to the dot-com bubble gained traction. The selloff hit growth and technology hardest, with the Nasdaq 100 dropping 4.8% while value-oriented ETFs held up better.",
+        "importance": "high",
+        "links": [
+            "https://www.citigroup.com/global/insights"
+        ]
+    },
+    {
+        "time": "2026-09-16T18:00:00Z",
+        "Title": "Fed hikes rates for first time since 2023, markets reverse gains on yield spike",
+        "summary": "The Federal Reserve raised its benchmark rate by 25 basis points, its first hike since July 2023, as the 10-year Treasury yield hit 5%. The S&P 500 initially reversed gains after the decision but recovered as yields slipped below 5% the following session. Fed Chair Warsh described the move as 'doing what's needed,' signalling a more hawkish stance than markets had priced.",
+        "importance": "critical",
+        "links": [
+            "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm"
+        ]
+    },
+    {
+        "time": "2026-11-05T13:30:00Z",
+        "Title": "AI selloff and midterm jitters drive 4.4% S&P 500 drop, chip stocks plunge",
+        "summary": "The S&P 500 fell 4.4% in a broad selloff driven by AI valuation concerns and post-midterm uncertainty. Chip stocks led the decline, the VIX surged, and retail investors fled single stocks at the fastest pace since the pandemic crash. The session came just one day after Trump celebrated market gains, highlighting the volatility that had returned to the AI trade.",
+        "importance": "high",
+        "links": [
+            "https://www.federalreserve.gov/newsevents/pressreleases.htm"
+        ]
+    },
+    {
+        "time": "2026-11-20T13:30:00Z",
+        "Title": "Nvidia CEO scandal and hawkish Fed bets push S&P 500 to correction territory",
+        "summary": "The S&P 500 broke below critical support, falling 3.6% as the Nvidia Jensen Huang investigation deepened and hawkish Fed expectations sent the dollar higher. The November correction wiped out gains from the previous month, with consumer and technology stocks leading the decline. Analysts debated whether the selloff represented a buying opportunity or the start of a deeper correction.",
+        "importance": "high",
+        "links": [
+            "https://www.federalreserve.gov/newsevents/pressreleases.htm"
+        ]
+    },
+    {
+        "time": "2026-11-23T13:30:00Z",
+        "Title": "Jensen Huang reinstated as Nvidia CEO, Nasdaq surges 7% in AI relief rally",
+        "summary": "Nvidia reinstated Jensen Huang as CEO, and the stock soared 31% in a single session, adding nearly $1 trillion in value. The Nasdaq surged 7% as the AI trade roared back, lifting the S&P 500 4.7% in a broad relief rally. Nomura described AI as 'too big to fail,' and hedge funds were reported buying the dip in Intel, Meta, and other AI-exposed names.",
+        "importance": "critical",
+        "links": [
+            "https://nvidianews.nvidia.com/news"
+        ]
+    }
+]

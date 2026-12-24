@@ -1,6 +1,7 @@
 import { reactive } from 'vue'
 import { Engine } from '../../lib/engine'
 import { availableTickers, loadStocks, type LoadedStock } from '../../lib/dataLoader'
+import { openingEventFeed } from '../../lib/events'
 import type { SimulationOptions, StockEvent, Trade } from '../../lib/types'
 
 export type ChartRange = 'day' | 'week' | 'month' | 'max'
@@ -100,7 +101,9 @@ export async function startSimulation(tickers: string[], fromMs: number, toMs: n
         sim.stocks = stocks
         sim.engine = engine
         sim.selectedTicker = tickers[0] ?? ''
-        sim.eventFeed = [...allEvents].sort((a, b) => Date.parse(b.time) - Date.parse(a.time)).slice(0, EVENT_FEED_CAP)
+        // Only events at or before the start tick belong in the opening feed; the
+        // rest are revealed as the cursor advances so the future stays hidden.
+        sim.eventFeed = openingEventFeed(allEvents, fromMs, EVENT_FEED_CAP)
 
         engine.onTick((payload) => {
             sim.version++

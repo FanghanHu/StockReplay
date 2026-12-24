@@ -1,0 +1,128 @@
+[
+    {
+        "time": "2022-09-13T12:30:00Z",
+        "Title": "August CPI beats expectations, VOO drops 4.4% in worst day of 2022",
+        "summary": "The Vanguard S&P 500 ETF fell 4.4% after August CPI came in at 8.3% year over year, well above consensus. The hotter-than-expected inflation print shattered hopes that the peak was behind us and signalled the Fed would maintain its aggressive tightening. VOO's broad market exposure meant it fell in line with the S&P 500, though slightly less than tech-heavy indices.",
+        "importance": "critical",
+        "links": [
+            "https://www.bls.gov/schedule/news_release/cpi.htm"
+        ]
+    },
+    {
+        "time": "2022-11-10T12:30:00Z",
+        "Title": "October CPI cooler than expected, VOO surges 5.5% in best day since 2020",
+        "summary": "VOO rose 5.5% after October CPI came in at 7.7% year over year, the first cooling reading after a year of accelerating inflation. The data suggested the Fed could slow the pace of rate hikes, triggering a massive relief rally across the broad market. VOO's best single-day gain in over two years marked the beginning of a multi-month recovery.",
+        "importance": "critical",
+        "links": [
+            "https://www.bls.gov/schedule/news_release/cpi.htm"
+        ]
+    },
+    {
+        "time": "2024-11-06T14:30:00Z",
+        "Title": "Trump wins election, VOO surges 2.5% on policy expectations",
+        "summary": "The Vanguard S&P 500 ETF rose 2.5% after Donald Trump won the presidential election, with the Dow Jones surging 1,500 points. The rally reflected investor optimism about potential tax cuts and deregulation. VOO's broad market exposure captured the across-the-board gains as financial and energy stocks led the advance.",
+        "importance": "high",
+        "links": [
+            "https://www.fec.gov/"
+        ]
+    },
+    {
+        "time": "2025-01-27T14:30:00Z",
+        "Title": "DeepSeek AI shock hits S&P 500, Nvidia drops $586 billion in market value",
+        "summary": "Chinese AI startup DeepSeek released a low-cost model rivaling Silicon Valley's best, sending shockwaves through AI infrastructure stocks. Nvidia alone lost approximately $586 billion in market value, dragging the S&P 500 lower. VOO's market-cap-weighted structure meant its top holdings were disproportionately affected by the tech selloff.",
+        "importance": "high",
+        "links": [
+            "https://www.federalreserve.gov/newsevents/pressreleases.htm"
+        ]
+    },
+    {
+        "time": "2025-04-03T13:30:00Z",
+        "Title": "Sweeping US tariffs announced, VOO drops 4.8% in two-day rout",
+        "summary": "The White House announced a comprehensive tariff regime including steep reciprocal levies on major trading partners. VOO fell 4.8% on April 3 and another 5.8% on April 4, erasing all gains from the year. The shock sent volatility spiking above 50 as investors grappled with the prospect of a global trade war.",
+        "importance": "critical",
+        "links": [
+            "https://www.whitehouse.gov/briefings-statements/"
+        ]
+    },
+    {
+        "time": "2025-04-09T13:30:00Z",
+        "Title": "Trump pauses reciprocal tariffs for 90 days, VOO rallies 9.3%",
+        "summary": "The administration announced a 90-day pause on the higher reciprocal tariff rates for most trading partners, removing the worst-case escalation scenario. VOO surged 9.3%, its largest single-day gain in decades, as the entire market reversed the tariff-driven crash. ETF.com reported VOO had hit bear market territory just days earlier.",
+        "importance": "critical",
+        "links": [
+            "https://www.whitehouse.gov/briefings-statements/"
+        ]
+    },
+    {
+        "time": "2025-05-12T13:30:00Z",
+        "Title": "US-China tariff truce lifts VOO 4.1% as Geneva talks slash bilateral rates",
+        "summary": "The US and China agreed to slash bilateral tariffs for 90 days following talks in Geneva, easing the trade war that had escalated through April. VOO rose 4.1% as the de-escalation removed a major tail risk. Asian equity markets also rallied on the news, reflecting the global nature of the trade uncertainty.",
+        "importance": "high",
+        "links": [
+            "https://ustr.gov/about/policy-offices/press-office/press-releases"
+        ]
+    },
+    {
+        "time": "2025-09-17T18:00:00Z",
+        "Title": "Fed delivers first rate cut of the cycle, signals two more in 2025",
+        "summary": "The Federal Reserve cut its benchmark rate and signalled two more reductions before year-end, raising its GDP forecast. The move marked the start of the easing cycle after two years of restrictive policy. VOO was near all-time highs as investors balanced hopes for a soft landing against historical warnings about rate cuts near peak valuations.",
+        "importance": "high",
+        "links": [
+            "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250917a.htm"
+        ]
+    },
+    {
+        "time": "2026-06-03T14:00:00Z",
+        "Title": "VOO becomes the first $1 trillion ETF in history",
+        "summary": "The Vanguard S&P 500 ETF crossed $1 trillion in assets under management, becoming the first ETF ever to reach that milestone. The achievement underscored the massive shift of passive investing into broad market index funds and VOO's dominant position in the US equity market. The milestone came amid broader market strength driven by AI-related earnings and economic resilience.",
+        "importance": "high",
+        "links": [
+            "https://etf.com"
+        ]
+    },
+    {
+        "time": "2026-06-05T13:30:00Z",
+        "Title": "AI bubble fears trigger broad selloff, VOO drops as chip stocks reverse",
+        "summary": "VOO fell as Citi's bear-market indicator hit its highest level since the global financial crisis. Chip stocks reversed a months-long rally, and Michael Burry's comparison of AI valuations to the dot-com bubble gained traction. The selloff hit growth and technology hardest, with VOO's tech-heavy composition amplifying the decline relative to value-oriented indices.",
+        "importance": "high",
+        "links": [
+            "https://www.citigroup.com/global/insights"
+        ]
+    },
+    {
+        "time": "2026-09-16T18:00:00Z",
+        "Title": "Fed hikes rates for first time since 2023, VOO reverses gains on yield spike",
+        "summary": "The Federal Reserve raised its benchmark rate by 25 basis points, its first hike since July 2023, as the 10-year Treasury yield hit 5%. VOO initially reversed gains after the decision but recovered as yields slipped below 5% the following session. Fed Chair Warsh described the move as 'doing what's needed,' signalling a hawkish stance.",
+        "importance": "critical",
+        "links": [
+            "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm"
+        ]
+    },
+    {
+        "time": "2026-11-05T13:30:00Z",
+        "Title": "AI selloff and midterm jitters drive 4.4% VOO drop, chip stocks plunge",
+        "summary": "VOO fell 4.4% in a broad selloff driven by AI valuation concerns and post-midterm uncertainty. Chip stocks led the decline, the VIX surged, and retail investors fled single stocks at the fastest pace since the pandemic crash. The session came just one day after Trump celebrated market gains, highlighting returning volatility.",
+        "importance": "high",
+        "links": [
+            "https://www.federalreserve.gov/newsevents/pressreleases.htm"
+        ]
+    },
+    {
+        "time": "2026-11-20T13:30:00Z",
+        "Title": "Nvidia CEO scandal and hawkish Fed bets push VOO to correction territory",
+        "summary": "VOO broke below critical support, falling 3.4% as the Nvidia Jensen Huang investigation deepened and hawkish Fed expectations sent the dollar higher. The November correction wiped out gains from the previous month, with consumer and technology stocks leading the decline. Analysts debated whether this represented a buying opportunity or deeper correction.",
+        "importance": "high",
+        "links": [
+            "https://www.federalreserve.gov/newsevents/pressreleases.htm"
+        ]
+    },
+    {
+        "time": "2026-11-23T13:30:00Z",
+        "Title": "Jensen Huang reinstated as Nvidia CEO, VOO surges 4.5% in AI relief rally",
+        "summary": "Nvidia reinstated Jensen Huang as CEO, and the stock soared 31%, adding nearly $1 trillion in value. VOO surged 4.5% as the AI trade roared back, with the S&P 500 rallying broadly. The session marked a sharp reversal of the November correction, though VOO had already seen $140 billion in inflows for 2026.",
+        "importance": "critical",
+        "links": [
+            "https://nvidianews.nvidia.com/news"
+        ]
+    }
+]

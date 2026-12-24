@@ -1,0 +1,86 @@
+[
+    {
+        "time": "2025-03-10T14:30:00Z",
+        "Title": "IREN Plans 2GW Data Center Hub in Sweetwater, Texas",
+        "summary": "Iris Energy announced plans to expand in Sweetwater, Texas with a data center hub of up to 2GW, cementing its pivot from bitcoin mining to AI-grade infrastructure on the back of the Childress campus build-out for Microsoft. The announcement landed during a rough week for the stock, and shares still fell roughly 16% over 10-14 March as the market questioned the financing behind the ambition. The scale of the plan, however, marked IREN's arrival as a serious hyperscaler-grade player.",
+        "importance": "high",
+        "links": ["https://www.iren.com/resources/news"]
+    },
+    {
+        "time": "2025-09-09T13:30:00Z",
+        "Title": "IREN Hits All-Time High as Microsoft-Nebius Deal Lifts Miners' AI Pivot",
+        "summary": "IREN hit an all-time high near $30 on 9-10 September as bitcoin miners surged on reports of a $17.4 billion AI chip deal between Microsoft and Nebius, which investors read as validation of the miner-to-AI-datacentre transition. IREN had already climbed roughly 17% over the prior session and extended gains, riding the strongest stretch of its re-rating story. The peak underscored how tightly the stock had become coupled to AI-infrastructure sentiment rather than bitcoin prices.",
+        "importance": "high",
+        "links": ["https://www.iren.com/resources/news"]
+    },
+    {
+        "time": "2025-11-03T14:30:00Z",
+        "Title": "Microsoft Signs $9.7 Billion AI Cloud Deal with IREN",
+        "summary": "Microsoft signed a $9.7 billion cloud deal with IREN to host AI workloads in Texas, one of the largest AI infrastructure commitments of 2025, and the stock surged in early November as Reuters and Bloomberg broke the story. The agreement was widely read as proof that bitcoin miners' pivot to AI datacentres was paying off, with one analyst raising his target by 65%. Shares jumped again on 4 November when IREN confirmed the multi-billion dollar GPU component of the deal.",
+        "importance": "critical",
+        "links": ["https://www.iren.com/resources/news"]
+    },
+    {
+        "time": "2025-12-01T14:30:00Z",
+        "Title": "$3.6 Billion Fundraising: Convertible Notes and Registered Direct Offering",
+        "summary": "IREN announced a $2 billion offering of convertible senior notes due 2032 and 2033, alongside a $1.6 billion registered direct offering, with proceeds earmarked to fund the repurchase of existing converts and the Microsoft-scale build-out. Shares fell about 16% over 2-3 December on the dilution before rebounding on 4 December once investors accepted the financing as growth capital. The move tapped debt and equity markets aggressively amid the data-centre funding frenzy.",
+        "importance": "high",
+        "links": ["https://www.iren.com/resources/news"]
+    },
+    {
+        "time": "2026-02-05T13:30:00Z",
+        "Title": "Q2 FY26 Earnings Miss Sends IREN Down 15%",
+        "summary": "IREN reported Q2 FY26 results with a revenue drop, and the stock fell about 15.4% over 4-5 February even as it announced a major GPU financing win tied to an Oklahoma campus deepening its AI cloud transition. Bitcoin-adjacent equities were also pressured as BTC prices wobbled amid a US tech sector stumble. The miss sharpened debate about IREN's execution risk: the Microsoft-funded AI pivot was promising but not yet showing smooth quarterly numbers.",
+        "importance": "high",
+        "links": ["https://www.iren.com/resources/news"]
+    },
+    {
+        "time": "2026-05-20T13:30:00Z",
+        "Title": "IREN Rallies 11.5% on Nvidia GPU Price Surge and AI Cloud Momentum",
+        "summary": "IREN jumped about 10% on 20-21 May as an Nvidia GPU price surge sparked a rally across AI cloud names including Nebius and CoreWeave, with IREN's five-year Nvidia contract and rising AI cloud revenues keeping the bull case alive despite softening bitcoin mining. The company had also moved to buy Awaken, keeping its rebranded identity in focus. Commentary framed the deal as one that could change the stock's trajectory, though short sellers kept betting against the group.",
+        "importance": "high",
+        "links": ["https://www.iren.com/resources/news"]
+    },
+    {
+        "time": "2026-07-20T13:30:00Z",
+        "Title": "IREN Soars 19.6% on $2.8 Billion in New AI Cloud Deals",
+        "summary": "IREN inked $2.8 billion in new AI cloud deals with hyperscalers including Microsoft and NVIDIA, lifting its annual revenue target past $4 billion and sending the stock surging 19.6% on 20 July as Barron's reported neocloud cheer returning alongside Hut 8 and Applied Digital. The wins came after the stock had lost 43% in a month, and retail chatter centred on a huge revaluation. It was the strongest single-session move of 2026 and the clearest signal that the AI backlog thesis still commanded investor money.",
+        "importance": "critical",
+        "links": ["https://www.iren.com/resources/news"]
+    },
+    {
+        "time": "2026-10-14T14:30:00Z",
+        "Title": "Gartner Warns Most Neoclouds Won't Survive; IREN Slide Extends",
+        "summary": "A Gartner report warning that most neocloud operators would not survive independently knocked AI cloud stocks, with IREN, CoreWeave and Nebius extending a slide of roughly 11% over 14-16 October. Most neocloud names were rated Hold or worse on the news. IREN partially offset the damage with a reported multiyear deal with Anthropic and a proposed 900 MW AI data centre campus at Redbank in Australia, but the sector's financing-jitters tone dominated the stretch.",
+        "importance": "high",
+        "links": ["https://www.iren.com/resources/news"]
+    },
+    {
+        "time": "2026-11-05T14:30:00Z",
+        "Title": "Q1 FY27: Microsoft Changes Delay $9.7 Billion Project; IREN Plans $15 Billion Push",
+        "summary": "IREN reported Q1 FY27 results with AI cloud sales soaring but a wider-than-expected loss, and disclosed that changes at Microsoft had delayed its $9.7 billion AI data centre project in Texas; the company also announced a $15 billion spending push. CNBC noted $4 billion of annualized revenue being delayed at customer request. Shares initially fell on the news, then recovered in the following session as MarketWatch reported buyers stepping in after a brutal selloff.",
+        "importance": "critical",
+        "links": ["https://www.iren.com/resources/news"]
+    },
+    {
+        "time": "2026-11-20T13:30:00Z",
+        "Title": "AI Bubble Fears Drop IREN 16% as Neocloud Selloff Widens",
+        "summary": "IREN dropped about 16% on 20 November amid a broad technology selloff and rising AI bubble fears, with CoreWeave, Nebius and other neoclouds sold off as the Anthropic IPO rally faded. The stock was down roughly 62% year to date even as its backlog hit $20 billion, and Bernstein told clients to buy the weakness. Oversold conditions persisted into the following week.",
+        "importance": "critical",
+        "links": ["https://www.iren.com/resources/news"]
+    },
+    {
+        "time": "2026-11-30T14:30:00Z",
+        "Title": "IREN Bounces 9.4% as Oversold AI Infrastructure Names Rebound",
+        "summary": "IREN rose about 9.4% on 30 November as oversold AI infrastructure names bounced after the worst of the neocloud selloff, with the stock having earlier soared 27% in a week into early December on renewed buying. Bernstein's buy call and the $20 billion backlog gave dip-buyers a narrative to hang their enthusiasm on. The rebound remained fragile against a backdrop of sector-wide caution.",
+        "importance": "medium",
+        "links": ["https://www.iren.com/resources/news"]
+    },
+    {
+        "time": "2026-12-04T13:30:00Z",
+        "Title": "IREN Plunges 10% as OpenAI Revenue Report Sinks AI Cloud Stocks",
+        "summary": "IREN plunged about 10% on 4 December as an OpenAI revenue report hit AI cloud stocks, dragging CoreWeave and Nebius lower in the same session, while Barron's flagged IREN's untapped AI potential coming with a $6 billion financing test. Citi maintained a Buy rating arguing the company's $4 billion ARR target remained within reach after AI cloud revenue hit $200 million. The cluster lost roughly 10% through 7 December, testing the patience of the AI-infrastructure trade's newest converts.",
+        "importance": "high",
+        "links": ["https://www.iren.com/resources/news"]
+    }
+]

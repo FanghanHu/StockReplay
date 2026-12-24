@@ -1,0 +1,20 @@
+[
+    {
+        "time": "2022-09-28T14:30:00Z",
+        "Title": "UltraShort Treasury fund falls 4.1% as a stronger-than-expected jobs report lifts bond prices",
+        "summary": "August US payrolls came in far stronger than expected, easing recession fears and pushing longer Treasury yields lower as investors unwound the stagflation positioning of the summer. Bond prices rose, and the ProShares UltraShort 7-10 Year Treasury fund, which moves opposite to intermediate Treasuries, fell 4.1% to $19.35. The two-year yield had already begun falling from its mid-September peak, and the payrolls report extended that reversal.",
+        "importance": "medium",
+        "links": [
+            "https://www.bloomberg.com/quote/PST:US"
+        ]
+    },
+    {
+        "time": "2022-11-10T14:30:00Z",
+        "Title": "UltraShort Treasury fund drops 4.2% as the cool October CPI print craters yields",
+        "summary": "October US consumer inflation slowed more than expected, the first clear disinflation signal of the tightening cycle, and Treasury prices rallied hard as markets began pricing an earlier end to Federal Reserve rate hikes. The inverse fund fell 4.2% to $19.54 on nearly five times its normal volume, its worst session since the September episode. The ten-year yield fell roughly 25 basis points over two sessions, the sharpest repricing of the rate path since the cycle began.",
+        "importance": "high",
+        "links": [
+            "https://www.bloomberg.com/quote/PST:US"
+        ]
+    }
+]

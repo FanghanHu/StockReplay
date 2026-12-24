@@ -1,0 +1,132 @@
+[
+    {
+        "time": "2022-09-07T14:30:00Z",
+        "Title": "CHIPS Act passes the Senate, a boost for U.S. chipmaking",
+        "summary": "The Senate passed the CHIPS and Science Act, committing roughly $52 billion in subsidies and incentives to revitalize domestic semiconductor manufacturing and research. The legislation was a long-sought structural tailwind for the semiconductor sector and for semiconductor exchange-traded funds such as the VanEck Semiconductor ETF. It framed a multi-year policy push to onshore advanced chip production. The measure later became law in August 2022.",
+        "importance": "high",
+        "links": [
+            "https://www.commerce.gov/",
+            "https://www.vaneck.com/us/en/investments/semiconductor-etf-smh/"
+        ]
+    },
+    {
+        "time": "2022-10-07T14:30:00Z",
+        "Title": "U.S. imposes sweeping export controls aimed at China's chip industry",
+        "summary": "The Biden administration announced sweeping new export restrictions designed to cut off China's access to advanced semiconductor manufacturing equipment and high-end chips, invoking the foreign-direct-product rule to reach foreign-made tools. Semiconductor stocks sold off sharply as companies with heavy China exposure, including applied-materials and equipment names, took the biggest hits. The rules marked a structural escalation in U.S.-China technology tensions that would weigh on the sector for years.",
+        "importance": "critical",
+        "links": [
+            "https://www.bis.gov/",
+            "https://www.vaneck.com/us/en/investments/semiconductor-etf-smh/"
+        ]
+    },
+    {
+        "time": "2023-05-24T20:15:00Z",
+        "Title": "Nvidia's blowout results spark a nearly $300 billion AI rally in chip stocks",
+        "summary": "Nvidia's blockbuster earnings and bullish AI outlook sent its shares surging about 24% and lifted the entire semiconductor complex, with Reuters counting nearly $300 billion added in AI-stock value over the session. Peer chipmakers rallied alongside as investors chased the artificial-intelligence theme. The move re-accelerated the AI-driven run that had begun earlier in the year and pushed the sector toward record levels.",
+        "importance": "high",
+        "links": [
+            "https://www.reuters.com/technology/",
+            "https://www.vaneck.com/us/en/investments/semiconductor-etf-smh/"
+        ]
+    },
+    {
+        "time": "2024-02-22T13:30:00Z",
+        "Title": "Nvidia's record results fuel an AI frenzy that lifts the S&P and Dow to records",
+        "summary": "Nvidia's fourth-quarter results and outlook triggered a broad artificial-intelligence rally, adding a record amount of market value in a single session and pushing the S&P 500 and Dow to fresh closing highs. Semiconductor stocks rose sharply as the AI trade intensified. The event underscored how concentrated the market's leadership had become in the chipmakers powering AI compute.",
+        "importance": "high",
+        "links": [
+            "https://www.reuters.com/technology/",
+            "https://www.vaneck.com/us/en/investments/semiconductor-etf-smh/"
+        ]
+    },
+    {
+        "time": "2024-07-17T13:30:00Z",
+        "Title": "Chip stocks drop about 7% on geopolitics and a report of tighter China curbs",
+        "summary": "Global chip stocks from Nvidia to ASML and TSMC fell sharply, with Nvidia alone losing about $206 billion in value, as geopolitical tensions and reports that the U.S. planned to tighten export curbs on China spooked investors. The decline was one of the sector's worst single days of the summer and marked a sharp reversal for the AI trade. Sentiment steadied the next day after TSMC said AI chip demand remained strong.",
+        "importance": "high",
+        "links": [
+            "https://www.reuters.com/technology/",
+            "https://www.vaneck.com/us/en/investments/semiconductor-etf-smh/"
+        ]
+    },
+    {
+        "time": "2024-08-02T13:30:00Z",
+        "Title": "Intel's crash sparks a broad chip selloff",
+        "summary": "Intel posted its worst day on Wall Street in about 50 years after a downgrade and weak outlook, dragging the semiconductor complex lower and cementing a global risk-off session. The Intel collapse was the emblem of a wider chip selloff that spread across the sector. Investors read it as a sign of stress in legacy chipmaking even as AI-driven demand was surging elsewhere.",
+        "importance": "high",
+        "links": [
+            "https://www.cnbc.com/technology/",
+            "https://www.vaneck.com/us/en/investments/semiconductor-etf-smh/"
+        ]
+    },
+    {
+        "time": "2024-08-05T13:30:00Z",
+        "Title": "Global selloff hits AI and chip names hardest",
+        "summary": "A sharp global equity sell-off, triggered by a yen-carry unwind and recession fears, hammered high-multiple technology and semiconductor stocks, with Nvidia and other AI leaders among the biggest decliners. The session was one of the most violent single-day drops for the sector in years. Losses were later partly recovered as sentiment stabilized.",
+        "importance": "high",
+        "links": [
+            "https://www.cnbc.com/technology/",
+            "https://www.vaneck.com/us/en/investments/semiconductor-etf-smh/"
+        ]
+    },
+    {
+        "time": "2025-01-27T13:30:00Z",
+        "Title": "DeepSeek sparks an AI-stock rout; Nvidia posts a record market-cap loss",
+        "summary": "China's cheap DeepSeek AI model raised doubts about the enormous capital spending on advanced chips, triggering a global tech sell-off in which Nvidia fell nearly 17% and recorded the largest single-day market-cap loss in history. Semiconductor and AI-related names were hit across the board. The episode briefly upended the AI trade that had driven the sector higher for months.",
+        "importance": "critical",
+        "links": [
+            "https://www.reuters.com/technology/",
+            "https://www.vaneck.com/us/en/investments/semiconductor-etf-smh/"
+        ]
+    },
+    {
+        "time": "2025-04-03T13:30:00Z",
+        "Title": "Sweeping 'reciprocal' tariffs send chip stocks plunging",
+        "summary": "President Trump announced sweeping reciprocal tariffs, and semiconductor stocks including Nvidia and TSMC plunged amid fears of trade retaliation and supply-chain disruption. The announcement was among the catalysts for a sharp, broad market crash. Chipmakers with global supply chains and China exposure were especially vulnerable to the escalation.",
+        "importance": "critical",
+        "links": [
+            "https://www.reuters.com/",
+            "https://www.vaneck.com/us/en/investments/semiconductor-etf-smh/"
+        ]
+    },
+    {
+        "time": "2025-04-09T13:30:00Z",
+        "Title": "Chip stocks rebound about 16% as tariffs are paused",
+        "summary": "Semiconductor shares surged roughly 16% after a pause on the harshest tariffs, sparking a powerful relief rally that recovered much of the prior crash. The rebound was one of the sharpest single-day gains for the sector in years. It reflected how quickly sentiment could flip once the immediate trade shock was blunted.",
+        "importance": "high",
+        "links": [
+            "https://www.reuters.com/",
+            "https://www.vaneck.com/us/en/investments/semiconductor-etf-smh/"
+        ]
+    },
+    {
+        "time": "2025-05-07T13:30:00Z",
+        "Title": "Signals of looser U.S. chip export controls lift hopes for the sector",
+        "summary": "Reports that the Trump administration planned to rescind Biden-era AI chip export restrictions raised hopes that China sales could be preserved, while AMD's chief executive called China a large opportunity and warned against overly strict controls. Nvidia's chief executive cautioned that losing China would be a tremendous loss. The policy shift was seen as a potential relief valve for chipmakers' China exposure.",
+        "importance": "medium",
+        "links": [
+            "https://www.bis.gov/",
+            "https://www.vaneck.com/us/en/investments/semiconductor-etf-smh/"
+        ]
+    },
+    {
+        "time": "2026-11-05T13:30:00Z",
+        "Title": "AI meltdown: chip stocks suffer their worst sell-off since 2020",
+        "summary": "A brutal sell-off in artificial-intelligence stocks sent the S&P 500 down about 4.4%, with Nvidia and Qualcomm falling more than 9% and the Nasdaq suffering its worst day since April. Semiconductor names were at the center of the rout, which commentators called the sector's worst since 2020. Growing doubts about the sustainability of AI infrastructure spending drove the de-rating.",
+        "importance": "critical",
+        "links": [
+            "https://apnews.com/technology",
+            "https://www.vaneck.com/us/en/investments/semiconductor-etf-smh/"
+        ]
+    },
+    {
+        "time": "2026-11-06T13:30:00Z",
+        "Title": "Chip stocks rebound from the historic AI rout",
+        "summary": "Semiconductor shares rebounded as the AI selloff paused, with Micron, Nvidia, and AMD leading the recovery and AMD jumping about 8%. Better payrolls data and dip-buying helped stabilize sentiment after the violent two-day decline. Commentary remained divided on whether the correction was over, but the rebound halted the worst stretch of the year for the sector.",
+        "importance": "high",
+        "links": [
+            "https://www.marketwatch.com/",
+            "https://www.vaneck.com/us/en/investments/semiconductor-etf-smh/"
+        ]
+    }
+]

@@ -1,0 +1,110 @@
+[
+    {
+        "time": "2012-05-21T13:30:00Z",
+        "Title": "Facebook's first post-IPO results and weak guidance sink the stock",
+        "summary": "Facebook reported its first results as a public company after a $16bn Nasdaq listing that was widely criticised for its execution. Advertising revenue growth slowed, and the company attributed part of the weakness to a shift away from its own exchange-landing pages. The stock fell about 11% and kept dropping the next session, extending the post-IPO slide that had begun with a broken first day of trading.",
+        "importance": "critical",
+        "links": [
+            "https://investor.fb.com/investor-news/2012/default.aspx"
+        ]
+    },
+    {
+        "time": "2013-07-25T13:30:00Z",
+        "Title": "Facebook posts its first GAAP profit and jumps 30%",
+        "summary": "Facebook's second quarter swung to GAAP operating income of $562m and net income of $333m from a year-earlier loss, helped by revenue up 53% to $1.81bn and a 35% drop in GAAP costs as IPO share-based compensation rolled off. Mobile advertising reached roughly 41% of ad revenue, answering the question that had capped the stock since the listing. Shares rose about 30%, the largest one-day gain since the IPO.",
+        "importance": "critical",
+        "links": [
+            "https://investor.fb.com/releasedetail.cfm?ReleaseID=780093"
+        ]
+    },
+    {
+        "time": "2016-01-28T20:15:00Z",
+        "Title": "Facebook rebounds 16% despite a revenue miss and heavy spending",
+        "summary": "Fourth-quarter revenue of $5.84bn beat, but costs jumped and management guided to continued heavy investment, which had already driven a steep run of losses. The report itself was mixed, yet shares rose about 16% as investors read the spending as a land-grab for mobile and video rather than a margin problem. The session reversed the worst stretch of the year and marked a turn in sentiment for the stock.",
+        "importance": "high",
+        "links": [
+            "https://investor.fb.com/investor-news/press-release-details/2016/Facebook-Reports-Fourth-Quarter-and-Full-Year-2015-Results/default.aspx"
+        ]
+    },
+    {
+        "time": "2018-07-26T20:15:00Z",
+        "Title": "Cambridge Analytica and weak guidance wipe out 19% of Facebook's value",
+        "summary": "Facebook reported second-quarter revenue up 42% to $13.2bn, but disclosed that it had spent more than $1m investigating the Cambridge Analytica data scandal and guided for slower third-quarter revenue growth. The two together triggered the worst single-day decline in the company's history as a public company. Shares fell about 19%, erasing roughly $120bn of market value and beginning a multi-month regulatory and political reckoning.",
+        "importance": "critical",
+        "links": [
+            "https://investor.fb.com/investor-news/press-release-details/2018/Facebook-Reports-Second-Quarter-2018-Results/default.aspx"
+        ]
+    },
+    {
+        "time": "2019-01-31T20:15:00Z",
+        "Title": "Facebook rises 11% as Q4 revenue beats and spending guidance calms investors",
+        "summary": "Fourth-quarter revenue of $16.9bn grew 30% and daily active users reached 1.52bn, while Zuckerberg framed the year as a reset focused on safety and privacy rather than growth at almost any cost. The combination of a beat and a softer cost outlook lifted shares about 11%, the biggest one-day gain in more than a year, and capped a sharp recovery from the December drawdown.",
+        "importance": "high",
+        "links": [
+            "https://investor.fb.com/investor-news/press-release-details/2019/Facebook-Reports-Fourth-Quarter-and-Full-Year-2018-Results/default.aspx"
+        ]
+    },
+    {
+        "time": "2019-11-04T13:30:00Z",
+        "Title": "Facebook announces the Meta rebrand and holds steady",
+        "summary": "Facebook announced a new parent-company brand to distinguish the corporation from its flagship app, with Facebook, Instagram, WhatsApp, Oculus, Workplace, Portal and Calibra sitting under one roof. The rebrand was a governance and identity exercise rather than a financial one, and shares were little changed around the announcement. It set up the October 2021 renaming to Meta Platforms.",
+        "importance": "medium",
+        "links": [
+            "https://about.fb.com/news/2019/11/introducing-our-new-company-brand/"
+        ]
+    },
+    {
+        "time": "2020-03-16T13:30:00Z",
+        "Title": "Pandemic crash takes Facebook down 14% in the worst session of the drawdown",
+        "summary": "Facebook fell about 14% as the coronavirus shock swept through equities and the Federal Reserve cut rates to near zero in an emergency action. Advertising-dependent stocks were the most exposed, because discretionary ad spend is the first thing cut in a downturn. The session extended a decline that had taken roughly a third off the stock since late February and marked the trough of the pandemic selloff.",
+        "importance": "critical",
+        "links": [
+            "https://investor.atmeta.com/"
+        ]
+    },
+    {
+        "time": "2026-04-30T20:15:00Z",
+        "Title": "Meta plunges on AI spending concerns and vague capital guidance",
+        "summary": "Meta's results were undermined by a capital-spending outlook investors read as open-ended, with Zuckerberg blaming layoffs on infrastructure costs and declining to rule out further cuts. Commentary contrasted Meta with Alphabet and Amazon, which appeared to be converting AI investment into results more convincingly. Shares fell about 9%, the sharpest single-day decline of the year for the stock and the first clear sign of fatigue with unquantified AI capex.",
+        "importance": "critical",
+        "links": [
+            "https://investor.atmeta.com/"
+        ]
+    },
+    {
+        "time": "2026-07-30T20:15:00Z",
+        "Title": "Meta falls as AI spending and legal costs squeeze Q2 profit",
+        "summary": "Meta's second-quarter profit declined on legal expenses and severance charges while AI capital spending accelerated, and Zuckerberg had to defend the investment case to sceptical investors on the earnings call. The session was a stark divergence with Microsoft, whose results the same day produced the largest one-day market-cap gain for any US company. Meta shares dropped about 8% and continued lower for a record streak of losing sessions.",
+        "importance": "high",
+        "links": [
+            "https://investor.atmeta.com/"
+        ]
+    },
+    {
+        "time": "2026-09-21T13:30:00Z",
+        "Title": "Meta's Muse AI agent leads a Magnificent Seven rally",
+        "summary": "Meta's consumer AI agent Muse attracted analyst attention as a potential new revenue engine, and the stock rallied enough to lead the Magnificent Seven higher. The launch also disrupted businesses perceived as dependent on consumer inertia, with financial and e-commerce shares falling on competitive concerns while Asian semiconductor suppliers gained. The session marked a turn in sentiment for megacap AI names.",
+        "importance": "high",
+        "links": [
+            "https://investor.atmeta.com/"
+        ]
+    },
+    {
+        "time": "2026-10-22T13:30:00Z",
+        "Title": "Meta slides as AI spending alarms investors and credit protection hits records",
+        "summary": "Meta's commentary on the scale of its AI investment revived concerns across the sector, and the cost of insuring its debt against default reached a record high. Shares fell about 7%, and credit-market stress spread to the wider index with Treasuries bid as a hedge. Separately, publishers and advertisers asked EU and UK regulators to suspend a new commercial programme, adding regulatory noise.",
+        "importance": "critical",
+        "links": [
+            "https://investor.atmeta.com/"
+        ]
+    },
+    {
+        "time": "2026-11-23T14:30:00Z",
+        "Title": "Meta rallies with the broader market after a prolonged AI-driven drawdown",
+        "summary": "Meta rose about 7% as the market bounced after a long decline driven by AI funding concerns, having been among the worst performers of the autumn. The rebound came alongside renewed optimism about its consumer AI products rather than any change in capital spending plans.",
+        "importance": "medium",
+        "links": [
+            "https://investor.atmeta.com/"
+        ]
+    }
+]

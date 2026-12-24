@@ -1,0 +1,41 @@
+[
+    {
+        "time": "2022-11-10T13:30:00Z",
+        "Title": "Cooler October CPI triggers the best growth-stock day of 2022",
+        "summary": "October inflation slowed more than expected and equities posted their best session since 2020, with CNBC reporting that stocks rallied at the open after the print and growth names soared. The fund's Republican-friendly holdings rose with the broader market, and the shares gained close to 5% in the session. Because the fund tracks a rules-based index of companies whose political-activity profiles align with Republican positions rather than a broad market gauge, its moves lag and damp index-level shocks. The relief rally faded within days as officials warned disinflation would be slow.",
+        "importance": "medium",
+        "links": [
+            "https://www.nyse.com/quote/XASE:MAGA",
+            "https://www.bls.gov/schedule/news_release/cpi.htm"
+        ]
+    },
+    {
+        "time": "2024-11-06T14:30:00Z",
+        "Title": "Trump wins the election and a Republican sweep sends politically aligned stocks soaring",
+        "summary": "Donald Trump's presidential win, combined with Republican control of Congress, produced the largest one-day equity gain in two years and a broad rotation into deregulation-sensitive and domestically oriented stocks. Coverage of the 'Trump trade' focused on exactly the policy-sensitive cohorts the fund holds, and analysts framed the result as supportive for the group. The fund rallied with the market on expectations of lighter enforcement and continued support for US industry. This is the clearest market-level episode the fund's mandate maps onto: its holdings are selected for political alignment, so an election that resolves in favour of that alignment is the event the fund exists to express.",
+        "importance": "high",
+        "links": [
+            "https://www.nyse.com/quote/XASE:MAGA"
+        ]
+    },
+    {
+        "time": "2025-04-03T13:30:00Z",
+        "Title": "Sweeping reciprocal tariffs trigger the worst US session since the pandemic",
+        "summary": "The White House announced a comprehensive tariff regime including steep reciprocal levies on major trading partners, and US equities suffered their worst day since the pandemic crash. The fund fell roughly 4.7% in the session and continued lower over the following days as the tariff shock spread. Its holdings are large-cap US companies selected for political alignment rather than any single sector, so the decline tracked the broad market rather than a fund-specific shock. Tariff exposure became the dominant market driver through the spring.",
+        "importance": "high",
+        "links": [
+            "https://www.nyse.com/quote/XASE:MAGA",
+            "https://www.whitehouse.gov/briefings-statements/"
+        ]
+    },
+    {
+        "time": "2025-04-09T13:30:00Z",
+        "Title": "90-day tariff pause produces a historic rebound in US stocks",
+        "summary": "The administration paused the higher reciprocal tariff rates for most trading partners for 90 days, and US stocks shot to historic one-day gains, with the S&P 500 up about 9.3% and Reuters describing an incredible rally. The fund gained roughly 7.5% in the session as the tariff-driven crash partially reversed. The rebound was market-wide rather than fund-specific, but it erased a large share of the previous week's losses. Prices slipped back over the following sessions as the euphoria over the pause faded.",
+        "importance": "high",
+        "links": [
+            "https://www.nyse.com/quote/XASE:MAGA",
+            "https://www.whitehouse.gov/briefings-statements/"
+        ]
+    }
+]
