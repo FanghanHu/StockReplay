@@ -38,6 +38,7 @@
     import EventFeed from './EventFeed.vue'
     import TradePanel from './TradePanel.vue'
     import { JustHoldTrader, RandomTrader } from '../../lib/trader'
+    import { lastBarIndexAt } from '../../lib/market'
     import { formatMoney } from '../../lib/format'
 
     defineEmits<{ (e: 'restart'): void }>()
@@ -56,9 +57,18 @@
     const chartRange = ref<ChartRange>('month')
 
     const selected = computed(() => selectedStock())
+    /**
+     * The engine's tick index refers to the shared merged timeline, but the
+     * chart indexes the selected stock's own bars. Map the current tick time
+     * onto the stock's bar index (last bar at or before the tick) so the chart
+     * cursor lines up even when stocks have different bar counts per day.
+     */
     const cursor = computed(() => {
         void sim.version
-        return sim.engine?.tickIndex ?? -1
+        const engine = sim.engine
+        const s = selected.value
+        if (!engine || !s || s.times.length === 0) return -1
+        return lastBarIndexAt(s, engine.currentTime)
     })
 
     const RANGE_MS: Record<ChartRange, number> = {

@@ -83,6 +83,29 @@ export function cursorAt(timeline: MarketTimeline, time: number): number {
     return Math.min(at, timeline.times.length - 1)
 }
 
+/**
+ * Index of the last bar of `stock` at or before a wall-clock time, or -1 when
+ * the stock has no bar yet. Stock files can have different bar counts per day
+ * (sparse vs dense hourly pulls), so per-stock lookups must go through time,
+ * never through a merged-timeline index.
+ */
+export function lastBarIndexAt(stock: { times: ArrayLike<number> }, time: number): number {
+    const times = stock.times
+    let lo = 0
+    let hi = times.length - 1
+    let idx = -1
+    while (lo <= hi) {
+        const mid = (lo + hi) >> 1
+        if (times[mid] <= time) {
+            idx = mid
+            lo = mid + 1
+        } else {
+            hi = mid - 1
+        }
+    }
+    return idx
+}
+
 /** Close price of `ticker` at a shared timeline tick, or null when the stock has no bar there. */
 export function priceAt(timeline: MarketTimeline, ticker: string, tick: number): number | null {
     const idx = timeline.stocks.get(ticker)

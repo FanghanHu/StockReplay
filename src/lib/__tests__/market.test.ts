@@ -1,6 +1,7 @@
 import {
     buildTimeline,
     cursorAt,
+    lastBarIndexAt,
     lastPriceAt,
     lowerBound,
     mergeSortedTimes,
@@ -119,5 +120,31 @@ describe('mergeSortedTimes', () => {
         const merged = mergeSortedTimes(base, overlay, (r) => r.time, (r) => r)
         expect(merged.map((r) => r.time)).toEqual(['a', 'b', 'c'])
         expect(merged[1].v).toBe(22)
+    })
+})
+describe('lastBarIndexAt', () => {
+    it('returns the index of the last bar at or before the time', () => {
+        const s = series('A', [t(1), t(3), t(5)], [1, 2, 3])
+        expect(lastBarIndexAt(s, t(1))).toBe(0)
+        expect(lastBarIndexAt(s, t(2))).toBe(0)
+        expect(lastBarIndexAt(s, t(4))).toBe(1)
+        expect(lastBarIndexAt(s, t(5))).toBe(2)
+        expect(lastBarIndexAt(s, t(9))).toBe(2)
+    })
+
+    it('returns -1 before the first bar', () => {
+        const s = series('A', [t(3), t(5)], [1, 2])
+        expect(lastBarIndexAt(s, t(2))).toBe(-1)
+        expect(lastBarIndexAt(s, t(0))).toBe(-1)
+    })
+
+    it('handles sparse vs dense bar counts (merged-timeline mismatch case)', () => {
+        // Sparse stock has bars only at 04:00/13:30; dense stock every hour.
+        // A merged tick at 18:30 must resolve to the sparse stock's 13:30 bar,
+        // not to the same raw index in the dense stock.
+        const sparse = series('S', [t(4), t(13.5), t(20)], [10, 11, 12])
+        const dense = series('D', [t(4), t(13.5), t(14), t(15), t(18.5), t(20)], [1, 2, 3, 4, 5, 6])
+        expect(lastBarIndexAt(sparse, t(18.5))).toBe(1)
+        expect(lastBarIndexAt(dense, t(18.5))).toBe(4)
     })
 })

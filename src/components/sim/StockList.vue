@@ -25,6 +25,8 @@
 <script setup lang="ts">
     import { computed } from 'vue'
     import { sim } from './store'
+    import { lastBarIndexAt } from '../../lib/market'
+    import type { LoadedStock } from '../../lib/dataLoader'
     import Sparkline from './Sparkline.vue'
 
     defineEmits<{ (e: 'select', ticker: string): void }>()
@@ -47,7 +49,10 @@
         const tradedTickers = new Set(engine.trades.map((t) => t.ticker))
 
         const built = sim.stocks.map((stock) => {
-            const cursor = engine.tickIndex
+            // engine.tickIndex indexes the merged timeline, not this stock's
+            // bars; map the tick time onto the stock's own bar index so sparse
+            // stocks (fewer bars per day) show the right price.
+            const cursor = sim.engine ? lastBarIndexAt(stock, sim.engine.currentTime) : -1
             const price = cursor >= 0 ? stock.close[cursor] : null
             const prevClose = cursor > 0 ? stock.close[cursor - 1] : price
             const changePct = price !== null && prevClose ? ((price - prevClose) / prevClose) * 100 : 0
