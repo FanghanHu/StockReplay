@@ -42,5 +42,4 @@ single cent and the percentage reflects rounding rather than news; those dates a
 skipped rather than written up.
 
 Only events that affected the market are recorded; minor product updates, executive
-changes and routine analyst notes are skipped. `TP` has no events because the
-ticker trades around 50,000 shares a day and no market-moving coverage exists.
+changes and routine analyst notes are skipped.

@@ -16,5 +16,23 @@
         "links": [
             "https://www.bloomberg.com/quote/PST:US"
         ]
+    },
+    {
+        "time": "2023-03-10T14:30:00Z",
+        "Title": "UltraShort Treasury fund drops 3.7% as SVB collapse triggers flight to safety",
+        "summary": "Silicon Valley Bank's collapse and the resulting flight to Treasuries pushed intermediate yields lower and bond prices higher, and the ProShares UltraShort 7-10 Year Treasury fund fell 3.7% to $19.20 on 152,000 shares. The fund, which moves opposite to 7-10 year Treasury prices, declined as investors rotated into safe-haven government paper. The selloff extended over the following sessions, with the fund dropping another 2.9% on 15 March as Signature Bank failed and Credit Suisse was rescued, confirming that the regional banking crisis had triggered a broad risk-off move into duration.",
+        "importance": "medium",
+        "links": [
+            "https://www.bloomberg.com/quote/PST:US"
+        ]
+    },
+    {
+        "time": "2023-12-13T14:30:00Z",
+        "Title": "UltraShort Treasury fund drops 3.0% as Fed pivot signals the end of rate hikes",
+        "summary": "The Federal Reserve delivered its first rate cut of the cycle and signalled the end of its tightening campaign, triggering the strongest bond rally in months. The ProShares UltraShort 7-10 Year Treasury fund fell 3.0% to $20.61 on 99,000 shares as intermediate yields dropped sharply. The fund had been rallying through much of 2023 as the Fed raised rates, but the pivot reversed that trend and pushed the fund toward multi-month lows. The advance in bond prices reflected growing confidence that inflation had peaked and that the Fed would not deliver further hikes.",
+        "importance": "medium",
+        "links": [
+            "https://www.bloomberg.com/quote/PST:US"
+        ]
     }
 ]

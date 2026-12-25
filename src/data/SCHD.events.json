@@ -1,5 +1,25 @@
 [
     {
+        "time": "2022-09-13T13:30:00Z",
+        "Title": "Schwab US Dividend ETF drops 3.8% as August CPI comes in hotter than expected",
+        "summary": "August US consumer inflation rose 0.1% month-over-month, far above expectations, and the year-over-year rate accelerated to 8.3%, triggering the worst single-day equity decline of 2022. The Schwab US Dividend Equity ETF fell 3.8% to $20.49 on over 10 million shares as the market repriced the Federal Reserve's rate path upward. Dividend names are typically more defensive than growth stocks, but the broad selloff caught the fund regardless of its quality tilt. The decline extended over the following sessions as the Fed delivered a 75-basis-point hike and signalled more to come.",
+        "importance": "medium",
+        "links": [
+            "https://www.bloomberg.com/quote/SCHD:US",
+            "https://www.bls.gov/schedule/news_release/cpi.htm"
+        ]
+    },
+    {
+        "time": "2022-11-10T13:30:00Z",
+        "Title": "Schwab US Dividend ETF gains 4.0% as cooler October CPI sparks a relief rally",
+        "summary": "October US consumer inflation slowed more than expected, the first clear disinflation signal of the tightening cycle, and equities posted their best session since 2020. The Schwab US Dividend Equity ETF rose 4.0% to $22.12 on nearly 14 million shares as investors rotated back into quality and income names after months of rate-driven selloffs. Dividend ETFs had been especially hard hit by rising yields, which make fixed payout streams less attractive relative to cash and bonds. The relief rally faded within days as officials warned that disinflation would be slow and the Fed would press on.",
+        "importance": "medium",
+        "links": [
+            "https://www.bloomberg.com/quote/SCHD:US",
+            "https://www.bls.gov/schedule/news_release/cpi.htm"
+        ]
+    },
+    {
         "time": "2025-04-03T13:30:00Z",
         "Title": "Schwab US Dividend ETF drops 4.1% then 5.4% as reciprocal tariffs hit the market",
         "summary": "Sweeping US reciprocal tariffs triggered the worst equity session of the year, and the Schwab US Dividend Equity ETF fell 4.1% to $25.33 and then 5.4% to $23.96 on volume of 30 million and 45 million shares, several times its normal turnover. Dividend names are typically defensive, but the fund fell in line with the broad market as leveraged positions were unwound. The decline continued through 8 April to $23.05, about 13% below the pre-tariff level.",

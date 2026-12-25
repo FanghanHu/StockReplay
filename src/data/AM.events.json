@@ -1,5 +1,43 @@
 [
     {
+        "time": "2018-10-09T13:30:00Z",
+        "Title": "Antero Midstream rises 9% on simplification agreement to acquire remaining common units",
+        "summary": "Antero Midstream GP LP and Antero Midstream Partners announced a definitive simplification agreement under which the general partner would acquire all outstanding common units it did not already own, both from public unitholders and from parent Antero Resources. Public unitholders would receive $3.415 in cash and 1.635 shares of the new combined Antero Midstream Corporation per unit. The deal eliminated the two-tier partnership structure that had weighed on the unit price since the IPO, and the shares rose 9.2% to $8.56 on over 4.4 million shares, roughly ten times normal volume. The simplification closed in early 2019 and renamed the entity Antero Midstream Corporation.",
+        "importance": "high",
+        "links": [
+            "https://www.sec.gov/Archives/edgar/data/1623925/000110465918060937/a18-36477_18k.htm"
+        ]
+    },
+    {
+        "time": "2019-12-09T13:30:00Z",
+        "Title": "Antero Midstream surges 14% on amended gathering agreement with Antero Resources",
+        "summary": "Antero Midstream amended its gathering and compression agreement with parent Antero Resources, reducing the fee Antero Resources pays for volumes above 2.7 billion cubic feet per day while extending the contract term by four years to 2038. The amendment provided quarterly fee reductions of $12 million in each quarter of 2020 if volume thresholds were met, effectively guaranteeing minimum revenue from the company's largest customer. The shares jumped 14.3% to $2.64 on 15 million shares, the heaviest volume in years, and extended the advance 8.0% the next session. The market read the amendment as a de-risking of the relationship with Antero Resources, which had been under pressure from low natural gas prices.",
+        "importance": "high",
+        "links": [
+            "https://www.sec.gov/Archives/edgar/data/1623925/000110465919070798/tm1924767-1_8k.htm"
+        ]
+    },
+    {
+        "time": "2020-03-16T13:30:00Z",
+        "Title": "Antero Midstream falls 14% as the pandemic crash hits energy midstream",
+        "summary": "The coronavirus pandemic and the collapse in oil and gas prices triggered a historic selloff in energy infrastructure, and Antero Midstream fell 13.9% to $1.43 on nearly 9 million shares. The company had already dropped 21.1% on 9 March and 6.3% on 12 March as investors fled high-yield midstream names on fears that production curtailments would gut volumes. The shares hit an all-time low of $1.08 on 18 March, a 24.5% single-day drop, taking the decline from the 2017 IPO peak to nearly 90%. Antero Resources, the company's largest customer, had slashed its capital budget, raising questions about whether the gathering volumes that underpinned Antero Midstream's fee-based revenue model would hold.",
+        "importance": "critical",
+        "links": [
+            "https://www.reuters.com/business/energy/",
+            "https://www.anteromidstream.com/"
+        ]
+    },
+    {
+        "time": "2025-02-13T13:30:00Z",
+        "Title": "Antero Midstream rises 6% on fourth-quarter results and $500 million buyback authorization",
+        "summary": "Antero Midstream reported fourth-quarter 2024 financial and operating results and announced a new $500 million share repurchase program. The shares gained 6.3% to $16.82 on over 12 million shares, the heaviest volume in months, as the market responded to the capital-return announcement and confirmation that contracted volumes from Antero Resources remained strong. The buyback signaled management's confidence in the company's cash flow generation after two years of rising distributions and debt reduction. The advance came a day after the 8-K filing and extended a modest recovery from the January sector pullback.",
+        "importance": "medium",
+        "links": [
+            "https://www.sec.gov/Archives/edgar/data/1623925/000110465925012278/tm256296d1_8k.htm",
+            "https://www.anteromidstream.com/"
+        ]
+    },
+    {
         "time": "2025-07-31T13:30:00Z",
         "Title": "Antero Midstream rises 7.0% then 6.0% intraday on second-quarter results and operational update",
         "summary": "Antero Midstream reported second-quarter financial and operating results, and the shares gained 7.0% to $17.35 on nearly 7.8 million shares before extending a further 6.0% during the session to $18.38. Appalachian midstream names had de-rated on concerns about produced-water and gas volumes, so a clean quarterly with rising throughput was read as confirmation that contracted volumes and cash flow held. The advance carried into the following session.",

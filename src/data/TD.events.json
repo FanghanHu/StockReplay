@@ -1,11 +1,63 @@
 [
     {
+        "time": "2020-03-16T13:30:00Z",
+        "Title": "Toronto-Dominion falls 10% in the pandemic crash as the Fed cuts to zero",
+        "summary": "The Federal Reserve cut interest rates to near zero and launched massive liquidity programs, but the move confirmed the severity of the coronavirus shock rather than easing it. Toronto-Dominion's ADR fell 9.6% to $29.92 on nearly 2.6 million shares, its worst session since the 2008 crisis, as investors sold financial stocks on fears of a credit crunch and loan-loss wave. The ADR had already dropped 13.9% on 9 March and 11.2% on 12 March, taking the year-to-date decline past 35% and erasing roughly $40 billion in market value. Canadian banks were hit especially hard because of their concentrated mortgage exposure and the government's initial lockdown of the economy.",
+        "importance": "high",
+        "links": [
+            "https://www.reuters.com/markets/",
+            "https://www.td.com/ca/en/personal-banking"
+        ]
+    },
+    {
+        "time": "2024-05-03T13:30:00Z",
+        "Title": "Toronto-Dominion falls 6% as US money-laundering probe becomes public",
+        "summary": "Reuters and the Globe and Mail reported that US authorities were investigating Toronto-Dominion's role in moving hundreds of millions of dollars in drug-trafficking proceeds, tied to the Sinaloa cartel's money-laundering operations. The ADR fell 5.9% to $50.28 on over 8 million shares, the heaviest volume in months, as analysts warned the bank could face penalties far larger than the $6.7 million Canadian fine imposed the prior day. Bloomberg reported that the probe threatened a direct hit to earnings, and the stock continued sliding over the following sessions. The investigation would eventually produce a $3.1 billion settlement in October and a US asset-growth cap.",
+        "importance": "critical",
+        "links": [
+            "https://www.reuters.com/sustainability/climate-energy/canadas-anti-money-laundering-agency-imposes-67-mln-fine-td-bank-2024-05-02/",
+            "https://www.theglobeandmail.com/business/article-how-td-bank-got-caught-up-in-the-global-drug-war/"
+        ]
+    },
+    {
+        "time": "2024-10-10T13:30:00Z",
+        "Title": "Toronto-Dominion falls 5% and then 4% more as $3 billion US AML settlement forces a growth cap",
+        "summary": "Toronto-Dominion pleaded guilty to money-laundering violations and agreed to pay over $3 billion in penalties to US and Canadian authorities, the largest enforcement action ever against a Canadian bank. As part of the settlement, US regulators imposed a cap on the bank's asset growth in the United States, effectively halting its expansion into the US market. The ADR fell 5.3% to $56.07 on nearly 12 million shares on 10 October, then dropped another 4.1% the next session to $53.78 on 7.4 million shares. The compliance failure, which involved the bank's operation allowing tens of billions of dollars in illicit flows through US accounts, forced management to suspend its growth guidance and rethink its US strategy entirely.",
+        "importance": "critical",
+        "links": [
+            "https://www.reuters.com/sustainability/boards-policy-regulation/td-bank-pay-3-bln-face-asset-cap-resolve-us-money-laundering-probe-2024-10-10/",
+            "https://www.marketwatch.com/story/td-bank-fined-3-billion-by-u-s-regulators-and-forced-to-limit-growth-2024-10-10",
+            "https://www.cbc.ca/news/business/td-bank-money-laundering-fine-1.7348098"
+        ]
+    },
+    {
         "time": "2024-12-05T14:30:00Z",
         "Title": "Toronto-Dominion falls 6.7% as the US AML settlement forces a guidance suspension",
         "summary": "Toronto-Dominion reported fourth-quarter results hurt by its US operations and elevated insurance expenses, and suspended its growth guidance in the wake of a historic anti-money-laundering settlement with US and Canadian authorities. The ADR fell 6.7% to $49.81 on nearly 6 million shares, then dropped another 1.6%, extending the decline that began with the settlement. The compliance failure became the largest enforcement action against a Canadian bank, and management warned of a challenging 2025.",
         "importance": "critical",
         "links": [
             "https://www.td.com/ca/en/personal-banking"
+        ]
+    },
+    {
+        "time": "2025-01-17T13:30:00Z",
+        "Title": "Toronto-Dominion gains 4% as CEO transition accelerates amid investor pressure",
+        "summary": "Toronto-Dominion announced an accelerated leadership transition, with incoming CEO Raymond Choo becoming CEO weeks earlier than originally planned, and cut bonuses for the outgoing CEO and 40 other executives. Reuters reported the move was a direct response to investor pressure to overhaul the bank's culture and compliance apparatus after the US money-laundering crisis. The ADR rose 4.0% to $57.50 on over 14 million shares, the heaviest volume in two years, as the market read the decisive action as a step toward restoring credibility. The Globe and Mail framed it as TD beginning its 'redemption journey' after two generations of aggressive US expansion had collapsed.",
+        "importance": "medium",
+        "links": [
+            "https://www.reuters.com/business/finance/canadas-td-bank-accelerates-leadership-transition-cuts-pay-outgoing-ceo-40-others-2025-01-17/",
+            "https://www.theglobeandmail.com/business/article-td-bank-ceo-steps-down-early/"
+        ]
+    },
+    {
+        "time": "2025-02-10T13:30:00Z",
+        "Title": "Toronto-Dominion gains 4% on $14.6 billion Schwab stake exit and 100 million share buyback",
+        "summary": "Toronto-Dominion announced it would sell its entire equity investment in Charles Schwab for approximately $14.6 billion and simultaneously launch a buyback of up to 100 million of its own shares, worth roughly $8 billion. Reuters and Bloomberg reported the move as a major capital-allocation shift, freeing up billions in trapped equity to return capital to shareholders after years of regulatory constraint. The ADR rose 3.7% to $60.10 on nearly 6 million shares. The Schwab stake, originally acquired to fund the First Horizon acquisition that fell through, had become a dead-weight holding since the merger collapsed. Moody's and other rating agencies noted the buyback would modestly reduce the bank's capital ratios but was well within regulatory requirements.",
+        "importance": "high",
+        "links": [
+            "https://www.reuters.com/business/finance/canadas-td-bank-exit-charles-schwab-stake-worth-154-bln-2025-02-10/",
+            "https://www.bloomberg.com/news/articles/2025-02-10/td-bank-seeks-to-raise-14-billion-in-schwab-stake-exit",
+            "https://www.prnewswire.com/news-releases/td-bank-group-announces-intent-to-sell-its-equity-investment-in-schwab-302374098.html"
         ]
     }
 ]

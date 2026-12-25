@@ -1,5 +1,24 @@
 [
     {
+        "time": "2023-01-25T13:30:00Z",
+        "Title": "First Commonwealth Financial drops 7% on fourth-quarter earnings despite record revenue",
+        "summary": "First Commonwealth reported record fourth-quarter and full-year 2022 revenue, with net interest income of $88.3 million and core pre-tax pre-provision net revenue of $55.3 million, both all-time highs. But the shares fell 7.1% to $11.31 on 765,000 shares, nearly double normal volume, as investors focused on a $6.8 million reserve build and a jump in provision expense to $9.1 million from $5.9 million in the prior quarter. Full-year 2022 net income of $128.2 million also trailed 2021's $138.3 million, and average deposits had declined $75.2 million. The market read the credit deterioration and deposit outflows as early signs of stress, overriding the headline revenue record. The stock recovered 5.5% the next session.",
+        "importance": "medium",
+        "links": [
+            "https://www.sec.gov/Archives/edgar/data/712537/000071253723000006/fcf-ex991_20230124x8k.htm"
+        ]
+    },
+    {
+        "time": "2023-03-09T13:30:00Z",
+        "Title": "First Commonwealth Financial drops 6% as regional bank fears spread ahead of SVB collapse",
+        "summary": "Regional bank stocks came under broad selling pressure as deposit outflows at Silicon Valley Bank and Signature Bank raised systemic concerns, and First Commonwealth fell 5.8% to $12.33 on nearly 1.2 million shares. The shares dropped another 3.1% on 10 March when SVB collapsed, and 4.4% on 13 March. The Philadelphia-market bank had no direct exposure to the crypto or venture-lending niches that had doomed SVB, but the sector-wide flight from regional financials caught smaller banks regardless of fundamentals. First Commonwealth's shares hit a two-year low of $11.19 on 17 March before stabilising.",
+        "importance": "medium",
+        "links": [
+            "https://www.reuters/markets/",
+            "https://www.firstcommonwealth.com/"
+        ]
+    },
+    {
         "time": "2024-01-31T13:30:00Z",
         "Title": "First Commonwealth Financial drops 6.3% on a fourth-quarter earnings miss",
         "summary": "First Commonwealth's fourth-quarter results missed expectations and the shares fell 6.3% to $12.74 on more than twice normal volume, extending lower the next session. The regional bank had re-rated during 2023 as deposit costs improved, so a shortfall drew an outsized reaction. No company-specific disclosure accompanied the release; the drop came in the session after it.",
