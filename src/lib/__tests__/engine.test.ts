@@ -306,6 +306,23 @@ describe('Engine ticks and lifecycle', () => {
         expect(seen).toEqual([[], ['E-after'], []])
     })
 
+    it('reports interleaved events from several stocks even when the merged list is not time-sorted', () => {
+        const engine = buildEngine()
+        // Merged as-is from per-stock lists: AAA's whole run precedes BBB's.
+        engine.setEvents([
+            ev(t(1), 'AAA', 'AAA-1'),
+            ev(t(3), 'AAA', 'AAA-2'),
+            ev(t(2), 'BBB', 'BBB-1'),
+        ])
+        const seen: string[][] = []
+        engine.onTick((payload) => seen.push(payload.events.map((e) => e.title)))
+        while (engine.tick()) { /* advance */ }
+        // BBB has no bar at t(1), so AAA-1 and BBB-1 surface on the first tick.
+        // Before the fix, BBB-1 was swallowed because AAA's run came first in
+        // the merged list and held the single shared cursor.
+        expect(seen).toEqual([['AAA-1', 'BBB-1'], ['AAA-2'], []])
+    })
+
     it('emits trade events on every executed trade', () => {
         const engine = buildEngine()
         const seen: string[] = []

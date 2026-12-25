@@ -52,8 +52,8 @@ export class Engine {
 
     private byTicker = new Map<string, StockSeries>()
     private events: StockEvent[] = []
-    private eventTimes: number[] = []
-    private eventPtr = 0
+    /** Per-ticker event runs, sorted ascending by time, with the cursor index. */
+    private eventRuns: Array<{ ticker: string; times: number[]; list: StockEvent[]; ptr: number }> = []
     private justHold = new Map<string, JustHoldState>()
     private traders: Trader[] = []
     private nextOrderId = 1
@@ -119,34 +119,56 @@ export class Engine {
         for (const listener of this.statusListeners) listener(status)
     }
 
-    /** Replaces the event set. Events must be sorted ascending by time. */
+    /**
+     * Replaces the event set. Events may be in any order (they come from
+     * several stocks merged together); each ticker's events are used in the
+     * order given.
+     */
     setEvents(events: StockEvent[]): void {
         this.events = [...events]
-        this.eventTimes = this.events.map((e) => Date.parse(e.time))
         this.indexEvents()
     }
 
-    private lowerEventBound(time: number): number {
+    private lowerBound(times: number[], time: number): number {
         let lo = 0
-        let hi = this.eventTimes.length
+        let hi = times.length
         while (lo < hi) {
             const mid = (lo + hi) >>> 1
-            if (this.eventTimes[mid] < time) lo = mid + 1
+            if (times[mid] < time) lo = mid + 1
             else hi = mid
         }
         return lo
     }
 
+    /**
+     * Groups the event set by ticker (each group kept sorted ascending) and
+     * positions each ticker's cursor at the first event at or after the
+     * simulation start, so earlier events do not surface on the first tick.
+     */
     private indexEvents(): void {
-        this.eventPtr = Math.max(0, this.lowerEventBound(this.options.start))
+        const byTicker = new Map<string, StockEvent[]>()
+        for (const e of this.events) {
+            let list = byTicker.get(e.ticker)
+            if (!list) byTicker.set(e.ticker, (list = []))
+            list.push(e)
+        }
+        this.eventRuns = []
+        for (const [ticker, list] of byTicker) {
+            list.sort((a, b) => Date.parse(a.time) - Date.parse(b.time))
+            const times = list.map((e) => Date.parse(e.time))
+            const ptr = Math.max(0, this.lowerBound(times, this.options.start))
+            this.eventRuns.push({ ticker, times, list, ptr })
+        }
     }
 
     /** Events published since the last reported tick, up to and including `time`. */
     eventsSince(time: number): StockEvent[] {
         const out: StockEvent[] = []
-        while (this.eventPtr < this.events.length && this.eventTimes[this.eventPtr] <= time) {
-            out.push(this.events[this.eventPtr])
-            this.eventPtr++
+        for (const run of this.eventRuns) {
+            while (run.ptr < run.list.length && run.times[run.ptr] <= time) {
+                out.push(run.list[run.ptr])
+                run.ptr++
+            }
         }
         return out
     }
