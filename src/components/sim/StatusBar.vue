@@ -2,8 +2,22 @@
     <div class="status-bar">
         <div class="left">
             <span class="datetime">{{ dateTimeLabel }}</span>
-            <span class="worth" :title="'Your net worth'">
+            <span class="worth your-holdings"
+                @mouseenter="yourHoldingsOpen = true" @mouseleave="yourHoldingsOpen = false">
                 You: <b>{{ money(netWorth) }}</b>
+                <span v-if="yourHoldingsOpen" class="holdings-popup">
+                    <span class="holdings-title">Your holdings</span>
+                    <span class="holdings-desc">
+                        Your own portfolio: cash plus every position you hold, valued at the latest price.
+                    </span>
+                    <span class="holdings-row"><span>Cash</span><b>{{ money(cash) }}</b></span>
+                    <span v-for="pos in yourPositions" :key="pos.ticker" class="holdings-row">
+                        <span>{{ pos.ticker }} × {{ pos.shares }}</span>
+                        <b :class="pos.price >= pos.avgCost ? 'up' : 'down'">{{ money(pos.shares * pos.price) }}</b>
+                    </span>
+                    <span v-if="yourPositions.length === 0" class="holdings-empty">No positions yet</span>
+                    <span class="holdings-foot">{{ tradeCount }} trade{{ tradeCount === 1 ? '' : 's' }} made · realized {{ money(realizedPnl) }}</span>
+                </span>
             </span>
             <span v-for="hold in holdRows" :key="hold.ticker" class="worth hold"
                 @mouseenter="openedHold = hold.ticker" @mouseleave="openedHold = null">
@@ -78,6 +92,42 @@
 
     const holdingsOpen = ref(false)
     const openedHold = ref<string | null>(null)
+    const yourHoldingsOpen = ref(false)
+
+    const cash = computed(() => {
+        void sim.version
+        return sim.engine ? sim.engine.cash : 0
+    })
+
+    /** Open player positions with the latest price, biggest value first. */
+    const yourPositions = computed(() => {
+        void sim.version
+        const engine = sim.engine
+        if (!engine) return []
+        const prices = engine.currentPrices
+        return Array.from(engine.positions.entries())
+            .map(([ticker, pos]) => ({
+                ticker,
+                shares: pos.shares,
+                avgCost: pos.avgCost,
+                price: prices.get(ticker) ?? pos.avgCost,
+            }))
+            .sort((a, b) => b.shares * b.price - a.shares * a.price)
+    })
+
+    const tradeCount = computed(() => {
+        void sim.version
+        return sim.engine ? sim.engine.trades.filter((t) => !t.synthetic).length : 0
+    })
+
+    const realizedPnl = computed(() => {
+        void sim.version
+        const engine = sim.engine
+        if (!engine) return 0
+        let realized = 0
+        for (const pos of engine.positions.values()) realized += pos.realized
+        return realized
+    })
 
     // version dependency keeps the bar reactive to engine ticks.
     const dateTimeLabel = computed(() => {
@@ -139,6 +189,11 @@
 
     .worth.hold {
         font-size: 0.9rem;
+        position: relative;
+        cursor: help;
+    }
+
+    .worth.your-holdings {
         position: relative;
         cursor: help;
     }

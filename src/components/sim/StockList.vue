@@ -54,10 +54,12 @@
             // stocks (fewer bars per day) show the right price.
             const cursor = sim.engine ? lastBarIndexAt(stock, sim.engine.currentTime) : -1
             const price = cursor >= 0 ? stock.close[cursor] : null
-            const prevClose = cursor > 0 ? stock.close[cursor - 1] : price
-            const changePct = price !== null && prevClose ? ((price - prevClose) / prevClose) * 100 : 0
             const from = Math.max(0, cursor - 23)
             const spark = cursor >= 0 ? Array.from(stock.close.slice(from, cursor + 1)) : []
+            // The change matches the sparkline window: from the first bar shown
+            // in the mini graph to the latest close, not just the last tick.
+            const windowStart = spark.length > 0 ? spark[0] : null
+            const changePct = price !== null && windowStart ? ((price - windowStart) / windowStart) * 100 : 0
             const pos = engine.positions.get(stock.ticker)
             return {
                 ticker: stock.ticker,
