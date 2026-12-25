@@ -278,6 +278,12 @@
                     symbolSize: 18,
                     z: 10,
                     silent: true,
+                    // The chart re-renders with notMerge on every tick while the
+                    // simulation runs, and ECharts replays the enter animation
+                    // each time. That makes the pulse ring restart from zero and
+                    // visibly trail the marker as the window scrolls, so the
+                    // entry animation is disabled for this series.
+                    animation: false,
                     rippleEffect: {
                         brushType: 'stroke',
                         scale: 3,
