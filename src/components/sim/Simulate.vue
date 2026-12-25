@@ -6,7 +6,7 @@
 
         <div class="layout">
             <aside class="col stocks-col">
-                <StockList @select="sim.selectedTicker = $event" />
+                <StockList @select="selectTicker" />
             </aside>
 
             <main class="col main-col">
@@ -30,7 +30,7 @@
 
 <script setup lang="ts">
     import { computed, onBeforeUnmount, onMounted, ref, watch } from 'vue'
-    import { sim, selectedStock, type ChartRange, type JustHoldTraderHoldings, type RandomTraderHoldings } from './store'
+    import { sim, selectedStock, selectTicker, type ChartRange, type JustHoldTraderHoldings, type RandomTraderHoldings } from './store'
     import StatusBar from './StatusBar.vue'
     import StockList from './StockList.vue'
     import StockChart from './StockChart.vue'

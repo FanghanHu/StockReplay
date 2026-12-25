@@ -2,7 +2,7 @@
 
 Simulation screen components for Stock Replay.
 
-- `store.ts` — the shared reactive simulation state (`sim`), plus `startSimulation`, `resetSim`, and helper selectors used by every sim component.
+- `store.ts` — the shared reactive simulation state (`sim`), plus `startSimulation`, `resetSim`, `selectTicker`, and helper selectors used by every sim component. The selected ticker is persisted to localStorage (see `src/lib/preferences.ts`) so the next game reopens on the stock the player last viewed.
 - `Simulate.vue` — the top-level simulate screen: status bar on top, then stock list / main display / trade panel. It owns the chart range state (Day/Week/Month/Max) and converts it to a bar window.
 - `StatusBar.vue` — date/time, net worth vs the "just hold" and random-trader baselines, pause/resume, speed slider, restart.
 - `StockList.vue` — scrollable list of all stocks with held/traded grouping, mini charts, and % change.

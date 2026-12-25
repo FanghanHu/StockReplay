@@ -2,6 +2,7 @@ import { reactive } from 'vue'
 import { Engine } from '../../lib/engine'
 import { availableTickers, loadStocks, type LoadedStock } from '../../lib/dataLoader'
 import { openingEventFeed } from '../../lib/events'
+import { getSelectedTicker, setSelectedTicker } from '../../lib/preferences'
 import type { SimulationOptions, StockEvent, Trade } from '../../lib/types'
 
 export type ChartRange = 'day' | 'week' | 'month' | 'max'
@@ -69,6 +70,16 @@ export const sim = reactive<SimState>({
 
 const EVENT_FEED_CAP = 50
 
+/**
+ * Set the stock shown in the main display, persisting the choice. Callers that
+ * write `sim.selectedTicker` directly (e.g. the stock list click handler) would
+ * otherwise bypass persistence.
+ */
+export function selectTicker(ticker: string): void {
+    sim.selectedTicker = ticker
+    setSelectedTicker(ticker)
+}
+
 export function resetSim(): void {
     sim.stocks = []
     sim.engine = null
@@ -100,7 +111,10 @@ export async function startSimulation(tickers: string[], fromMs: number, toMs: n
         engine.setEvents(allEvents)
         sim.stocks = stocks
         sim.engine = engine
-        sim.selectedTicker = tickers[0] ?? ''
+        const available = new Set(tickers)
+        const remembered = getSelectedTicker()
+        sim.selectedTicker = available.has(remembered) ? remembered : (tickers[0] ?? '')
+        setSelectedTicker(sim.selectedTicker)
         // Only events at or before the start tick belong in the opening feed; the
         // rest are revealed as the cursor advances so the future stays hidden.
         sim.eventFeed = openingEventFeed(allEvents, fromMs, EVENT_FEED_CAP)

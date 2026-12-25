@@ -10,6 +10,7 @@ tests in `__tests__/`.
 - `trader.ts` — `RandomTrader`, the fake player that makes one random buy/sell every 1–100 ticks, buying only what its cash allows and selling only shares it holds.
 - `engine.ts` — `Engine`: drives the replay tick by tick, tracks cash/positions/pending orders, executes market and pending orders, emits tick/trade events, computes the per-stock "just hold" baseline net worth, and hosts synthetic random traders.
 - `dataLoader.ts` — loads `src/data/*.stock.json` and `*.events.json` through Vite's `import.meta.glob`, converts rows to typed arrays, trims to the selected date range, and reports progress.
+- `preferences.ts` — localStorage-backed player preferences: the last selected ticker and the drafted portfolio, so a restart or page refresh reopens on the player's previous choice instead of a fresh random draft.
 
 Tests live in `__tests__/` and run via the repo's jest config
 (`npm test`).

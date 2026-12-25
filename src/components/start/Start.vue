@@ -72,8 +72,9 @@
 </template>
 
 <script setup lang="ts">
-    import { computed, onMounted, ref } from 'vue'
+    import { computed, onMounted, ref, watch } from 'vue'
     import { sim, startSimulation, tickerList } from '../sim/store'
+    import { getDraftTickers, setDraftTickers } from '../../lib/preferences'
     import { toInputDate } from '../../lib/format'
     import DatePicker from './DatePicker.vue'
 
@@ -156,9 +157,20 @@
     }
 
     onMounted(() => {
-        // Default to a random draft so the page is ready to play immediately.
-        randomPick()
+        // Restore the last drafted portfolio; only draw a random draft when the
+        // player has no saved selection (first visit, or after clearing).
+        const saved = new Set(getDraftTickers().filter((t) => allTickers.includes(t)))
+        if (saved.size > 0) {
+            selected.value = saved
+        } else {
+            randomPick()
+        }
         applyPreset(presets[2])
+    })
+
+    // Persist the draft whenever it changes so a restart or refresh keeps it.
+    watch(selected, (next) => {
+        setDraftTickers(Array.from(next))
     })
 
     function onStart(): void {

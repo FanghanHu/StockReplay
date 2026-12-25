@@ -5,6 +5,13 @@ Helper scripts used while developing Stock Replay. They are not part of the app 
 - `validate_data.py` — validates every `src/data/*.stock.json` against the schema documented in `src/data/readme.md`: required keys (`time`, `Open`, `High`, `Low`, `Close`, `Volume`), strictly ascending and unique times, numeric OHLCV values, `High >= Low`, non-negative volume. Run with `python tools/validate_data.py`.
 - `check_json.py` — verifies every JSON file in `src/data` parses as strict JSON (bundlers reject `NaN`, which is why `repair_nan.py` exists).
 - `repair_nan.py` — replaces `NaN` OHLCV values (emitted by yfinance for halted/missing bars) with the previous row's close, since `NaN` is invalid JSON.
+- `remove_dup_daily.py` ? removes the 05:00 UTC daily bar on days that also
+  contain hourly bars. The stock files concatenate daily and hourly yfinance
+  pulls that used different price adjustments for some tickers, so the daily
+  bar sat at a different price level than the hourly bars on the same day and
+  produced a visible jump at the day boundary on the chart. Hourly bars win;
+  days with only a daily bar (the pre-hourly history) are untouched. Run with
+  `--dry-run` to preview.
 - `sort_stock_files.py` — re-sorts `src/data/*.stock.json` rows by time in place. The original daily+hourly pulls were concatenated as two ascending blocks, so rows were grouped instead of fully sorted; the engine requires one ascending timeline. Output is compact JSON.
 - `generate_mock_events.py` — generates clearly-labeled mock `*.events.json` files (per the schema in `src/data/readme.md`) for a set of tickers. Real events will replace these later.
 - `validate_events.py` — validates every `src/data/*.events.json` against the schema in `src/data/readme.md`: required keys, `importance` in the allowed set, ISO-8601 UTC times, ascending order, non-empty summaries under 300 words, and a non-empty `links` array. Run with `python tools/validate_events.py`.
