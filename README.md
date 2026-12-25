@@ -1,4 +1,6 @@
 # Stock Replay
+[Play here](https://fanghanhu.github.io/StockReplay/)
+
 Simulation game. vue.js. E-chart.js. TypeScript. Test oriented development.
 
 Test your trading skills with real data: select one or more stocks and a date
