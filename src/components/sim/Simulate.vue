@@ -1,6 +1,6 @@
 <template>
     <div class="simulate" v-if="sim.engine">
-        <StatusBar :speed="speed" :paused="paused" :random-trader="randomTraderWorth"
+        <StatusBar :speed="speed" :paused="paused" :finished="sim.finished" :random-trader="randomTraderWorth"
             :random-holdings="randomTraderHoldings" :just-hold-holdings="justHoldHoldings"
             @restart="$emit('restart')" @toggle-pause="togglePause" @update:speed="speed = $event" />
 

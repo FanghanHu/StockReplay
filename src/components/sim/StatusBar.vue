@@ -44,7 +44,7 @@
         </div>
         <div class="right">
             <button type="button" class="restart" @click="$emit('restart')">Restart</button>
-            <button type="button" @click="$emit('toggle-pause')">
+            <button type="button" :disabled="finished" @click="$emit('toggle-pause')">
                 {{ paused ? 'Resume' : 'Pause' }}
             </button>
             <label class="speed">
@@ -64,6 +64,7 @@
     const props = defineProps<{
         speed: number
         paused: boolean
+        finished: boolean
         randomTrader: number | null
         randomHoldings: RandomTraderHoldings | null
         justHoldHoldings: JustHoldTraderHoldings[]
@@ -215,6 +216,11 @@
         background: #243b53;
         color: #f0f4f8;
         cursor: pointer;
+    }
+
+    .right button:disabled {
+        opacity: 0.45;
+        cursor: not-allowed;
     }
 
     .restart {
