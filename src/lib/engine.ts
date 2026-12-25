@@ -2,7 +2,7 @@ import { buildTimeline, cursorAt, priceAt } from './market'
 import type { MarketTimeline } from './market'
 import { JustHoldTrader, RandomTrader } from './trader'
 import type { Trader } from './trader'
-import type { StockEvent, StockSeries, SimulationOptions, SimulationStatus, Trade, TradeSide } from './types'
+import type { OrderKind, StockEvent, StockSeries, SimulationOptions, SimulationStatus, Trade, TradeSide } from './types'
 import { STARTING_CASH } from './types'
 
 export interface TickPayload {
@@ -223,12 +223,12 @@ export class Engine {
             }
             if (order.kind === 'limit-buy') {
                 if (order.shares * price <= this.cash) {
-                    this.executeTrade(order.ticker, 'buy', order.shares, price)
+                    this.executeTrade(order.ticker, 'buy', order.shares, price, undefined, order.kind)
                 }
             } else {
                 const held = this.positions.get(order.ticker)?.shares ?? 0
                 if (held >= order.shares) {
-                    this.executeTrade(order.ticker, 'sell', order.shares, price)
+                    this.executeTrade(order.ticker, 'sell', order.shares, price, undefined, order.kind)
                 }
             }
         }
@@ -276,8 +276,8 @@ export class Engine {
         return this.pendingOrders.length < before
     }
 
-    private executeTrade(ticker: string, side: TradeSide, shares: number, price: number, note?: string): Trade {
-        const trade: Trade = { ticker, side, shares, price, tick: this.tickIndex, time: this.currentTime, note }
+    private executeTrade(ticker: string, side: TradeSide, shares: number, price: number, note?: string, orderKind?: OrderKind): Trade {
+        const trade: Trade = { ticker, side, shares, price, tick: this.tickIndex, time: this.currentTime, note, orderKind }
         if (side === 'buy') {
             const cost = shares * price
             this.cash -= cost

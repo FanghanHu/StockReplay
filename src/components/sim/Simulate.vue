@@ -25,6 +25,8 @@
             Simulation finished — you ended with {{ formatMoney(finalWorth) }}.
             <button type="button" @click="$emit('restart')">Play again</button>
         </div>
+
+        <Toast />
     </div>
 </template>
 
@@ -37,6 +39,7 @@
     import StockInfo from './StockInfo.vue'
     import EventFeed from './EventFeed.vue'
     import TradePanel from './TradePanel.vue'
+    import Toast from './Toast.vue'
     import { JustHoldTrader, RandomTrader } from '../../lib/trader'
     import { lastBarIndexAt } from '../../lib/market'
     import { formatMoney } from '../../lib/format'

@@ -10,6 +10,7 @@ Simulation screen components for Stock Replay.
 - `StockInfo.vue` — info panel for the selected stock (price, position, P/L).
 - `EventFeed.vue` — scrollable list of the most recent event cards across all stocks.
 - `TradePanel.vue` — buy/sell/limit/stop-loss buttons, pending order list, and the trade modal.
+- `Toast.vue` — a 5-second auto-dismissing toast (bottom-right) shown whenever a pending limit or stop-loss order fills; triggered from the engine's trade events in `store.ts`.
 
 `Simulate.vue` owns the tick loop (a `setInterval` whose period is derived from
 the speed control) and calls into the `Engine` from `src/lib`.

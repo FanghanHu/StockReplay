@@ -60,6 +60,8 @@ export interface Trade {
     time: number
     note?: string
     synthetic?: boolean
+    /** Set when the trade was executed by a pending limit or stop-loss order. */
+    orderKind?: OrderKind
 }
 
 export interface Position {

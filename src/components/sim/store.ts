@@ -3,7 +3,7 @@ import { Engine } from '../../lib/engine'
 import { availableTickers, loadStocks, type LoadedStock } from '../../lib/dataLoader'
 import { openingEventFeed } from '../../lib/events'
 import { getSelectedTicker, setSelectedTicker } from '../../lib/preferences'
-import type { SimulationOptions, StockEvent, Trade } from '../../lib/types'
+import type { SimulationOptions, StockEvent, Trade, TradeSide } from '../../lib/types'
 
 export type ChartRange = 'day' | 'week' | 'month' | 'max'
 
@@ -53,6 +53,16 @@ export interface SimState {
     finished: boolean
     /** Monotonic counter bumped on every engine tick so views can react. */
     version: number
+    /** Toast shown when a pending limit or stop-loss order fills. */
+    toast: FillToast | null
+}
+
+/** A notification about a pending order that just filled. */
+export interface FillToast {
+    /** Incremented for each new toast so views can restart the dismiss timer. */
+    id: number
+    message: string
+    side: TradeSide
 }
 
 export const sim = reactive<SimState>({
@@ -66,9 +76,33 @@ export const sim = reactive<SimState>({
     started: false,
     finished: false,
     version: 0,
+    toast: null,
 })
 
 const EVENT_FEED_CAP = 50
+
+let nextToastId = 1
+
+const ORDER_FILL_LABELS: Record<string, string> = {
+    'limit-buy': 'Limit buy filled',
+    'limit-sell': 'Limit sell filled',
+    'stop-loss': 'Stop-loss triggered',
+}
+
+/**
+ * Maps a trade executed by a pending limit or stop-loss order to a toast
+ * message, or null for direct market trades and synthetic (fake player) trades.
+ */
+export function fillToastFor(trade: Trade): FillToast | null {
+    if (trade.synthetic || !trade.orderKind) return null
+    const label = ORDER_FILL_LABELS[trade.orderKind]
+    if (!label) return null
+    return {
+        id: nextToastId++,
+        message: `${label}: ${trade.side === 'buy' ? 'bought' : 'sold'} ${trade.shares} ${trade.ticker} @ $${trade.price.toFixed(2)}`,
+        side: trade.side,
+    }
+}
 
 /**
  * Set the stock shown in the main display, persisting the choice. Callers that
@@ -91,6 +125,7 @@ export function resetSim(): void {
     sim.started = false
     sim.finished = false
     sim.version++
+    sim.toast = null
 }
 
 export function tickerList(): string[] {
@@ -119,6 +154,10 @@ export async function startSimulation(tickers: string[], fromMs: number, toMs: n
         // rest are revealed as the cursor advances so the future stays hidden.
         sim.eventFeed = openingEventFeed(allEvents, fromMs, EVENT_FEED_CAP)
 
+        engine.onTrade((trade) => {
+            const toast = fillToastFor(trade)
+            if (toast) sim.toast = toast
+        })
         engine.onTick((payload) => {
             sim.version++
             if (payload.events.length > 0) {

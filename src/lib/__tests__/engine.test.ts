@@ -315,6 +315,31 @@ describe('Engine ticks and lifecycle', () => {
         expect(seen).toEqual(['buy 1 AAA @ 104', 'sell 1 AAA @ 104'])
     })
 
+    it('marks trades from pending orders with the order kind', () => {
+        const engine = buildEngine()
+        expect(engine.marketBuy('AAA', 1)!.orderKind).toBeUndefined()
+        engine.placeLimitBuy('AAA', 100, 2)
+        engine.tick()
+        expect(engine.trades.at(-1)!.orderKind).toBe('limit-buy')
+    })
+
+    it('marks a stop-loss fill with the order kind', () => {
+        const engine = buildEngine()
+        engine.marketBuy('AAA', 10)
+        engine.placeStopLoss('AAA', 105, 10)
+        engine.tick()
+        expect(engine.trades.at(-1)!.orderKind).toBe('stop-loss')
+    })
+
+    it('marks a limit-sell fill with the order kind', () => {
+        const engine = buildEngine()
+        engine.marketBuy('AAA', 10)
+        engine.placeLimitSell('AAA', 107, 4)
+        engine.tick()
+        engine.tick()
+        expect(engine.trades.at(-1)!.orderKind).toBe('limit-sell')
+    })
+
     it('emits status changes so the UI can restart its tick loop on resume', () => {
         const engine = buildEngine()
         const seen: string[] = []
