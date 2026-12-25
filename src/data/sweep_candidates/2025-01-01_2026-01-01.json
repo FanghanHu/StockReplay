@@ -1,0 +1,261 @@
+{
+  "window": [
+    "2025-01-01",
+    "2026-01-01"
+  ],
+  "headlines": 489,
+  "candidates": [
+    {
+      "ticker": "NVDA",
+      "match": "name:\"Nvidia\"",
+      "pub": "2025-11-18T08:00:00+00:00",
+      "source": "CNBC",
+      "title": "Global stocks sell off as AI valuation concerns persist ahead of Nvidia earnings - CNBC",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "NVDA",
+      "match": "name:\"Nvidia\"",
+      "pub": "2025-11-20T08:00:00+00:00",
+      "source": "Investopedia",
+      "title": "Do Nvidia Earnings Put Fears of an AI Stock Market Bubble To Rest? - Investopedia",
+      "opinion": false,
+      "status": "added"
+    },
+    {
+      "ticker": "NVDA",
+      "match": "name:\"Nvidia\"",
+      "pub": "2025-08-27T07:00:00+00:00",
+      "source": "Investopedia",
+      "title": "After Months of Calm, Nvidia Earnings Could Spark a Big Stock Market Move - Investopedia",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "SPY",
+      "match": "symbol",
+      "pub": "2025-10-10T07:00:00+00:00",
+      "source": "24/7 Wall St.",
+      "title": "Stock Market News October 10: S&P 500 (SPY) Falls 1.59% Before Earnings Kick-Off - 24/7 Wall St.",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "NVDA",
+      "match": "name:\"Nvidia\"",
+      "pub": "2025-11-19T08:00:00+00:00",
+      "source": "CBC",
+      "title": "Unsettled day for U.S. stock market as investors await Nvidia earnings report - CBC",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "AMZN",
+      "match": "name:\"Amazon Web Services\"",
+      "pub": "2025-09-10T07:00:00+00:00",
+      "source": "Amazon Web Services",
+      "title": "How London Stock Exchange Group is detecting market abuse with their AI-powered Surveillance Guide on Amazon Bedrock - Amazon Web Services",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "IT",
+      "match": "symbol",
+      "pub": "2025-11-18T08:00:00+00:00",
+      "source": "Reuters",
+      "title": "India's stock benchmarks pull back after six-session rise; IT, metals drag - Reuters",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "NVDA",
+      "match": "name:\"Nvidia\"",
+      "pub": "2025-11-20T08:00:00+00:00",
+      "source": "BBC",
+      "title": "Nvidia shares rise after strong results ease 'AI bubble' concerns - BBC",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "NVDA",
+      "match": "name:\"Nvidia\"",
+      "pub": "2025-11-21T08:00:00+00:00",
+      "source": "Fortune",
+      "title": "Why Nvidia is being punished for delivering a blockbuster earnings report - Fortune",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "NVDA",
+      "match": "name:\"Nvidia\"",
+      "pub": "2025-05-28T07:00:00+00:00",
+      "source": "Yahoo Finance",
+      "title": "These Stocks Could Post Big Moves After Nvidia Earnings - Yahoo Finance",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "NVDA",
+      "match": "name:\"Nvidia\"",
+      "pub": "2025-11-19T08:00:00+00:00",
+      "source": "Global News",
+      "title": "Why all eyes are on Nvidia amid jittery stock market - Global News",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "NVDA",
+      "match": "name:\"Nvidia\"",
+      "pub": "2025-08-25T07:00:00+00:00",
+      "source": "The Motley Fool",
+      "title": "Nvidia's Earnings on Aug. 27: What History Tells Us About Nvidia Stock's Post-Earnings-Release Moves - The Motley Fool",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "NVDA",
+      "match": "name:\"Nvidia\"",
+      "pub": "2025-11-13T08:00:00+00:00",
+      "source": "Reuters",
+      "title": "Wall Street tumbles as Nvidia slides, investors fret that Fed may slow rate cuts - Reuters",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "NVDA",
+      "match": "name:\"Nvidia\"",
+      "pub": "2025-11-14T08:00:00+00:00",
+      "source": "Reuters",
+      "title": "Wall Street ends mixed; traders look to Nvidia report - Reuters",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "NVDA",
+      "match": "name:\"Nvidia\"",
+      "pub": "2025-11-11T08:00:00+00:00",
+      "source": "Bloomberg.com",
+      "title": "Stock Rally Falters as Nvidia Sinks on Stake Sale: Markets Wrap - Bloomberg.com",
+      "opinion": false,
+      "status": "added"
+    },
+    {
+      "ticker": "NVDA",
+      "match": "name:\"Nvidia\"",
+      "pub": "2025-11-19T08:00:00+00:00",
+      "source": "Reuters",
+      "title": "Wall Street indexes end rocky session higher; Nvidia gains after hours - Reuters",
+      "opinion": false,
+      "status": "added"
+    },
+    {
+      "ticker": "NVDA",
+      "match": "name:\"Nvidia\"",
+      "pub": "2025-12-26T08:00:00+00:00",
+      "source": "Investor's Business Daily",
+      "title": "Dow Jones Futures Fall After Christmas; Nvidia's Big AI Deal - Investor's Business Daily",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "NVDA",
+      "match": "name:\"Nvidia\"",
+      "pub": "2025-11-17T08:00:00+00:00",
+      "source": "Yahoo Finance",
+      "title": "Nvidia and 19 Other Stocks Now Make Up 50% of the S&P 500. Here's What It Means for Your Investment Portfolio. - Yahoo Finance",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "NVDA",
+      "match": "name:\"Nvidia\"",
+      "pub": "2025-11-19T08:00:00+00:00",
+      "source": "Bloomberg.com",
+      "title": "Stocks Rally Late After Nvidia’s Blowout Outlook: Markets Wrap - Bloomberg.com",
+      "opinion": false,
+      "status": "added"
+    },
+    {
+      "ticker": "FOR",
+      "match": "symbol",
+      "pub": "2025-12-11T08:00:00+00:00",
+      "source": "Amgen",
+      "title": "FDA APPROVES UPLIZNA® FOR ADULTS WITH GENERALIZED MYASTHENIA GRAVIS - Amgen",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "LLY",
+      "match": "name:\"Eli Lilly\"",
+      "pub": "2025-09-17T07:00:00+00:00",
+      "source": "PharmExec.com",
+      "title": "FDA Sends Warning Letters to Novo Nordisk, Eli Lilly, and Hims Regarding Misleading Pharmaceutical Advertising - PharmExec.com",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "GLP",
+      "match": "symbol",
+      "pub": "2025-12-22T08:00:00+00:00",
+      "source": "Fierce Pharma",
+      "title": "Novo Nordisk wins FDA approval for Wegovy in a pill, introducing first oral GLP-1 option for obesity - Fierce Pharma",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "PANW",
+      "match": "name:\"Palo Alto Networks\"",
+      "pub": "2025-07-30T07:00:00+00:00",
+      "source": "Palo Alto Networks",
+      "title": "Palo Alto Networks Announces Agreement to Acquire CyberArk, the Identity Security Leader - Palo Alto Networks",
+      "opinion": false,
+      "status": "added"
+    },
+    {
+      "ticker": "PANW",
+      "match": "name:\"Palo Alto Networks\"",
+      "pub": "2025-07-22T07:00:00+00:00",
+      "source": "Palo Alto Networks",
+      "title": "Palo Alto Networks Completes Acquisition of Protect AI - Palo Alto Networks",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "RKLB",
+      "match": "name:\"Rocket Lab\"",
+      "pub": "2025-08-12T07:00:00+00:00",
+      "source": "Rocket Lab",
+      "title": "Rocket Lab Closes Acquisition of Geost, Expanding Its National Security Capabilities with Launch, Spacecraft, and Now Payloads - Rocket Lab",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "FOR",
+      "match": "symbol",
+      "pub": "2025-11-10T08:00:00+00:00",
+      "source": "Professional Women's Hockey League (PWHL)",
+      "title": "PWHL EXPANDS TAKEOVER TOUR FOR 2025-26 SEASON, FEATURING 16 NEUTRAL-SITE GAMES - Professional Women's Hockey League (PWHL)",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "NFLX",
+      "match": "name:\"Netflix\"",
+      "pub": "2025-12-05T08:00:00+00:00",
+      "source": "PBS",
+      "title": "Netflix to acquire Warner Bros. studio and streaming business for $72 billion - PBS",
+      "opinion": false,
+      "status": "added"
+    },
+    {
+      "ticker": "NFLX",
+      "match": "name:\"Netflix\"",
+      "pub": "2025-12-05T08:00:00+00:00",
+      "source": "CNBC",
+      "title": "Netflix to buy Warner Bros. film and streaming assets in $72 billion deal - CNBC",
+      "opinion": false,
+      "status": "added"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "window": [
+    "2012-01-01",
+    "2013-01-01"
+  ],
+  "headlines": 202,
+  "candidates": [
+    {
+      "ticker": "SMH",
+      "match": "symbol",
+      "pub": "2012-04-17T07:00:00+00:00",
+      "source": "SMH.com.au",
+      "title": "Beware the market darlings - SMH.com.au",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "HR",
+      "match": "symbol",
+      "pub": "2012-10-08T07:00:00+00:00",
+      "source": "HR Magazine",
+      "title": "Total earnings for directors of smaller firms increase by 5.7% - HR Magazine",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "CME",
+      "match": "symbol",
+      "pub": "2012-07-02T07:00:00+00:00",
+      "source": "S&P Global",
+      "title": "The McGraw-Hill Companies, CME Group Announce the Launch of S&P Dow Jones Indices - S&P Global",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "NOW",
+      "match": "symbol",
+      "pub": "2012-10-08T07:00:00+00:00",
+      "source": "Trinidad Express Newspapers",
+      "title": "NOW UP TO OIL COMPANIES - Trinidad Express Newspapers",
+      "opinion": false,
+      "status": "skip"
+    }
+  ]
+}

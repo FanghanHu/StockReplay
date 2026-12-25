@@ -53,6 +53,24 @@ rather than canonical publisher URLs, so `links` entries point at the publisher'
 own newsroom or press release where one is known. Older dates can return thin
 coverage for small-cap tickers.
 
+## Bulk news sweep
+
+`news_sweep.py` implements a different research strategy for low-impact
+coverage: instead of researching one ticker at a time, it pulls ~1000
+headlines per date period from Google News RSS, matches them against the
+project's ticker list, and queues candidates that are not already recorded.
+Periods are processed oldest first, and progress is tracked in
+`src/data/news_sweep.log`. See `sweep_candidates/readme.md` for the full
+workflow, candidate schema, and known limits.
+
+- `python tools/news_sweep.py pull --from YYYY-MM-DD --to YYYY-MM-DD [--limit N]` ?
+  pull one window and write candidates to `src/data/sweep_candidates/`.
+- `python tools/news_sweep.py status` ? show sweep progress.
+- `python tools/news_sweep.py report` ? count remaining candidates per ticker.
+
+The tool never writes to `*.events.json`; adding events is a deliberate review
+step so the events files stay curated.
+
 ## External source lookup
 
 `source_lookup.py` is the single entry point for the non-news sources used while

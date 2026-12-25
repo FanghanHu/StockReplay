@@ -1,0 +1,216 @@
+{
+  "window": [
+    "2026-01-01",
+    "2026-12-08"
+  ],
+  "headlines": 494,
+  "candidates": [
+    {
+      "ticker": "NVDA",
+      "match": "name:\"Nvidia\"",
+      "pub": "2026-11-13T08:00:00+00:00",
+      "source": "U.S. Bank",
+      "title": "What NVIDIA’s CEO change means for AI and the stock market - U.S. Bank",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "NVDA",
+      "match": "name:\"Nvidia\"",
+      "pub": "2026-11-12T08:00:00+00:00",
+      "source": "Investor's Business Daily",
+      "title": "Stock Market Today: Nasdaq Drops; Nvidia Slumps After CEO's Exit With Earnings Report On Tap - Investor's Business Daily",
+      "opinion": true,
+      "status": "added"
+    },
+    {
+      "ticker": "SMCI",
+      "match": "name:\"Super Micro\"",
+      "pub": "2026-10-21T07:00:00+00:00",
+      "source": "The Motley Fool",
+      "title": "Stock Market Today, Oct. 21: Super Micro Computer Raises Full-Year Revenue Guidance on Strong AI Demand - The Motley Fool",
+      "opinion": true,
+      "status": "added"
+    },
+    {
+      "ticker": "AMD",
+      "match": "symbol",
+      "pub": "2026-11-03T08:00:00+00:00",
+      "source": "Yahoo Finance",
+      "title": "AMD gains 4% as revenue guidance top estimates amid strong AI chip demand - Yahoo Finance",
+      "opinion": false,
+      "status": "added"
+    },
+    {
+      "ticker": "SMCI",
+      "match": "name:\"Super Micro\"",
+      "pub": "2026-10-21T07:00:00+00:00",
+      "source": "Reuters",
+      "title": "Nasdaq leads Wall Street gains as SpaceX, Super Micro boost AI sentiment - Reuters",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "TSLA",
+      "match": "name:\"Elon Musk\"",
+      "pub": "2026-10-22T07:00:00+00:00",
+      "source": "Fortune",
+      "title": "Markets sell off worldwide as further conflict looms in the Middle East and Elon Musk cuts capex guidance - Fortune",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "MSFT",
+      "match": "name:\"Microsoft\"",
+      "pub": "2026-10-26T07:00:00+00:00",
+      "source": "Investor's Business Daily",
+      "title": "Dow Jones Futures: Elon Musk-Led Tesla Leads Market Higher; Amazon, Alphabet, Microsoft Earnings On Deck - Investor's Business Daily",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "TSLA",
+      "match": "name:\"Tesla\"",
+      "pub": "2026-10-26T07:00:00+00:00",
+      "source": "Investor's Business Daily",
+      "title": "Dow Jones Futures: Elon Musk-Led Tesla Leads Market Higher; Amazon, Alphabet, Microsoft Earnings On Deck - Investor's Business Daily",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "IT",
+      "match": "symbol",
+      "pub": "2026-10-30T07:00:00+00:00",
+      "source": "Reuters",
+      "title": "IT, earnings, tax-cut hopes power Indian shares to monthly gains - Reuters",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "NFLX",
+      "match": "name:\"Netflix\"",
+      "pub": "2026-10-22T07:00:00+00:00",
+      "source": "The Motley Fool",
+      "title": "Stock Market Today, Oct. 22: Netflix Rises as Investors Capitalize on Post-Earnings Sell-Off - The Motley Fool",
+      "opinion": true,
+      "status": "skip"
+    },
+    {
+      "ticker": "NVDA",
+      "match": "name:\"Nvidia\"",
+      "pub": "2026-11-16T08:00:00+00:00",
+      "source": "Reuters",
+      "title": "Wall Street ends sharply lower on AI jitters ahead of Nvidia results, Anthropic IPO - Reuters",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "NVDA",
+      "match": "name:\"Nvidia\"",
+      "pub": "2026-11-16T08:00:00+00:00",
+      "source": "Benzinga",
+      "title": "Stock Market Today: Dow Jones, S&P 500, Nasdaq 100 Futures Trade Fall as Scott Bessent Presses Nvidia Ove - Benzinga",
+      "opinion": true,
+      "status": "skip"
+    },
+    {
+      "ticker": "AMD",
+      "match": "symbol",
+      "pub": "2026-11-04T08:00:00+00:00",
+      "source": "TradingView",
+      "title": "Stock Market Today: Dow Jones, S&P 500, Nasdaq 100 Futures Rise as Democrats Take Control of Congress—AMD, AMGN, NVO in Focus (UPDATED) - TradingView",
+      "opinion": true,
+      "status": "skip"
+    },
+    {
+      "ticker": "SPY",
+      "match": "name:\"S&P 500 ETF\"",
+      "pub": "2026-09-21T07:00:00+00:00",
+      "source": "Nasdaq",
+      "title": "Investing $150 per Month in This S&P 500 ETF Could Grow Into $300,000 Over 30 Years. Here's the Math. - Nasdaq",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "NVDA",
+      "match": "name:\"Nvidia\"",
+      "pub": "2026-11-13T08:00:00+00:00",
+      "source": "Benzinga",
+      "title": "Stock Market Today: Dow Jones, S&P 500, Nasdaq 100 Futures Rise as Nvidia CEO Exit Remains in Focus— CSC - Benzinga",
+      "opinion": true,
+      "status": "skip"
+    },
+    {
+      "ticker": "AVGO",
+      "match": "name:\"Broadcom\"",
+      "pub": "2026-08-19T07:00:00+00:00",
+      "source": "The Motley Fool",
+      "title": "Broadcom Drags the Nasdaq While the Dow and S&P 500 Climb - The Motley Fool",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "LLY",
+      "match": "name:\"Eli Lilly\"",
+      "pub": "2026-08-04T07:00:00+00:00",
+      "source": "Reuters",
+      "title": "Eli Lilly to offer early access to next-gen obesity drug to some patients - Reuters",
+      "opinion": false,
+      "status": "added"
+    },
+    {
+      "ticker": "LLY",
+      "match": "name:\"Eli Lilly\"",
+      "pub": "2026-08-07T07:00:00+00:00",
+      "source": "LiveNOW from FOX",
+      "title": "Eli Lilly offers new weight loss drug to some patients before FDA approval - LiveNOW from FOX",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "GLP",
+      "match": "symbol",
+      "pub": "2026-08-18T07:00:00+00:00",
+      "source": "MedCity News",
+      "title": "Amylyx Plans FDA Filing After GLP-1 Drug Hits Trial Goals in Rare Metabolic Condition - MedCity News",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "NOK",
+      "match": "name:\"Nokia\"",
+      "pub": "2026-10-01T07:00:00+00:00",
+      "source": "Nokia",
+      "title": "Inseego completes acquisition of Nokia’s Fixed Wireless Access business - Nokia",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "TSLA",
+      "match": "name:\"Tesla\"",
+      "pub": "2026-10-15T07:00:00+00:00",
+      "source": "Yahoo Finance",
+      "title": "Barclays Says a Tesla-SpaceX Merger Could Be Announced Before December - Yahoo Finance",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "TSLA",
+      "match": "name:\"Tesla\"",
+      "pub": "2026-10-19T07:00:00+00:00",
+      "source": "THE ELEC, Korea Electronics Industry Media",
+      "title": "SpaceX-Tesla Merger Could Be Announced by Early December, Barclays Says - THE ELEC, Korea Electronics Industry Media",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "TSLA",
+      "match": "name:\"Tesla\"",
+      "pub": "2026-11-12T08:00:00+00:00",
+      "source": "Investor's Business Daily",
+      "title": "Elon Musk Could Announce Tesla-SpaceX Merger By December: Report - Investor's Business Daily",
+      "opinion": false,
+      "status": "skip"
+    }
+  ]
+}

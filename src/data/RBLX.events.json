@@ -1,11 +1,47 @@
 [
     {
+        "time": "2021-11-08T21:30:00Z",
+        "Title": "Roblox soars 42% after reporting that third-quarter revenue doubled",
+        "summary": "Roblox reported third-quarter results with revenue that doubled year-over-year and daily active users reaching 47 million, and the shares rose 42.2% to $109.52 the next session on 93.5 million shares, the largest one-day gain in the company's history as a public company. The results confirmed that the platform had emerged from the pandemic boost stronger rather than weaker, with bookings up 92% and the company raising its full-year guidance. The advance was partially given back the next session in a volatile week for the stock, but the quarter reset the growth expectations that would govern the stock through 2022.",
+        "importance": "high",
+        "links": [
+            "https://www.cnbc.com/2021/11/08/roblox-soars-as-it-reports-that-revenue-doubled-in-third-quarter.html"
+        ]
+    },
+    {
+        "time": "2021-12-15T14:30:00Z",
+        "Title": "Roblox sinks 9% after reporting lower-than-expected November user numbers",
+        "summary": "Roblox disclosed that its daily active users grew more slowly than expected in November, and the shares fell 9.0% to $97.95 on 43 million shares, the heaviest volume in a month. The report came as the company faced a short-seller campaign questioning the durability of its post-pandemic user growth, and the soft engagement data fed the argument that the platform's engagement metrics were normalising rather than compounding. The decline extended 2.8% the next session before rebounding 7.6%, as the company reaffirmed its bookings guidance.",
+        "importance": "medium",
+        "links": [
+            "https://www.cnbc.com/2021/12/15/roblox-stock-dips-on-lower-than-expected-november-user-numbers.html"
+        ]
+    },
+    {
         "time": "2022-02-16T13:30:00Z",
         "Title": "Roblox craters 27% after Q4 2021 results miss expectations",
         "summary": "Roblox reported Q4 2021 results after the close on February 15 that were worse than expected, and the stock sank about 26.5% on February 16 on roughly 95 million shares, its worst session in years. Headlines described the metaverse maker's results as a miss versus Wall Street expectations. The drop came one day after the stock had rallied about 7% to a local high, and it extended a brutal stretch for high-growth gaming names in the 2022 tech selloff.",
         "importance": "critical",
         "links": [
             "https://ir.roblox.com/"
+        ]
+    },
+    {
+        "time": "2022-05-11T13:30:00Z",
+        "Title": "Roblox climbs 3% then 19% and 15% as first-quarter results ease growth fears",
+        "summary": "Roblox reported first-quarter 2022 results that initially dipped the stock, but the shares closed up 3.4% and then gained 19.2% and 15.4% over the following two sessions on volume of 95 million and 57 million shares. The quarter showed bookings of $713 million, up 44% year-over-year, and the company reaffirmed its full-year bookings guidance despite a tougher macro environment for gaming and advertising. The multi-day rally suggested the market had underappreciated the durability of the platform's engagement metrics, with daily active users still growing 23% year-over-year.",
+        "importance": "medium",
+        "links": [
+            "https://www.cnbc.com/2022/05/11/roblox-stock-closes-up-after-initial-earnings-dip.html"
+        ]
+    },
+    {
+        "time": "2022-11-09T14:30:00Z",
+        "Title": "Roblox sinks 21% after reporting a bigger-than-expected third-quarter loss",
+        "summary": "Roblox reported third-quarter results with a net loss wider than analysts expected and bookings that missed the high end of guidance, and the shares fell 21.0% to $30.92 on 46 million shares. The company attributed the shortfall to softer user spending in older demographics and a decline in bookings from its LuBuS virtual-item marketplace. The decline was the worst session of the year for the stock and erased the gains from the prior quarter's beat, as investors questioned whether the platform's growth model depended too heavily on a young user base with discretionary spending.",
+        "importance": "high",
+        "links": [
+            "https://www.cnbc.com/2022/11/09/roblox-shares-sink-after-reporting-bigger-loss-than-expected.html"
         ]
     },
     {

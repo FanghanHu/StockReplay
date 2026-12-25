@@ -46,6 +46,16 @@
         ]
     },
     {
+        "time": "2015-04-13T07:00:00Z",
+        "Title": "Nokia agrees to a $16.6 billion takeover of Alcatel-Lucent",
+        "summary": "Nokia announced it would acquire French rival Alcatel-Lucent for $16.6 billion in an all-stock deal, creating the world's largest telecommunications equipment maker and combining the two former leaders in mobile networks. The shares fell 4.1% to $6.04 the next session on 80 million shares as investors questioned the deal price, Nokia's negotiating leverage after two years of share losses to Huawei and Ericsson, and the integration risk of merging two loss-making networks businesses. The merger would eventually close in 2016 and reshape the industry, but the announcement itself was received as a costly bet to consolidate a market Nokia was already losing.",
+        "importance": "low",
+        "links": [
+            "https://www.nytimes.com/2015/04/15/business/deal-of-the-day-nokia-agrees-to-buy-alcatel-lucent-for-16-6-billion.html",
+            "https://nokia.com"
+        ]
+    },
+    {
         "time": "2015-04-30T13:30:00Z",
         "Title": "Nokia drops 12% as quarterly profit comes in well below forecasts",
         "summary": "Nokia's first-quarter report showed profits well below analyst forecasts in its main telecom network equipment business, and the shares fell about 12%, dragging European indices toward their first monthly fall of the year. The miss underlined that the post-Microsoft Nokia was still exposed to a carrier capex downturn. Volume was roughly triple the recent average.",

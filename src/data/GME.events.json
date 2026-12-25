@@ -1,5 +1,15 @@
 [
     {
+        "time": "2021-01-25T14:30:00Z",
+        "Title": "GameStop explodes 18% then 93% and 135% in three sessions as a short squeeze begins",
+        "summary": "Reddit-driven retail traders piled into heavily shorted GameStop, and the shares rose 18.2% to $19.20 on 711 million shares on 25 January, then 92.7% to $36.99 on 26 January, then 134.9% to $86.88 on 27 January, a gain of more than 350% in three sessions. The squeeze forced hedge funds that had shorted the video-game retailer to buy back shares at any price, and trading was halted dozens of times. The peak on 27 January was followed by a 44.3% crash the next session as brokerages including Robinhood restricted buying, and the shares gave back most of the advance over the following week. The episode became the defining meme-stock event and a test of market structure.",
+        "importance": "critical",
+        "links": [
+            "https://www.cnbc.com/2021/01/28/gamestop-stock-price.html",
+            "https://www.reuters.com/markets/us/gamestop-sorries-retail-traders-slam-into-wall-street-2021-01-27/"
+        ]
+    },
+    {
         "time": "2022-03-22T14:30:00Z",
         "Title": "GameStop surges 43% in a week as meme-stock traders regroup",
         "summary": "GameStop rose about 43% between March 22 and March 30, 2022, its biggest weekly run in months. MarketWatch noted the stock showed rare resiliency on its way to the longest win streak in more than four years, and Shacknews reported over 24 million shares traded in a single day. The move was the first serious squeeze attempt of 2022 as retail traders re-tested GameStop's heavy short interest after January's fade.",

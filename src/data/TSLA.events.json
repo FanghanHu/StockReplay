@@ -56,6 +56,15 @@
         ]
     },
     {
+        "time": "2016-07-31T13:30:00Z",
+        "Title": "Tesla agrees to acquire SolarCity in a $2.6 billion all-stock deal",
+        "summary": "Tesla announced it would acquire SolarCity, the solar installation company co-founded by Elon Musk's cousins, for $2.6 billion in stock, a vertical integration that would combine Tesla's Powerwall battery with SolarCity's rooftop leasing business. The shares fell 2.0% to $15.33 on 60 million shares the next session as investors questioned the related-party nature of the deal, SolarCity's mounting debt, and the combined capital requirements. The merger was approved by shareholders in November 2016 and closed later that year, making Tesla a single-source provider of home energy storage and solar.",
+        "importance": "low",
+        "links": [
+            "https://www.cnbc.com/2016/08/01/tesla-to-buy-solarcity-in-2point6-billion-stock-deal.html"
+        ]
+    },
+    {
         "time": "2018-08-02T13:30:00Z",
         "Title": "Tesla jumps 16% as Musk says he has 'funding secured' to take it private",
         "summary": "Tesla rose 16.2% on 2 August 2018, from $20.06 to $23.30, on 348 million shares, after Elon Musk tweeted that he had secured funding to take the company private at $420 a share. The tweet came a day after an earnings call on which he apologised for the pace of his commentary. The SEC sued him days later for securities fraud; he paid a $20 million fine and stepped down as chairman, and the shares gave back the gain.",
@@ -169,6 +178,16 @@
         ]
     },
     {
+        "time": "2020-11-16T21:30:00Z",
+        "Title": "Tesla surges 8% and 10% in two sessions after S&P 500 inclusion is announced",
+        "summary": "S&P Dow Jones Indices announced that Tesla would join the S&P 500, replacing Apartment Investment and Management, and the shares rose 8.2% to $147.20 the next session and another 10.2% to $162.21 the day after, on combined volume of nearly 420 million shares. Index funds were required to buy the stock before the 21 December effective date, and the announcement triggered a wave of front-running and momentum buying that extended an already parabolic advance. The inclusion made Tesla the largest addition in the index's history at the time and the most heavily shorted stock in the United States, setting up a classic short squeeze.",
+        "importance": "medium",
+        "links": [
+            "https://www.aljazeera.com/economy/2020/11/16/tesla-shares-up-12-percent-as-automaker-zooms-to-join-s-p-500",
+            "https://www.cnbc.com/2020/11/16/tesla-to-join-the-s-and-p-500.html"
+        ]
+    },
+    {
         "time": "2020-12-11T13:30:00Z",
         "Title": "Tesla's S&P 500 inclusion lifts the stock past $200 a share",
         "summary": "Tesla was added to the S&P 500 on 21 December 2020, replacing Apartment Investment and Management, and the shares climbed through December to close the year at $235. It was the largest one-year gain in the company's history. A $5 billion share sale announced on 8 December funded the balance-sheet repair that had been the main bear argument all year.",
@@ -176,6 +195,25 @@
         "links": [
             "https://en.wikipedia.org/wiki/S%26P_500_Index",
             "https://en.wikipedia.org/wiki/Tesla,_Inc."
+        ]
+    },
+    {
+        "time": "2021-12-13T14:30:00Z",
+        "Title": "Tesla falls 5% as Musk sells another $906.5 million of stock",
+        "summary": "Elon Musk sold another $906.5 million of Tesla shares, part of a programme to raise cash for the tax bill triggered by his 2018 compensation package, and the shares fell 5.0% to $322.14 on 79 million shares. The sale was one of several tranches Musk executed in November and December 2021, by which point he had sold roughly $16.7 billion of stock. Each tranche weighed on the shares and fed a broader debate about whether the founder's selling was a signal about the stock's valuation, even though the sales were contractually scheduled.",
+        "importance": "low",
+        "links": [
+            "https://www.cnbc.com/2021/12/13/elon-musk-sells-another-906point5-million-worth-of-tesla-shares.html"
+        ]
+    },
+    {
+        "time": "2023-05-25T13:30:00Z",
+        "Title": "Tesla gains as Musk's Neuralink wins FDA approval for human brain-implant trials",
+        "summary": "Neuralink, the brain-computer interface company led by Tesla CEO Elon Musk, announced that the FDA had approved its investigational new drug application to begin human trials of its brain implant, and Tesla shares rose 0.9% on the announcement day and 4.7% to $193.17 the next session. The approval cleared the path for the first human implants of a device that Musk had said could eventually treat paralysis, blindness and other neurological conditions. The advance was modest relative to Tesla's size, but it reinforced the narrative that Musk's companies were extending into frontier technology beyond electric vehicles.",
+        "importance": "low",
+        "links": [
+            "https://www.reuters.com/technology/musks-neuralink-wins-fda-approval-human-study-brain-implants-2023-05-25/",
+            "https://www.cnbc.com/2023/05/25/elon-musks-brain-implant-company-neuralink-announces-fda-approval-of-in-human-trials.html"
         ]
     },
     {

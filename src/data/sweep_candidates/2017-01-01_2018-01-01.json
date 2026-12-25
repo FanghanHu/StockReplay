@@ -1,0 +1,54 @@
+{
+  "window": [
+    "2017-01-01",
+    "2018-01-01"
+  ],
+  "headlines": 333,
+  "candidates": [
+    {
+      "ticker": "LULU",
+      "match": "name:\"Lululemon\"",
+      "pub": "2017-12-06T08:00:00+00:00",
+      "source": "Investor's Business Daily",
+      "title": "Lululemon Sees Strong Q4 Earnings After Q3 Beats; Ollie's Tops | Stock News & Stock Market Analysis - IBD - Investor's Business Daily",
+      "opinion": true,
+      "status": "skip"
+    },
+    {
+      "ticker": "CME",
+      "match": "symbol",
+      "pub": "2017-07-10T07:00:00+00:00",
+      "source": "CME Group",
+      "title": "Stock Index Spread Opportunities - CME Group",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "MSFT",
+      "match": "name:\"Microsoft\"",
+      "pub": "2017-06-29T07:00:00+00:00",
+      "source": "The Official Microsoft Blog",
+      "title": "Microsoft’s acquisition of Cloudyn will help Azure customers manage and optimize their cloud usage - The Official Microsoft Blog",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "AMZN",
+      "match": "name:\"Amazon's\"",
+      "pub": "2017-08-23T07:00:00+00:00",
+      "source": "Politico",
+      "title": "Federal antitrust regulators clear Amazon's Whole Foods purchase - Politico",
+      "opinion": false,
+      "status": "added"
+    },
+    {
+      "ticker": "FOR",
+      "match": "symbol",
+      "pub": "2017-02-13T08:00:00+00:00",
+      "source": "Egypt Oil & Gas",
+      "title": "COGENERATION IN REFINERIES: A STEP FORWARD FOR ENERGY EFFICIENCY - Egypt Oil & Gas",
+      "opinion": false,
+      "status": "skip"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "window": [
+    "2011-01-01",
+    "2012-01-01"
+  ],
+  "headlines": 169,
+  "candidates": [
+    {
+      "ticker": "NFLX",
+      "match": "name:\"Netflix\"",
+      "pub": "2011-01-27T08:00:00+00:00",
+      "source": "The Hollywood Reporter",
+      "title": "Netflix’s Stock Hits All-Time High - The Hollywood Reporter",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "MSFT",
+      "match": "name:\"Microsoft\"",
+      "pub": "2011-10-13T07:00:00+00:00",
+      "source": "Microsoft Source",
+      "title": "Microsoft Officially Welcomes Skype - Microsoft Source",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "MSFT",
+      "match": "name:\"Microsoft\"",
+      "pub": "2011-10-07T07:00:00+00:00",
+      "source": "The Official Microsoft Blog",
+      "title": "Weekend Reading: Oct. 7th Edition–European Commission Approves Skype Acquisition, Microsoft Announces a Slew of Live TV Partners for Xbox 360, plus Windows phone 7.5 and Hotmail - The Official Microsoft Blog",
+      "opinion": false,
+      "status": "skip"
+    }
+  ]
+}

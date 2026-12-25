@@ -1,0 +1,45 @@
+{
+  "window": [
+    "2009-01-01",
+    "2010-01-01"
+  ],
+  "headlines": 157,
+  "candidates": [
+    {
+      "ticker": "GOOG",
+      "match": "symbol",
+      "pub": "2009-04-17T07:00:00+00:00",
+      "source": "Seeking Alpha",
+      "title": "Google: Sales Slow, But Earnings Deliver (NASDAQ:GOOG) - Seeking Alpha",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "SPY",
+      "match": "symbol",
+      "pub": "2009-11-11T08:00:00+00:00",
+      "source": "Seeking Alpha",
+      "title": "Driving the S&P 500 Cash Index: SPY vs. ES - Seeking Alpha",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "ES",
+      "match": "symbol",
+      "pub": "2009-11-11T08:00:00+00:00",
+      "source": "Seeking Alpha",
+      "title": "Driving the S&P 500 Cash Index: SPY vs. ES - Seeking Alpha",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "NOK",
+      "match": "name:\"Nokia\"",
+      "pub": "2009-04-14T07:00:00+00:00",
+      "source": "Nokia",
+      "title": "Check Point Software Technologies' acquisition of Nokia's security appliance business completed - Nokia",
+      "opinion": false,
+      "status": "skip"
+    }
+  ]
+}

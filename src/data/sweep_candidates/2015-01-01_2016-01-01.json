@@ -1,0 +1,126 @@
+{
+  "window": [
+    "2015-01-01",
+    "2016-01-01"
+  ],
+  "headlines": 313,
+  "candidates": [
+    {
+      "ticker": "NVDA",
+      "match": "name:\"Nvidia\"",
+      "pub": "2015-02-11T08:00:00+00:00",
+      "source": "NVIDIA Newsroom",
+      "title": "NVIDIA Announces Financial Results for Fourth Quarter and Fiscal 2015 - NVIDIA Newsroom",
+      "opinion": false,
+      "status": "added"
+    },
+    {
+      "ticker": "SPY",
+      "match": "name:\"S&P 500 ETF\"",
+      "pub": "2015-06-24T07:00:00+00:00",
+      "source": "ETF Database",
+      "title": "SPY Alternatives: 9 Spinoffs of the Original S&P 500 ETF - ETF Database",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "SPY",
+      "match": "symbol",
+      "pub": "2015-06-24T07:00:00+00:00",
+      "source": "ETF Database",
+      "title": "Best and Worst S&P 500 Days of the Last 20 Years (SPY) - ETF Database",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "QQQ",
+      "match": "symbol",
+      "pub": "2015-06-24T07:00:00+00:00",
+      "source": "ETF Database",
+      "title": "Alternatives to the 20 Most Popular ETFs: QQQ, SPY, GLD - ETF Database",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "SPY",
+      "match": "symbol",
+      "pub": "2015-06-24T07:00:00+00:00",
+      "source": "ETF Database",
+      "title": "Alternatives to the 20 Most Popular ETFs: QQQ, SPY, GLD - ETF Database",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "SPY",
+      "match": "name:\"S&P 500 ETF\"",
+      "pub": "2015-04-30T07:00:00+00:00",
+      "source": "Seeking Alpha",
+      "title": "2x Daily Vs. 2x Monthly S&P 500 ETFs, And SSO Vs. DXSLX (Updated) - Seeking Alpha",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "META",
+      "match": "name:\"Instagram\"",
+      "pub": "2015-08-11T07:00:00+00:00",
+      "source": "Bloomberg",
+      "title": "Kim Kardashian's Instagram Got a Drug Company in Trouble With the FDA - Bloomberg",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "MSFT",
+      "match": "name:\"Microsoft\"",
+      "pub": "2015-11-09T08:00:00+00:00",
+      "source": "The Official Microsoft Blog",
+      "title": "Microsoft to acquire Secure Islands, a leader in data protection technology - The Official Microsoft Blog",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "MSFT",
+      "match": "name:\"Microsoft\"",
+      "pub": "2015-04-14T07:00:00+00:00",
+      "source": "The Official Microsoft Blog",
+      "title": "Microsoft acquires mobile business intelligence leader Datazen - The Official Microsoft Blog",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "MSFT",
+      "match": "name:\"Microsoft\"",
+      "pub": "2015-06-10T07:00:00+00:00",
+      "source": "The Official Microsoft Blog",
+      "title": "Microsoft acquires BlueStripe to help customers improve application visibility and management across the datacenter and cloud - The Official Microsoft Blog",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "MSFT",
+      "match": "name:\"Microsoft\"",
+      "pub": "2015-07-08T07:00:00+00:00",
+      "source": "The New York Times",
+      "title": "Cutting Jobs, Microsoft Turns Page on Nokia Deal (Published 2015) - The New York Times",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "NOK",
+      "match": "name:\"Nokia\"",
+      "pub": "2015-07-08T07:00:00+00:00",
+      "source": "The New York Times",
+      "title": "Cutting Jobs, Microsoft Turns Page on Nokia Deal (Published 2015) - The New York Times",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "NOK",
+      "match": "name:\"Nokia\"",
+      "pub": "2015-04-15T07:00:00+00:00",
+      "source": "The New York Times",
+      "title": "Nokia Agrees to $16.6 Billion Takeover of Alcatel-Lucent (Published 2015) - The New York Times",
+      "opinion": false,
+      "status": "added"
+    }
+  ]
+}

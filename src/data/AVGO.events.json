@@ -1,5 +1,14 @@
 [
     {
+        "time": "2019-08-08T13:30:00Z",
+        "Title": "Broadcom acquires Symantec's enterprise security business for $10.7 billion",
+        "summary": "Broadcom announced it would buy the enterprise security division of Symantec for $10.7 billion in cash and stock, the largest acquisition in the company's history and a bet that enterprise cybersecurity was moving from a product market to a subscription market. The shares rose 0.3% to $22.74 on the announcement day and gained a further 1.8% and 2.9% over the next two sessions as the market read the deal as accretive and as confirmation that Broadcom's infrastructure-software strategy was working. The acquisition gave Broadcom a recurring-revenue security business to sit alongside its networking and storage software portfolio.",
+        "importance": "low",
+        "links": [
+            "https://www.cnbc.com/2019/08/08/broadcom-to-buy-symantecs-enterprise-security-business-for-10point7-billion.html"
+        ]
+    },
+    {
         "time": "2026-02-06T14:30:00Z",
         "Title": "Broadcom rallies with chip stocks on Big Tech's AI spending plans",
         "summary": "Broadcom rose about 7% as hyperscaler capital-spending plans of roughly $650B lifted custom AI silicon suppliers. As the designer of application-specific chips for major cloud customers, Broadcom trades as a leveraged play on that spending. The move was sector-wide rather than driven by company disclosure.",

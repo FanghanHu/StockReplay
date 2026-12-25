@@ -1,0 +1,90 @@
+{
+  "window": [
+    "2021-01-01",
+    "2022-01-01"
+  ],
+  "headlines": 430,
+  "candidates": [
+    {
+      "ticker": "GME",
+      "match": "name:\"GameStop\"",
+      "pub": "2021-01-29T08:00:00+00:00",
+      "source": "CNBC",
+      "title": "Wall Street braces for bumpy trading in the week ahead as the GameStop short squeeze unfolds - CNBC",
+      "opinion": true,
+      "status": "added"
+    },
+    {
+      "ticker": "RBLX",
+      "match": "name:\"Roblox\"",
+      "pub": "2021-11-08T08:00:00+00:00",
+      "source": "CNBC",
+      "title": "Roblox soars as it reports that revenue doubled in third quarter - CNBC",
+      "opinion": false,
+      "status": "added"
+    },
+    {
+      "ticker": "CRWD",
+      "match": "name:\"CrowdStrike\"",
+      "pub": "2021-11-30T08:00:00+00:00",
+      "source": "The Motley Fool",
+      "title": "CrowdStrike Earnings: What to Watch - The Motley Fool",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "MSFT",
+      "match": "name:\"Microsoft\"",
+      "pub": "2021-03-29T07:00:00+00:00",
+      "source": "CNBC",
+      "title": "Dow slips more than 100 points from a record high, Apple and Microsoft lead losses - CNBC",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "GME",
+      "match": "name:\"GameStop\"",
+      "pub": "2021-09-01T07:00:00+00:00",
+      "source": "Business Insider",
+      "title": "Why GameStop's Soaring Stock Faces Uphill Battle to to Enter S&P 500 - Business Insider",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "MSFT",
+      "match": "name:\"Microsoft\"",
+      "pub": "2021-07-21T07:00:00+00:00",
+      "source": "The Official Microsoft Blog",
+      "title": "Microsoft acquires CloudKnox Security to offer unified privileged access and cloud entitlement management - The Official Microsoft Blog",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "MSFT",
+      "match": "name:\"Microsoft\"",
+      "pub": "2021-07-12T07:00:00+00:00",
+      "source": "Microsoft",
+      "title": "Microsoft acquired RiskIQ to strengthen cybersecurity of digital transformation and hybrid work - Microsoft",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "AG",
+      "match": "symbol",
+      "pub": "2021-09-16T07:00:00+00:00",
+      "source": "WATTPoultry.com",
+      "title": "Hauptgenossenschaft Nord AG, Team SE announce merger - WATTPoultry.com",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "MSFT",
+      "match": "name:\"Microsoft\"",
+      "pub": "2021-03-08T08:00:00+00:00",
+      "source": "CGMagazine",
+      "title": "Microsoft’s 7.5 billion Bethesda acquisition approved by the EU - CGMagazine",
+      "opinion": false,
+      "status": "skip"
+    }
+  ]
+}

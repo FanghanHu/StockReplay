@@ -1,0 +1,36 @@
+{
+  "window": [
+    "2010-01-01",
+    "2011-01-01"
+  ],
+  "headlines": 161,
+  "candidates": [
+    {
+      "ticker": "SMH",
+      "match": "symbol",
+      "pub": "2010-02-23T08:00:00+00:00",
+      "source": "SMH.com.au",
+      "title": "Buy the Rumour, Sell the fact. - SMH.com.au",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "SPY",
+      "match": "symbol",
+      "pub": "2010-03-18T07:00:00+00:00",
+      "source": "Seeking Alpha",
+      "title": "SPY's Longest Winning Streak in History (SPY) - Seeking Alpha",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "GOOG",
+      "match": "symbol",
+      "pub": "2010-02-19T08:00:00+00:00",
+      "source": "Seeking Alpha",
+      "title": "Motorola Finalizes Bitband Acquisition, Continues Reorganization Plans (GOOG) - Seeking Alpha",
+      "opinion": false,
+      "status": "skip"
+    }
+  ]
+}

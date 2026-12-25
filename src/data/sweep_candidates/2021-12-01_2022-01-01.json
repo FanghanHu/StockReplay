@@ -1,0 +1,63 @@
+{
+  "window": [
+    "2021-12-01",
+    "2022-01-01"
+  ],
+  "headlines": 100,
+  "candidates": [
+    {
+      "ticker": "NVDA",
+      "match": "name:\"Nvidia\"",
+      "pub": "2021-12-21T08:00:00+00:00",
+      "source": "The Motley Fool",
+      "title": "Will Nvidia Stock Fly or Fall in 2022? - The Motley Fool",
+      "opinion": true,
+      "status": "skip"
+    },
+    {
+      "ticker": "RBLX",
+      "match": "name:\"Roblox\"",
+      "pub": "2021-12-15T08:00:00+00:00",
+      "source": "CNBC",
+      "title": "Roblox stock dips on lower-than-expected November user numbers - CNBC",
+      "opinion": false,
+      "status": "added"
+    },
+    {
+      "ticker": "TSLA",
+      "match": "name:\"Tesla\"",
+      "pub": "2021-12-13T08:00:00+00:00",
+      "source": "CNBC",
+      "title": "Elon Musk sells another $906.5 million worth of Tesla shares - CNBC",
+      "opinion": false,
+      "status": "added"
+    },
+    {
+      "ticker": "NVDA",
+      "match": "name:\"Nvidia\"",
+      "pub": "2021-12-22T08:00:00+00:00",
+      "source": "Moomoo",
+      "title": "Dow Jones Surges As Nike Jumps On Earnings; Apple, Nvidia, Tesla Rebound - Moomoo",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "TSLA",
+      "match": "name:\"Tesla\"",
+      "pub": "2021-12-22T08:00:00+00:00",
+      "source": "Moomoo",
+      "title": "Dow Jones Surges As Nike Jumps On Earnings; Apple, Nvidia, Tesla Rebound - Moomoo",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "FOR",
+      "match": "symbol",
+      "pub": "2021-12-17T08:00:00+00:00",
+      "source": "Amgen",
+      "title": "FDA APPROVES TEZSPIRETM (TEZEPELUMAB-EKKO) IN THE U.S. FOR SEVERE ASTHMA - Amgen",
+      "opinion": false,
+      "status": "skip"
+    }
+  ]
+}

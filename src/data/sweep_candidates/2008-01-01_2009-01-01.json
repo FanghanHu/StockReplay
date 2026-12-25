@@ -1,0 +1,36 @@
+{
+  "window": [
+    "2008-01-01",
+    "2009-01-01"
+  ],
+  "headlines": 158,
+  "candidates": [
+    {
+      "ticker": "MSFT",
+      "match": "name:\"Microsoft\"",
+      "pub": "2008-02-01T08:00:00+00:00",
+      "source": "MPR News",
+      "title": "To take on Google, Microsoft bids $44.6B for Yahoo - MPR News",
+      "opinion": false,
+      "status": "added"
+    },
+    {
+      "ticker": "NOK",
+      "match": "name:\"Nokia\"",
+      "pub": "2008-06-17T07:00:00+00:00",
+      "source": "Nokia",
+      "title": "Nokia completes Trolltech acquisition - Nokia",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "NOK",
+      "match": "name:\"Nokia\"",
+      "pub": "2008-12-02T08:00:00+00:00",
+      "source": "CNET",
+      "title": "Nokia completes Symbian acquisition - CNET",
+      "opinion": false,
+      "status": "skip"
+    }
+  ]
+}

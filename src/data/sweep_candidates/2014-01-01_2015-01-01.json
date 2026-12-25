@@ -1,0 +1,63 @@
+{
+  "window": [
+    "2014-01-01",
+    "2015-01-01"
+  ],
+  "headlines": 276,
+  "candidates": [
+    {
+      "ticker": "UNH",
+      "match": "name:\"UnitedHealth\"",
+      "pub": "2014-01-08T08:00:00+00:00",
+      "source": "24/7 Wall St.",
+      "title": "The Bullish and Bearish Case for UnitedHealth in 2014 - 24/7 Wall St.",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "MSFT",
+      "match": "name:\"Microsoft\"",
+      "pub": "2014-04-11T07:00:00+00:00",
+      "source": "The Official Microsoft Blog",
+      "title": "Weekend Reading: April 11th Edition – Nokia Devices and Services acquisition approved in China, plus two awesome robot stories! - The Official Microsoft Blog",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "NOK",
+      "match": "name:\"Nokia\"",
+      "pub": "2014-04-11T07:00:00+00:00",
+      "source": "The Official Microsoft Blog",
+      "title": "Weekend Reading: April 11th Edition – Nokia Devices and Services acquisition approved in China, plus two awesome robot stories! - The Official Microsoft Blog",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "META",
+      "match": "name:\"WhatsApp\"",
+      "pub": "2014-04-10T07:00:00+00:00",
+      "source": "Reuters",
+      "title": "Facebook says WhatsApp deal cleared by FTC - Reuters",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "MSFT",
+      "match": "name:\"Microsoft\"",
+      "pub": "2014-04-25T07:00:00+00:00",
+      "source": "Business Insider",
+      "title": "Microsoft Closes Its $7.2 Billion Purchase Of Nokia - Business Insider",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "NOK",
+      "match": "name:\"Nokia\"",
+      "pub": "2014-04-25T07:00:00+00:00",
+      "source": "Business Insider",
+      "title": "Microsoft Closes Its $7.2 Billion Purchase Of Nokia - Business Insider",
+      "opinion": false,
+      "status": "skip"
+    }
+  ]
+}

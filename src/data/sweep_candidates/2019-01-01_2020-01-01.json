@@ -1,0 +1,63 @@
+{
+  "window": [
+    "2019-01-01",
+    "2020-01-01"
+  ],
+  "headlines": 389,
+  "candidates": [
+    {
+      "ticker": "TD",
+      "match": "symbol",
+      "pub": "2019-07-22T07:00:00+00:00",
+      "source": "CNBC",
+      "title": "Stocks making the biggest moves after hours: TD Ameritrade, Whirlpool, Acadia Pharmaceuticals and more - CNBC",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "MSFT",
+      "match": "name:\"Microsoft\"",
+      "pub": "2019-04-25T07:00:00+00:00",
+      "source": "CBS News",
+      "title": "Microsoft reaches $1 trillion market value for the first time - CBS News",
+      "opinion": false,
+      "status": "added"
+    },
+    {
+      "ticker": "AMD",
+      "match": "symbol",
+      "pub": "2019-12-30T08:00:00+00:00",
+      "source": "CNBC",
+      "title": "Apple and AMD were the best stocks of 2019 - CNBC",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "TSLA",
+      "match": "name:\"Tesla\"",
+      "pub": "2019-05-17T07:00:00+00:00",
+      "source": "The Motley Fool",
+      "title": "Stock Market News: Tesla Hits the Brakes; Will Starbucks Be a Trade-War Casualty? - The Motley Fool",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "AVGO",
+      "match": "name:\"Broadcom\"",
+      "pub": "2019-08-08T07:00:00+00:00",
+      "source": "CNBC",
+      "title": "Broadcom acquires Symantec's enterprise business for $10.7 billion - CNBC",
+      "opinion": false,
+      "status": "added"
+    },
+    {
+      "ticker": "MSFT",
+      "match": "name:\"Microsoft\"",
+      "pub": "2019-09-19T07:00:00+00:00",
+      "source": "JPT Homepage",
+      "title": "Emerson Accelerates Digital Transformation of Oil and Gas Industry With Cloud-Hosted Software Suite on Microsoft Azure - JPT Homepage",
+      "opinion": false,
+      "status": "skip"
+    }
+  ]
+}

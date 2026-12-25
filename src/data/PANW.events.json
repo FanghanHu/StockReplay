@@ -1,5 +1,24 @@
 [
     {
+        "time": "2020-11-11T14:30:00Z",
+        "Title": "Palo Alto Networks rises 4% on the intent to acquire cloud-security firm Expanse",
+        "summary": "Palo Alto Networks announced its intent to acquire Expanse, a security-exposure and attack-surface management vendor, for roughly $500 million, its first acquisition since the 2019 acquisition of Demium. The shares rose 4.2% to $42.13 on 7.1 million shares and extended the advance 2.7% and 7.7% over the following sessions as the market read the deal as an expansion into the cloud-security segment that was becoming the company's fastest-growing area. The acquisition closed in December 2020.",
+        "importance": "low",
+        "links": [
+            "https://www.paloaltonetworks.com/company/press/palo-alto-networks-announces-intent-to-acquire-expanse"
+        ]
+    },
+    {
+        "time": "2023-06-02T13:30:00Z",
+        "Title": "Palo Alto Networks is promoted to the S&P 500, replacing Dish Network",
+        "summary": "S&P Dow Jones Indices announced that Palo Alto Networks would join the S&P 500, replacing Dish Network, effective before the open on 6 June, and the shares rose 4.4% to $113.39 in the session before the effective date on 27.5 million shares, three times normal volume. The promotion recognised the company's scale after years of rapid growth in next-generation security and its transition to a subscription model. Index funds were required to buy the stock, and the advance carried into the inclusion day before giving back part of the gain.",
+        "importance": "low",
+        "links": [
+            "https://www.marketwatch.com/story/palo-alto-networks-promoted-to-s-p-500-replacing-dish-network-2023-06-02",
+            "https://www.investors.com/news/technology/palo-alto-networks-stock-joins-sp-500/"
+        ]
+    },
+    {
         "time": "2023-08-21T14:30:00Z",
         "Title": "Palo Alto rallies 15% on fiscal 2023 Q4 beat",
         "summary": "Palo Alto Networks beat analyst expectations for its fiscal 2023 fourth quarter and, after an ill-timed Friday afternoon report, the stock sparked a relief rally, climbing about 14.8% on August 21. Bloomberg framed the after-hours announcement as the trigger for the sector-wide bounce. The jump ended a multi-week slide that had included a 6% drop in early August.",
@@ -26,6 +45,15 @@
         "importance": "medium",
         "links": [
             "https://investors.paloaltonetworks.com/"
+        ]
+    },
+    {
+        "time": "2025-07-30T13:30:00Z",
+        "Title": "Palo Alto Networks sinks 5.6% on the agreement to acquire CyberArk for $25 billion",
+        "summary": "Palo Alto Networks announced it would acquire CyberArk, the identity-security vendor, for roughly $25 billion in a mix of cash and stock, the largest acquisition in the company's history. The shares fell 5.6% to $183.08 on 83 million shares, the heaviest volume in months, and dropped another 5.2% the next session, as investors questioned the premium paid, the dilution from the stock component, and the leverage Palo Alto would take on to fund a cash portion of a deal this size. The market's reaction was unusually negative for an acquisition by a company trading at a premium multiple, and the shares gave back roughly 12% over four sessions before stabilising.",
+        "importance": "high",
+        "links": [
+            "https://www.paloaltonetworks.com/company/press/palo-alto-networks-announces-agreement-to-acquire-cyberark"
         ]
     },
     {

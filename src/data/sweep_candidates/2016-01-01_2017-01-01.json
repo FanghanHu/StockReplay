@@ -1,0 +1,135 @@
+{
+  "window": [
+    "2016-01-01",
+    "2017-01-01"
+  ],
+  "headlines": 329,
+  "candidates": [
+    {
+      "ticker": "HAS",
+      "match": "name:\"Hasbro\"",
+      "pub": "2016-07-18T07:00:00+00:00",
+      "source": "Investor's Business Daily",
+      "title": "Hasbro Earnings Top On Disney Toys, But What's The Matter With Boys? - Investor's Business Daily",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "SPY",
+      "match": "name:\"S&P 500 ETF\"",
+      "pub": "2016-11-18T16:22:54+00:00",
+      "source": "Yahoo Finance",
+      "title": "SPY Interactive Stock Chart | State Street SPDR S&P 500 ETF T Stock - Yahoo Finance",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "MSFT",
+      "match": "name:\"Microsoft\"",
+      "pub": "2016-06-13T07:00:00+00:00",
+      "source": "Microsoft Source",
+      "title": "Microsoft to acquire LinkedIn - Microsoft Source",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "TSLA",
+      "match": "name:\"Tesla\"",
+      "pub": "2016-11-17T08:00:00+00:00",
+      "source": "Utility Dive",
+      "title": "Tesla, SolarCity merger approved with 85% shareholder support - Utility Dive",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "TSLA",
+      "match": "name:\"Tesla\"",
+      "pub": "2016-08-01T07:00:00+00:00",
+      "source": "CNBC",
+      "title": "Tesla to buy SolarCity in $2.6 billion stock deal - CNBC",
+      "opinion": false,
+      "status": "added"
+    },
+    {
+      "ticker": "MSFT",
+      "match": "name:\"Microsoft\"",
+      "pub": "2016-12-08T08:00:00+00:00",
+      "source": "The Official Microsoft Blog",
+      "title": "Microsoft and LinkedIn begin journey to empower professionals around the world to achieve more - The Official Microsoft Blog",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "MSFT",
+      "match": "name:\"Microsoft\"",
+      "pub": "2016-08-22T07:00:00+00:00",
+      "source": "The Official Microsoft Blog",
+      "title": "Microsoft acquisition of Genee to accelerate intelligent experiences in Office 365 - The Official Microsoft Blog",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "TSLA",
+      "match": "name:\"Tesla\"",
+      "pub": "2016-08-01T07:00:00+00:00",
+      "source": "Utility Dive",
+      "title": "Tesla agrees to $2.6B price tag for SolarCity merger - Utility Dive",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "TSLA",
+      "match": "name:\"Tesla\"",
+      "pub": "2016-11-17T08:00:00+00:00",
+      "source": "CNBC",
+      "title": "Tesla and SolarCity merger gets approval from shareholders - CNBC",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "TSLA",
+      "match": "name:\"Tesla\"",
+      "pub": "2016-11-17T08:00:00+00:00",
+      "source": "WSJ",
+      "title": "Tesla, SolarCity Merger Gets Shareholder Approval - WSJ",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "MSFT",
+      "match": "name:\"Microsoft\"",
+      "pub": "2016-06-13T07:00:00+00:00",
+      "source": "The New York Times",
+      "title": "Microsoft Buys LinkedIn for $26.2 Billion, Reasserting Its Muscle (Published 2016) - The New York Times",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "MSFT",
+      "match": "name:\"Microsoft\"",
+      "pub": "2016-06-13T07:00:00+00:00",
+      "source": "Business Insider",
+      "title": "MICROSOFT BUYS LINKEDIN FOR $26.2 BILLION - Business Insider",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "FOR",
+      "match": "symbol",
+      "pub": "2016-06-13T07:00:00+00:00",
+      "source": "Business Insider",
+      "title": "MICROSOFT BUYS LINKEDIN FOR $26.2 BILLION - Business Insider",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "MSFT",
+      "match": "name:\"Microsoft\"",
+      "pub": "2016-06-13T07:00:00+00:00",
+      "source": "CNBC",
+      "title": "Microsoft to buy LinkedIn for $26.2 billion; LNKD shares jump 47% - CNBC",
+      "opinion": false,
+      "status": "added"
+    }
+  ]
+}

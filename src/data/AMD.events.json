@@ -194,6 +194,16 @@
         ]
     },
     {
+        "time": "2026-11-04T21:30:00Z",
+        "Title": "AMD sinks 18% after third-quarter results reveal a $1 billion charge tied to the OpenAI and Meta chip deals",
+        "summary": "AMD reported third-quarter results that beat on revenue and earnings, with datacentre revenue up 97% year-over-year, but the company disclosed a roughly $1 billion quarterly charge connected to its chip supply agreements with OpenAI and Meta, and the shares fell 17.7% to $402.51 on 133 million shares the next session. The charge reflected the cost of honouring below-market supply commitments made to secure the deals, and the market read it as evidence that AMD's AI growth was being bought at a margin cost. The decline was partially reversed over the following two sessions, with the shares gaining 11.6% and 13.4% as analysts argued the charge was one-time and the underlying demand durable.",
+        "importance": "high",
+        "links": [
+            "https://www.reuters.com/technology/amds-openai-meta-chip-deals-trigger-1-billion-quarterly-charge-2026-11-04/",
+            "https://www.barrons.com/articles/amd-stock-earnings-ai-chips-2026-11-04"
+        ]
+    },
+    {
         "time": "2026-11-20T14:30:00Z",
         "Title": "Broad market correction hits chip stocks",
         "summary": "The S&P 500 entered correction territory amid a multi-session sell-off driven by AI funding concerns, defensive positioning and a stretch below every Wall Street year-end target. AMD fell with the sector, extending losses that had begun in late October. The index recorded its longest losing streak since February 2020.",

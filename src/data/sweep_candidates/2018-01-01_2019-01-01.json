@@ -1,0 +1,90 @@
+{
+  "window": [
+    "2018-01-01",
+    "2019-01-01"
+  ],
+  "headlines": 403,
+  "candidates": [
+    {
+      "ticker": "COST",
+      "match": "name:\"Costco\"",
+      "pub": "2018-12-14T08:00:00+00:00",
+      "source": "CNBC",
+      "title": "Costco's shares sink more than 6% after more grocery competition leads to earnings miss - CNBC",
+      "opinion": false,
+      "status": "added"
+    },
+    {
+      "ticker": "NOW",
+      "match": "name:\"ServiceNow\"",
+      "pub": "2018-10-24T07:00:00+00:00",
+      "source": "Investor's Business Daily",
+      "title": "ServiceNow Stock Up As Earnings Beat, Billings Outlook Light - Investor's Business Daily",
+      "opinion": false,
+      "status": "added"
+    },
+    {
+      "ticker": "NYT",
+      "match": "name:\"New York Times Co\"",
+      "pub": "2018-02-08T08:00:00+00:00",
+      "source": "CNBC",
+      "title": "New York Times Co. shares soar on earnings beat as digital subscriptions surge - CNBC",
+      "opinion": false,
+      "status": "added"
+    },
+    {
+      "ticker": "NFLX",
+      "match": "name:\"Netflix\"",
+      "pub": "2018-02-06T08:00:00+00:00",
+      "source": "www.vox.com",
+      "title": "Netflix, Amazon, Tesla, Facebook and Google are all performing better than the Dow or the S&P 500 for the year - www.vox.com",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "TSLA",
+      "match": "name:\"Tesla\"",
+      "pub": "2018-02-06T08:00:00+00:00",
+      "source": "www.vox.com",
+      "title": "Netflix, Amazon, Tesla, Facebook and Google are all performing better than the Dow or the S&P 500 for the year - www.vox.com",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "MSFT",
+      "match": "name:\"Microsoft\"",
+      "pub": "2018-10-26T07:00:00+00:00",
+      "source": "The Official Microsoft Blog",
+      "title": "Microsoft completes GitHub acquisition - The Official Microsoft Blog",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "MSFT",
+      "match": "name:\"Microsoft\"",
+      "pub": "2018-06-04T07:00:00+00:00",
+      "source": "The Official Microsoft Blog",
+      "title": "Microsoft + GitHub = Empowering Developers - The Official Microsoft Blog",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "MSFT",
+      "match": "name:\"Microsoft\"",
+      "pub": "2018-11-14T08:00:00+00:00",
+      "source": "The Official Microsoft Blog",
+      "title": "Microsoft to acquire XOXCO, bringing together leading bot development communities to help advance conversational AI - The Official Microsoft Blog",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "MSFT",
+      "match": "name:\"Microsoft\"",
+      "pub": "2018-06-05T07:00:00+00:00",
+      "source": "Microsoft Source",
+      "title": "Microsoft to acquire GitHub for $7.5 billion – Microsoft Malaysia News Center - Microsoft Source",
+      "opinion": false,
+      "status": "added"
+    }
+  ]
+}

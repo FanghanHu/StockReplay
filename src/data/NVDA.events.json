@@ -54,6 +54,15 @@
         ]
     },
     {
+        "time": "2015-02-11T21:30:00Z",
+        "Title": "Nvidia posts record fourth-quarter revenue as the datacentre business begins to grow",
+        "summary": "Nvidia reported fourth-quarter and full-year fiscal 2015 results with record revenue of $3.6 billion, up 5% year-over-year, driven by a first full year of growth in its datacentre and graphics businesses for professional workstations. The shares rose 6.0% to $0.53 on over 676 million shares the next session as the market digested the confirmation that the gaming slump had bottomed and the Tesla-based GPU line was finding a commercial audience. Full-year net income of $364 million was roughly flat with the prior year as heavy investment in the next-generation chip architecture compressed margins. The quarter marked the turning point after two years of declining results.",
+        "importance": "low",
+        "links": [
+            "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-fourth-quarter-and-fiscal-2015"
+        ]
+    },
+    {
         "time": "2015-11-06T20:20:00Z",
         "Title": "Nvidia jumps 13% as datacentre revenue starts to offset the gaming slump",
         "summary": "Nvidia rose 13.4% on 6 November 2015, from $0.67 to $0.76, after a third-quarter report that showed the datacentre business growing fast enough to cushion a flat gaming segment. The company also raised its dividend and authorised a buyback. The print marked the beginning of the re-rating that turned Nvidia from a graphics-card supplier into an AI infrastructure company, though the shares still spent most of 2016 below that level.",
@@ -137,6 +146,64 @@
         ]
     },
     {
+        "time": "2022-05-25T21:30:00Z",
+        "Title": "Nvidia rises 5% and 5% more over two sessions on first-quarter results that beat despite a gaming guidance cut",
+        "summary": "Nvidia reported first-quarter fiscal 2023 results with revenue of $7.2 billion, above consensus, and datacentre revenue that set a record, but the company guided second-quarter revenue down on a cut to its gaming guidance as channel inventory normalised. The shares rose 5.1% to $16.88 on the earnings day and a further 5.2% and 5.4% over the next two sessions on combined volume of nearly 2.5 billion shares, as the market focused on the datacentre strength and the fact that the gaming cut was less severe than feared. The advance capped a sharp two-day rebound after the stock had fallen 4.4% ahead of the print.",
+        "importance": "medium",
+        "links": [
+            "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-first-quarter-fiscal-2023"
+        ]
+    },
+    {
+        "time": "2023-05-24T21:30:00Z",
+        "Title": "Nvidia explodes 24% on first-quarter results and guidance that Wall Street called a once-in-a-generation beat",
+        "summary": "Nvidia reported first-quarter fiscal 2024 results with revenue of $7.19 billion, up 262% year-over-year, and guided second-quarter revenue to $11 billion, far above consensus, as datacentre demand for the Hopper GPU architecture exploded on generative-AI training workloads. The shares rose 24.4% to $37.80 on over 1.5 billion shares, the largest one-day gain in the company's history in dollar terms, and Wall Street analysts called the guidance a once-in-a-generation beat. The quarter marked the inflection point at which Nvidia's datacentre business stopped being a gaming-adjacent line and became the largest AI infrastructure franchise in the market, and the shares gained a further 2.5% and 3.0% over the next two sessions.",
+        "importance": "critical",
+        "links": [
+            "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-first-quarter-fiscal-2024",
+            "https://finance.yahoo.com/news/nvidia-stock-explodes-after-guidance-for-the-ages-what-wall-street-is-saying-170000000.html"
+        ]
+    },
+    {
+        "time": "2024-08-23T13:30:00Z",
+        "Title": "Nvidia gains 4.6% on second-quarter results that beat as datacentre revenue hits $18.4 billion",
+        "summary": "Nvidia reported second-quarter fiscal 2025 results with revenue of $30.0 billion, up 122% year-over-year, and datacentre revenue of $18.4 billion that beat the high end of guidance, and the shares rose 4.6% to $128.81 on 323 million shares. The quarter confirmed that generative-AI training demand had not interrupted the company's growth trajectory despite a one-quarter digestion pause in the prior quarter. The advance came after the stock had fallen 3.7% the day before as positioning ahead of the print had become heavy, and the beat relieved that overhang.",
+        "importance": "medium",
+        "links": [
+            "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-second-quarter-fiscal-2025"
+        ]
+    },
+    {
+        "time": "2024-11-01T13:30:00Z",
+        "Title": "Nvidia will replace Intel in the Dow Jones Industrial Average",
+        "summary": "S&P Dow Jones Indices announced that Nvidia would replace Intel in the Dow Jones Industrial Average, effective before the open on 8 November, in one of the most symbolically loaded index changes in the history of the DJIA: the chip king of the AI era replacing the company that had defined American semiconductors for three decades. The shares rose 2.0% to $134.82 on the announcement and gained a further 2.8% and 4.1% over the following sessions as index funds prepared to buy and momentum traders piled in. The inclusion cemented Nvidia's place in the portfolio of the average American investor for the first time and marked the moment the AI trade became part of the market's oldest benchmark.",
+        "importance": "medium",
+        "links": [
+            "https://www.cnbc.com/2024/11/01/nvidia-to-join-dow-jones-industrial-average-replacing-intel.html",
+            "https://www.nytimes.com/2024/11/01/technology/nvidia-dow-jones-intel.html"
+        ]
+    },
+    {
+        "time": "2025-11-11T13:30:00Z",
+        "Title": "Nvidia slips 3% as SoftBank confirms it has sold its entire stake",
+        "summary": "SoftBank confirmed it had fully cashed out its Nvidia position, selling the remainder of the roughly $4.6 billion stake it had held since the company's early growth phase, and the shares fell 2.9% to $193.23 on 294 million shares. The sale removed one of the longest-held strategic holders from the register and fed a week of distribution selling ahead of Nvidia's quarterly report. The decline extended 3.6% the next session as the market digested the news alongside reports that Stanley Druckenmiller's fund had also sold its entire Nvidia and Palantir stakes, before stabilising as dip-buyers returned.",
+        "importance": "medium",
+        "links": [
+            "https://www.marketwatch.com/story/softbank-fully-cashed-out-its-nvidia-stake-for-an-even-bigger-ai-bet-2025-11-11",
+            "https://www.investopedia.com/softbank-says-it-sold-its-entire-nvidia-stake-the-chip-stock-is-sliding-11846732"
+        ]
+    },
+    {
+        "time": "2025-11-19T21:30:00Z",
+        "Title": "Nvidia's blowout outlook fails to lift the stock as AI-bubble fears cap the reaction",
+        "summary": "Nvidia reported third-quarter fiscal 2026 results that beat on revenue and guided next-quarter revenue above consensus on continued datacentre demand for the Blackwell platform, but the shares fell 3.1% to $180.94 the next session and dropped another 1.1% the day after, on combined volume of more than 1.1 billion shares. The market had priced in a beat, and concerns about AI-valuation concentration, with Nvidia and a handful of other stocks making up half the S&P 500's market value, capped the upside. The episode became the clearest test of whether the AI trade could still climb a wall of worry, and the stock stabilised over the following week.",
+        "importance": "medium",
+        "links": [
+            "https://www.bbc.com/news/articles/c3n8jj5n2jjo",
+            "https://www.bloomberg.com/news/articles/2025-11-19/stocks-rally-late-after-nvidia-s-blowout-outlook-markets-wrap"
+        ]
+    },
+    {
         "time": "2026-02-06T14:30:00Z",
         "Title": "Nvidia surges on Big Tech's $650B AI spending plan as Huang calls demand 'through the roof'",
         "summary": "Hyperscaler capital-spending plans totalling roughly $650B were announced around a mid-February earnings week, and Jensen Huang told investors demand for AI accelerators was 'through the roof'. Nvidia rose nearly 8% and led a broad semiconductor rebound, its best session in months. The episode reaffirmed that Nvidia's share price tracks the spending plans of a handful of cloud customers more than its own results.",
@@ -170,6 +237,16 @@
         "importance": "critical",
         "links": [
             "https://www.nvidia.com/en-us/newsroom/"
+        ]
+    },
+    {
+        "time": "2026-11-12T13:30:00Z",
+        "Title": "Nvidia slumps 4.5% on over 1.4 billion shares as the CEO exit and quarterly results rattle the AI trade",
+        "summary": "Nvidia's shares fell 4.5% to $166.04 on more than 1.4 billion shares, the heaviest volume in the company's history, after the chief executive's exit became public alongside the quarterly results, and the decline extended 1.9% and 4.1% over the following sessions. The combination of a leadership change at the centre of the AI trade and a results print that failed to resolve questions about the sustainability of datacentre demand created a governance and growth overhang at once. The stock stabilised only after Jensen Huang was reinstated as chief executive on 23 November, by which point the shares had fallen roughly 15% from their early-November level.",
+        "importance": "critical",
+        "links": [
+            "https://www.investors.com/news/technology/nvidia-stock-nvda-ceo-exit-earnings-2026-11-12/",
+            "https://www.usbank.com/insights/nvidia-ceo-change-ai-stock-market.html"
         ]
     },
     {

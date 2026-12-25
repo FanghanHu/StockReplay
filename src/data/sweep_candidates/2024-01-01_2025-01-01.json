@@ -1,0 +1,252 @@
+{
+  "window": [
+    "2024-01-01",
+    "2025-01-01"
+  ],
+  "headlines": 480,
+  "candidates": [
+    {
+      "ticker": "NVDA",
+      "match": "name:\"Nvidia\"",
+      "pub": "2024-05-20T07:00:00+00:00",
+      "source": "Business Insider",
+      "title": "Bank of America details the best hedge for a big stock-market move on Nvidia earnings - Business Insider",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "NVDA",
+      "match": "name:\"Nvidia\"",
+      "pub": "2024-09-04T07:00:00+00:00",
+      "source": "NBC News",
+      "title": "How Nvidia doubled earnings, lost almost $300 billion in value and shook the stock market - NBC News",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "NVDA",
+      "match": "name:\"Nvidia\"",
+      "pub": "2024-08-23T07:00:00+00:00",
+      "source": "Investopedia",
+      "title": "Nvidia Stock Surges as Earnings Expectations Grow - Investopedia",
+      "opinion": false,
+      "status": "added"
+    },
+    {
+      "ticker": "TSLA",
+      "match": "name:\"Tesla\"",
+      "pub": "2024-07-24T07:00:00+00:00",
+      "source": "Livemint",
+      "title": "Wall Street today: Lacklustre Tesla & Alphabet results drag Nasdaq down nearly 2% - Livemint",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "RDDT",
+      "match": "name:\"Reddit\"",
+      "pub": "2024-07-18T07:00:00+00:00",
+      "source": "Livemint",
+      "title": "‘I sold Asian Paints after bad results and market proved me wrong’, says Reddit user; should investors buy now? - Livemint",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "NVDA",
+      "match": "name:\"Nvidia\"",
+      "pub": "2024-11-18T08:00:00+00:00",
+      "source": "PressReader",
+      "title": "Wall St Week Ahead Nvidia results in focus as stock market’s election boost stalls - PressReader",
+      "opinion": true,
+      "status": "skip"
+    },
+    {
+      "ticker": "CME",
+      "match": "symbol",
+      "pub": "2024-11-26T08:00:00+00:00",
+      "source": "CME Group",
+      "title": "S&P 500 ESG Futures Fifth Anniversary – Sustainable Outperformance - CME Group",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "NVDA",
+      "match": "name:\"Nvidia\"",
+      "pub": "2024-11-29T08:00:00+00:00",
+      "source": "The Motley Fool",
+      "title": "Why Does Nvidia Make Up a Smaller Share of the Dow Jones Than the S&P 500 or Nasdaq-100? - The Motley Fool",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "CME",
+      "match": "symbol",
+      "pub": "2024-06-26T07:00:00+00:00",
+      "source": "CME Group",
+      "title": "Why the S&P 500 ESG Index Continues to Outperform the S&P 500 - CME Group",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "CRWD",
+      "match": "name:\"CrowdStrike\"",
+      "pub": "2024-06-10T07:00:00+00:00",
+      "source": "CNBC",
+      "title": "CrowdStrike rallies to record on cybersecurity company's inclusion in S&P 500 - CNBC",
+      "opinion": false,
+      "status": "added"
+    },
+    {
+      "ticker": "NVDA",
+      "match": "name:\"Nvidia\"",
+      "pub": "2024-11-04T08:00:00+00:00",
+      "source": "Marketplace.org",
+      "title": "Nvidia and Sherwin-Williams to enter Dow Jones stock index as Intel, Dow exit - Marketplace.org",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "NVDA",
+      "match": "name:\"Nvidia\"",
+      "pub": "2024-11-01T07:00:00+00:00",
+      "source": "CNBC",
+      "title": "Nvidia to join Dow Jones Industrial Average, replacing rival chipmaker Intel - CNBC",
+      "opinion": false,
+      "status": "added"
+    },
+    {
+      "ticker": "UNH",
+      "match": "name:\"UnitedHealth\"",
+      "pub": "2024-10-15T07:00:00+00:00",
+      "source": "Kiplinger",
+      "title": "Stock Market Today: UnitedHealth Selloff Drags on Dow - Kiplinger",
+      "opinion": true,
+      "status": "skip"
+    },
+    {
+      "ticker": "NVDA",
+      "match": "name:\"Nvidia\"",
+      "pub": "2024-06-21T07:00:00+00:00",
+      "source": "Bloomberg.com",
+      "title": "S&P 500 Falls as ‘Triple Witching’ Jolts Nvidia: Markets Wrap - Bloomberg.com",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "NVDA",
+      "match": "name:\"Nvidia\"",
+      "pub": "2024-11-01T07:00:00+00:00",
+      "source": "Fortune",
+      "title": "Nvidia will replace Intel on the Dow Jones Industrial Average in historic changing of the guard in chip sector - Fortune",
+      "opinion": false,
+      "status": "added"
+    },
+    {
+      "ticker": "NVDA",
+      "match": "name:\"Nvidia\"",
+      "pub": "2024-06-28T07:00:00+00:00",
+      "source": "Barron's",
+      "title": "Stocks Are Defecting to New York. Buy This S&P 500 Shoo-In and Antidote to Nvidia. - Barron's",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "NVDA",
+      "match": "name:\"Nvidia\"",
+      "pub": "2024-11-01T07:00:00+00:00",
+      "source": "The New York Times",
+      "title": "Nvidia Will Replace Intel in the Dow Jones Stock Index (Published 2024) - The New York Times",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "NVDA",
+      "match": "name:\"Nvidia\"",
+      "pub": "2024-11-04T08:00:00+00:00",
+      "source": "Kiplinger",
+      "title": "Nvidia Stock Is Joining the Dow. Is It Time to Buy? - Kiplinger",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "NVDA",
+      "match": "name:\"Nvidia\"",
+      "pub": "2024-10-15T07:00:00+00:00",
+      "source": "Bloomberg.com",
+      "title": "Nasdaq 100 Falls 1% as Nvidia, ASML Get Crushed: Markets Wrap - Bloomberg.com",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "AG",
+      "match": "symbol",
+      "pub": "2024-06-14T07:00:00+00:00",
+      "source": "Shift4",
+      "title": "Shift4 Acquires Majority Stake of German Point-of-Sale Company Vectron Systems AG and Completes Previously Announced Acquisition of Revel Systems - Shift4",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "NOK",
+      "match": "name:\"Nokia\"",
+      "pub": "2024-05-22T07:00:00+00:00",
+      "source": "Nokia",
+      "title": "Nokia successfully completes acquisition of Fenix Group, accelerating U.S. strategy - Nokia",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "HOOD",
+      "match": "name:\"Robinhood\"",
+      "pub": "2024-06-06T07:00:00+00:00",
+      "source": "Robinhood",
+      "title": "Robinhood to Acquire Bitstamp - Robinhood",
+      "opinion": false,
+      "status": "added"
+    },
+    {
+      "ticker": "LLY",
+      "match": "name:\"Eli Lilly\"",
+      "pub": "2024-07-08T07:00:00+00:00",
+      "source": "Eli Lilly",
+      "title": "Lilly to Acquire Morphic to Improve Outcomes for Patients with Inflammatory Bowel Disease | Eli Lilly and Company - Eli Lilly",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "HOOD",
+      "match": "name:\"Robinhood\"",
+      "pub": "2024-11-19T08:00:00+00:00",
+      "source": "Robinhood",
+      "title": "Robinhood To Acquire TradePMR - Robinhood",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "HOOD",
+      "match": "name:\"Robinhood\"",
+      "pub": "2024-07-01T07:00:00+00:00",
+      "source": "Robinhood",
+      "title": "Robinhood Acquires Pluto, AI Investment Research Platform - Robinhood",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "META",
+      "match": "name:\"WhatsApp\"",
+      "pub": "2024-05-30T07:00:00+00:00",
+      "source": "Senator Maria Cantwell (.gov)",
+      "title": "Alleged Oil Industry Price-Fixing Caught on WhatsApp: Cantwell & Schumer Call For Investigation - Senator Maria Cantwell (.gov)",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "TSLA",
+      "match": "name:\"Elon Musk\"",
+      "pub": "2024-11-04T08:00:00+00:00",
+      "source": "E&E News by POLITICO",
+      "title": "Top energy donors to Trump and Harris dwarfed by Elon Musk - E&E News by POLITICO",
+      "opinion": false,
+      "status": "skip"
+    }
+  ]
+}

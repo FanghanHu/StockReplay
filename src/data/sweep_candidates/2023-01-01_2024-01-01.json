@@ -1,0 +1,198 @@
+{
+  "window": [
+    "2023-01-01",
+    "2024-01-01"
+  ],
+  "headlines": 439,
+  "candidates": [
+    {
+      "ticker": "NVDA",
+      "match": "name:\"Nvidia\"",
+      "pub": "2023-05-25T07:00:00+00:00",
+      "source": "Business Insider",
+      "title": "US stocks jump as Nvidia leads tech rally and investors wait on debt ceiling progress - Business Insider",
+      "opinion": false,
+      "status": "added"
+    },
+    {
+      "ticker": "QQQ",
+      "match": "symbol",
+      "pub": "2023-08-03T07:00:00+00:00",
+      "source": "Bloomberg.com",
+      "title": "QQQ Churns in Late Hours on Apple, Amazon Earnings: Markets Wrap - Bloomberg.com",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "NVDA",
+      "match": "name:\"Nvidia\"",
+      "pub": "2023-05-25T07:00:00+00:00",
+      "source": "Yahoo Finance",
+      "title": "Nvidia stock explodes after 'guidance for the ages': What Wall Street is saying - Yahoo Finance",
+      "opinion": false,
+      "status": "added"
+    },
+    {
+      "ticker": "PANW",
+      "match": "name:\"Palo Alto Networks\"",
+      "pub": "2023-06-06T07:00:00+00:00",
+      "source": "Investor's Business Daily",
+      "title": "Palo Alto Networks To Join S&P 500; PANW Stock Jumps - Investor's Business Daily",
+      "opinion": false,
+      "status": "added"
+    },
+    {
+      "ticker": "PANW",
+      "match": "name:\"Palo Alto Networks\"",
+      "pub": "2023-06-02T07:00:00+00:00",
+      "source": "MarketWatch",
+      "title": "Palo Alto Networks promoted to S&P 500, replacing Dish Network - MarketWatch",
+      "opinion": false,
+      "status": "added"
+    },
+    {
+      "ticker": "TSLA",
+      "match": "name:\"Elon Musk\"",
+      "pub": "2023-05-26T07:00:00+00:00",
+      "source": "Reuters",
+      "title": "Elon Musk's Neuralink wins FDA approval for human study of brain implants - Reuters",
+      "opinion": false,
+      "status": "added"
+    },
+    {
+      "ticker": "TSLA",
+      "match": "name:\"Elon Musk\"",
+      "pub": "2023-05-26T07:00:00+00:00",
+      "source": "The Washington Post",
+      "title": "Elon Musk’s Neuralink says it has FDA approval for human trials: What to know - The Washington Post",
+      "opinion": false,
+      "status": "added"
+    },
+    {
+      "ticker": "LLY",
+      "match": "name:\"Eli Lilly\"",
+      "pub": "2023-11-08T08:00:00+00:00",
+      "source": "CBS News",
+      "title": "FDA approves a new weight loss drug, Zepbound from Eli Lilly - CBS News",
+      "opinion": false,
+      "status": "added"
+    },
+    {
+      "ticker": "LLY",
+      "match": "name:\"Eli Lilly\"",
+      "pub": "2023-11-08T08:00:00+00:00",
+      "source": "NBC News",
+      "title": "FDA approves weight loss drug from Eli Lilly that helped people lose up to 52 pounds - NBC News",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "TSLA",
+      "match": "name:\"Elon Musk\"",
+      "pub": "2023-05-25T07:00:00+00:00",
+      "source": "CNBC",
+      "title": "Elon Musk's brain implant company Neuralink announces FDA approval of in-human clinical study - CNBC",
+      "opinion": false,
+      "status": "added"
+    },
+    {
+      "ticker": "LLY",
+      "match": "name:\"Eli Lilly\"",
+      "pub": "2023-04-28T07:00:00+00:00",
+      "source": "Health Exec",
+      "title": "Eli Lilly targets FDA approval for weight loss medication - Health Exec",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "TSLA",
+      "match": "name:\"Elon Musk\"",
+      "pub": "2023-05-25T07:00:00+00:00",
+      "source": "Fortune",
+      "title": "Elon Musk's Neuralink brain-chip startup approved for human trial - Fortune",
+      "opinion": false,
+      "status": "added"
+    },
+    {
+      "ticker": "TSLA",
+      "match": "name:\"Elon Musk\"",
+      "pub": "2023-05-26T07:00:00+00:00",
+      "source": "New Scientist",
+      "title": "Elon Musk’s brain implant firm Neuralink gets approval for human trial - New Scientist",
+      "opinion": false,
+      "status": "added"
+    },
+    {
+      "ticker": "MSFT",
+      "match": "name:\"Microsoft\"",
+      "pub": "2023-08-21T07:00:00+00:00",
+      "source": "The Official Microsoft Blog",
+      "title": "Microsoft and Activision Blizzard Restructure Proposed Acquisition - The Official Microsoft Blog",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "AVGO",
+      "match": "name:\"Broadcom\"",
+      "pub": "2023-11-21T08:00:00+00:00",
+      "source": "Broadcom",
+      "title": "Broadcom announces successful acquisition of VMware - Broadcom",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "AVGO",
+      "match": "name:\"Broadcom\"",
+      "pub": "2023-08-21T07:00:00+00:00",
+      "source": "Investopedia",
+      "title": "Broadcom's $69 Billion Acquisition of VMware Approved by UK Regulators - Investopedia",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "AG",
+      "match": "symbol",
+      "pub": "2023-12-18T08:00:00+00:00",
+      "source": "IBM Newsroom",
+      "title": "IBM to Acquire StreamSets and webMethods Platforms from Software AG - IBM Newsroom",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "ICE",
+      "match": "symbol",
+      "pub": "2023-07-17T07:00:00+00:00",
+      "source": "National Mortgage Professional",
+      "title": "ICE, Black Knight Announce Deal To Sell Optimal Blue - National Mortgage Professional",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "MSFT",
+      "match": "name:\"Microsoft\"",
+      "pub": "2023-10-13T07:00:00+00:00",
+      "source": "CNBC",
+      "title": "Microsoft's $69 billion Activision Blizzard takeover approved by UK, clearing way for deal to close - CNBC",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "PANW",
+      "match": "name:\"Palo Alto Networks\"",
+      "pub": "2023-11-06T08:00:00+00:00",
+      "source": "Palo Alto Networks",
+      "title": "Palo Alto Networks® Announces Intent to Acquire Enterprise Browser Start-up Talon Cyber Security - Palo Alto Networks",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "MSFT",
+      "match": "name:\"Microsoft\"",
+      "pub": "2023-10-13T07:00:00+00:00",
+      "source": "Los Angeles Times",
+      "title": "Microsoft acquires Activision Blizzard in $69-billion gaming deal - Los Angeles Times",
+      "opinion": false,
+      "status": "skip"
+    }
+  ]
+}

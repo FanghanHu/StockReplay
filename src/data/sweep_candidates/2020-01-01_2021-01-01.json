@@ -1,0 +1,153 @@
+{
+  "window": [
+    "2020-01-01",
+    "2021-01-01"
+  ],
+  "headlines": 395,
+  "candidates": [
+    {
+      "ticker": "UNH",
+      "match": "name:\"UnitedHealth\"",
+      "pub": "2020-03-03T08:00:00+00:00",
+      "source": "CNBC",
+      "title": "Dow soars more than 1,100 points as market rallies off Biden win, UnitedHealth pops 10% - CNBC",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "COST",
+      "match": "name:\"Costco\"",
+      "pub": "2020-09-25T07:00:00+00:00",
+      "source": "CNBC",
+      "title": "Jim Cramer says to buy Costco's stock after its 'absurd' post-earnings decline - CNBC",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "TSLA",
+      "match": "name:\"Tesla\"",
+      "pub": "2020-07-23T07:00:00+00:00",
+      "source": "CNBC",
+      "title": "Cramer says Tesla CEO Elon Musk is a 'big thinker' who makes us look like 'Lilliputians' - CNBC",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "SMCI",
+      "match": "name:\"Super Micro\"",
+      "pub": "2020-11-10T10:50:30+00:00",
+      "source": "Benzinga",
+      "title": "Super Micro Computer Inc (SMCI) Stock Price, Quote, News & History - Benzinga",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "TSLA",
+      "match": "name:\"Tesla\"",
+      "pub": "2020-12-21T08:00:00+00:00",
+      "source": "WSJ",
+      "title": "Tesla Stock Joins the S&P 500: A Game Changer - WSJ",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "TSLA",
+      "match": "name:\"Tesla\"",
+      "pub": "2020-11-30T08:00:00+00:00",
+      "source": "CNBC",
+      "title": "Tesla's stock will be added to the S&P 500 in a single step before the open on Dec. 21 - CNBC",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "TSLA",
+      "match": "name:\"Tesla\"",
+      "pub": "2020-11-16T08:00:00+00:00",
+      "source": "Al Jazeera",
+      "title": "Tesla shares up 12 percent as automaker zooms to join S&P 500 - Al Jazeera",
+      "opinion": false,
+      "status": "added"
+    },
+    {
+      "ticker": "TD",
+      "match": "symbol",
+      "pub": "2020-10-06T07:00:00+00:00",
+      "source": "401(k) Specialist",
+      "title": "Schwab TD Ameritrade Merger Completed in $22B Deal - 401(k) Specialist",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "PANW",
+      "match": "name:\"Palo Alto Networks\"",
+      "pub": "2020-11-11T08:00:00+00:00",
+      "source": "Palo Alto Networks",
+      "title": "Palo Alto Networks Announces Intent to Acquire Expanse - Palo Alto Networks",
+      "opinion": false,
+      "status": "added"
+    },
+    {
+      "ticker": "MSFT",
+      "match": "name:\"Microsoft\"",
+      "pub": "2020-06-18T07:00:00+00:00",
+      "source": "The Official Microsoft Blog",
+      "title": "Microsoft acquires ADRM Software, leader in large-scale, industry-specific data models - The Official Microsoft Blog",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "MSFT",
+      "match": "name:\"Microsoft\"",
+      "pub": "2020-05-14T07:00:00+00:00",
+      "source": "The Official Microsoft Blog",
+      "title": "Microsoft announces definitive agreement to acquire Metaswitch Networks, expanding approach to empower operators and partner with network equipment providers to deliver on promise of 5G - The Official Microsoft Blog",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "MSFT",
+      "match": "name:\"Microsoft\"",
+      "pub": "2020-07-07T07:00:00+00:00",
+      "source": "Microsoft",
+      "title": "Microsoft acquires Orions Systems to expand Dynamics 365 capabilities - Microsoft",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "PANW",
+      "match": "name:\"Palo Alto Networks\"",
+      "pub": "2020-12-15T08:00:00+00:00",
+      "source": "Palo Alto Networks",
+      "title": "Palo Alto Networks Completes Acquisition of Expanse - Palo Alto Networks",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "ICE",
+      "match": "symbol",
+      "pub": "2020-09-04T07:00:00+00:00",
+      "source": "HousingWire",
+      "title": "With $11B Ellie Mae deal finalized, ICE prepares to unleash a \"fully digital mortgage ecosystem\" - HousingWire",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "PANW",
+      "match": "name:\"Palo Alto Networks\"",
+      "pub": "2020-09-17T07:00:00+00:00",
+      "source": "Palo Alto Networks",
+      "title": "Palo Alto Networks Completes Acquisition of The Crypsis Group - Palo Alto Networks",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "LLY",
+      "match": "name:\"Eli Lilly\"",
+      "pub": "2020-12-15T08:00:00+00:00",
+      "source": "Eli Lilly",
+      "title": "Lilly Announces Agreement to Acquire Prevail Therapeutics - Eli Lilly",
+      "opinion": false,
+      "status": "added"
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "window": [
+    "2022-01-01",
+    "2023-01-01"
+  ],
+  "headlines": 441,
+  "candidates": [
+    {
+      "ticker": "RBLX",
+      "match": "name:\"Roblox\"",
+      "pub": "2022-05-11T07:00:00+00:00",
+      "source": "CNBC",
+      "title": "Roblox stock closes up after initial earnings dip - CNBC",
+      "opinion": false,
+      "status": "added"
+    },
+    {
+      "ticker": "RBLX",
+      "match": "name:\"Roblox\"",
+      "pub": "2022-11-09T08:00:00+00:00",
+      "source": "CNBC",
+      "title": "Roblox shares sink after reporting bigger loss than expected - CNBC",
+      "opinion": false,
+      "status": "added"
+    },
+    {
+      "ticker": "NVDA",
+      "match": "name:\"Nvidia\"",
+      "pub": "2022-05-26T07:00:00+00:00",
+      "source": "Yahoo Finance",
+      "title": "Nvidia CEO names 2 big challenges after disappointing guidance - Yahoo Finance",
+      "opinion": false,
+      "status": "added"
+    },
+    {
+      "ticker": "ON",
+      "match": "symbol",
+      "pub": "2022-10-31T07:00:00+00:00",
+      "source": "Invezz",
+      "title": "ON Semi down despite a strong Q3 earnings report - Invezz",
+      "opinion": false,
+      "status": "added"
+    },
+    {
+      "ticker": "TSLA",
+      "match": "name:\"Tesla\"",
+      "pub": "2022-07-20T07:00:00+00:00",
+      "source": "CNBC",
+      "title": "Nasdaq surges more than 1% in third straight positive session as Tesla shares pop - CNBC",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "TSLA",
+      "match": "name:\"Tesla\"",
+      "pub": "2022-11-23T08:00:00+00:00",
+      "source": "The Motley Fool",
+      "title": "S&P 500 Investors Have Lost Billions on Tesla Stock - The Motley Fool",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "LLY",
+      "match": "name:\"Eli Lilly\"",
+      "pub": "2022-03-24T07:00:00+00:00",
+      "source": "Fierce Pharma",
+      "title": "Eli Lilly, Innovent hit with FDA rejection for China-developed lung cancer drug after tough review - Fierce Pharma",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "LLY",
+      "match": "name:\"Eli Lilly\"",
+      "pub": "2022-09-21T07:00:00+00:00",
+      "source": "Eli Lilly",
+      "title": "FDA Approves Lilly's Retevmo® (selpercatinib), the First and Only RET Inhibitor for Adults with Advanced or Metastatic Solid Tumors with a RET Gene Fusion, Regardless of Type - Eli Lilly",
+      "opinion": false,
+      "status": "added"
+    },
+    {
+      "ticker": "JD",
+      "match": "symbol",
+      "pub": "2022-10-27T07:00:00+00:00",
+      "source": "JD Supra",
+      "title": "Some OTC Supplements Contain Tadalafil, According to the FDA - JD Supra",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "MSFT",
+      "match": "name:\"Microsoft\"",
+      "pub": "2022-03-04T08:00:00+00:00",
+      "source": "Microsoft Source",
+      "title": "Microsoft completes acquisition of Nuance, ushering in new era of outcomes-based AI - Microsoft Source",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "MSFT",
+      "match": "name:\"Microsoft\"",
+      "pub": "2022-12-09T08:00:00+00:00",
+      "source": "The Official Microsoft Blog",
+      "title": "Microsoft acquires Lumenisity®, an innovator in hollow core fiber (HCF) cable - The Official Microsoft Blog",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "UNH",
+      "match": "name:\"UnitedHealth\"",
+      "pub": "2022-10-03T07:00:00+00:00",
+      "source": "Fierce Healthcare",
+      "title": "UnitedHealth closes acquisition of Change Healthcare - Fierce Healthcare",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "UNH",
+      "match": "name:\"UnitedHealth\"",
+      "pub": "2022-10-03T07:00:00+00:00",
+      "source": "Health Exec",
+      "title": "UnitedHealth Group’s Optum completes $8B merger with Change Healthcare - Health Exec",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "TSLA",
+      "match": "name:\"Elon Musk\"",
+      "pub": "2022-10-27T07:00:00+00:00",
+      "source": "The New York Times",
+      "title": "Elon Musk Completes $44 Billion Deal to Own Twitter (Published 2022) - The New York Times",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "MSFT",
+      "match": "name:\"Microsoft\"",
+      "pub": "2022-08-23T07:00:00+00:00",
+      "source": "The Washington Post",
+      "title": "Saudi Arabia approves Microsoft and Activision Blizzard acquisition - The Washington Post",
+      "opinion": false,
+      "status": "skip"
+    },
+    {
+      "ticker": "LLY",
+      "match": "name:\"Eli Lilly\"",
+      "pub": "2022-12-01T08:00:00+00:00",
+      "source": "Eli Lilly",
+      "title": "Lilly Completes Acquisition of Akouos Expanding Efforts to Help People with Genetic Diseases - Eli Lilly",
+      "opinion": false,
+      "status": "skip"
+    }
+  ]
+}
