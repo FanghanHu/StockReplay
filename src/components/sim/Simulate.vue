@@ -203,7 +203,8 @@
         const engine = sim.engine
         if (!engine) return
         // The random trader is a fake player: one random trade every 1-100 ticks.
-        randomTrader = engine.createRandomTrader(20261209)
+        // Its seed changes each run so its actions differ between restarts.
+        randomTrader = engine.createRandomTrader((Date.now() ^ Math.floor(Math.random() * 0xffffffff)) >>> 0)
         randomTraderWorth.value = 10000
         // One just-hold fake player per stock: all cash in on the first bar, then hold.
         justHoldTraders = engine.createJustHoldTraders()
