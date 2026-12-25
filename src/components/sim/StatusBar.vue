@@ -40,11 +40,11 @@
             <span v-if="randomTrader !== null" class="worth random"
                 title="Fake player making one random trade every 1-100 ticks"
                 @mouseenter="holdingsOpen = true" @mouseleave="holdingsOpen = false">
-                Random: <b :class="randomTrader >= 10000 ? 'up' : 'down'">{{ money(randomTrader) }}</b>
+                Dave: <b :class="randomTrader >= 10000 ? 'up' : 'down'">{{ money(randomTrader) }}</b>
                 <span v-if="holdingsOpen" class="holdings-popup">
-                    <span class="holdings-title">Random trader holdings</span>
+                    <span class="holdings-title">Dave's holdings</span>
                     <span class="holdings-desc">
-                        A fake player that trades randomly. there are no strategies or logic behind its trades, but it can be fun to watch how it performs.
+                        Dave doesn't watch the news, he has no strategy, he just buys and sells on a whim. 
                     </span>
                     <span class="holdings-row"><span>Cash</span><b>{{ money(randomHoldings?.cash ?? 0) }}</b></span>
                     <span v-for="pos in randomHoldings?.positions ?? []" :key="pos.ticker" class="holdings-row">
