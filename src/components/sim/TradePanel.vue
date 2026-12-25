@@ -1,6 +1,17 @@
 <template>
-    <div class="trade-panel">
-        <div class="buttons">
+    <div class="trade-col">
+        <div class="account">
+            <div class="account-row">
+                <span>Cash</span>
+                <b>{{ money(cash) }}</b>
+            </div>
+            <div class="account-row">
+                <span>Invested</span>
+                <b>{{ money(invested) }}</b>
+            </div>
+        </div>
+        <div class="trade-panel">
+            <div class="buttons">
             <button type="button" class="buy" @click="openModal('buy')">Buy</button>
             <button type="button" class="sell" @click="openModal('sell')">Sell</button>
             <button type="button" @click="openModal('limit-buy')">Limited Buy</button>
@@ -51,14 +62,33 @@
                 </div>
             </div>
         </div>
+        </div>
     </div>
 </template>
 
 <script setup lang="ts">
     import { computed, reactive, ref, watch } from 'vue'
     import { sim } from './store'
+    import { formatMoney as money } from '../../lib/format'
 
     type ModalKind = 'buy' | 'sell' | 'limit-buy' | 'limit-sell' | 'stop-loss'
+
+    const cash = computed(() => {
+        void sim.version
+        return sim.engine ? sim.engine.cash : 0
+    })
+
+    const invested = computed(() => {
+        void sim.version
+        const engine = sim.engine
+        if (!engine) return 0
+        let value = 0
+        for (const [ticker, pos] of engine.positions) {
+            const price = engine.currentPrices.get(ticker) ?? pos.avgCost
+            value += pos.shares * price
+        }
+        return value
+    })
 
     const modal = ref<ModalKind | null>(null)
     const modalError = ref<string | null>(null)
@@ -212,6 +242,44 @@
         padding: 0.6rem;
         background: #10233c;
         color: #e0e6f0;
+    }
+
+    .trade-col {
+        display: flex;
+        flex-direction: column;
+        gap: 0.6rem;
+        min-height: 0;
+    }
+
+    .account {
+        display: flex;
+        flex-direction: column;
+        gap: 0.3rem;
+        border: 1px solid #2c4a6e;
+        border-radius: 6px;
+        padding: 0.6rem;
+        background: #10233c;
+        color: #e0e6f0;
+        font-size: 0.85rem;
+        flex-shrink: 0;
+    }
+
+    .account-row {
+        display: flex;
+        justify-content: space-between;
+        gap: 0.6rem;
+    }
+
+    .account-row b {
+        font-size: 0.95rem;
+    }
+
+    .account .up {
+        color: #7ce38b;
+    }
+
+    .account .down {
+        color: #ff8a80;
     }
 
     .buttons {
